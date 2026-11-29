@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-28T17:13:03.742185+00:00",
+  "retrieved_at": "2026-11-29T00:04:15.839220+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,58 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "1e6befb9f3bad2cc541d1dd4",
+      "types": [
+        "new"
+      ],
+      "title": "Cottonelle GentlePlus Flushable Wipes, 8 Packs",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/cottonelle-gentleplus-flushable-wipes-8-packs",
+      "source_url": "https://forums.woot.com/t/cottonelle-gentleplus-flushable-wipes-8-packs/2718144",
+      "retailer_url": "https://www.woot.com/offers/cottonelle-gentleplus-flushable-wipes-8-packs",
+      "link_type": "retailer"
+    },
+    {
+      "id": "694fdb0d28cdbca3ab38988d",
+      "types": [
+        "removed"
+      ],
+      "title": "Starbucks Tennessee Ornament 2021",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/starbucks-tennessee-ornament-2021z-2",
+      "source_url": "https://forums.woot.com/t/starbucks-tennessee-ornament-2021/2703750",
+      "retailer_url": "https://www.woot.com/offers/starbucks-tennessee-ornament-2021z-2",
+      "link_type": "retailer"
+    }
+  ]
 }
