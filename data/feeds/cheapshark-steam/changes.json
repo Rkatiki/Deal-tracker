@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-29T00:04:15.839220+00:00",
+  "retrieved_at": "2026-11-29T07:59:07.647676+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -11,13 +11,13 @@
   "baseline": false,
   "events": [
     {
-      "id": "0951bd7d8cb6c1c969952a8e",
+      "id": "2e4c8e063a90d9d8d859d751",
       "types": [
         "removed"
       ],
-      "title": "Chaos on Deponia",
+      "title": "Time Loader",
       "retailer": "Steam",
-      "previous_price_cents": 199,
+      "previous_price_cents": 119,
       "current_price_cents": null,
       "rank": {
         "category": "other",
@@ -31,173 +31,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/220740/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=pnmef7xhjpt2t5KKGYAZ3LalaEHqw7xIRvzSttFhemI%3D",
-      "retailer_url": "https://store.steampowered.com/app/220740/",
+      "url": "https://store.steampowered.com/app/1301950/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=Brh0Cx4GkEXEq8NnlGjK7HpcxJ3S%2FEvBSLriNO6CIp0%3D",
+      "retailer_url": "https://store.steampowered.com/app/1301950/",
       "link_type": "retailer"
     },
     {
-      "id": "127912bd73901933e66a3135",
-      "types": [
-        "removed"
-      ],
-      "title": "The Serpent Rogue",
-      "retailer": "Steam",
-      "previous_price_cents": 219,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1453790/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=2Gd2SL0aJ1klJmUSzDHZWn9O7zsNhg9VTF1PdgZ6w74%3D",
-      "retailer_url": "https://store.steampowered.com/app/1453790/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "4b1d4ae3a700283c5f16f077",
-      "types": [
-        "removed"
-      ],
-      "title": "Nuclear Dawn",
-      "retailer": "Steam",
-      "previous_price_cents": 99,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/17710/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=ja4%2FzvHGunCNupJxFmcIa1yqRx8l7ks8RjPfyEEL7Sk%3D",
-      "retailer_url": "https://store.steampowered.com/app/17710/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "585fdd3c0d086f2a2e4f7940",
+      "id": "ae19b13061fef85eecc4171a",
       "types": [
         "new"
       ],
-      "title": "Shadowgrounds Survivor",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 129,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/11200/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=fWiWe66c%2BRD0iC3wIKwwX8yxZuxj4YaKKRyiA5AABxk%3D",
-      "retailer_url": "https://store.steampowered.com/app/11200/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "727b086fc4fc393ceecfcc1b",
-      "types": [
-        "removed"
-      ],
-      "title": "OVIVO",
-      "retailer": "Steam",
-      "previous_price_cents": 99,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/597700/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=Uu14A%2FdCsadlA4GcxGoK4yeRRZU%2FNN%2BoUoy18hKFvFI%3D",
-      "retailer_url": "https://store.steampowered.com/app/597700/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ab83338145355c094e2eed95",
-      "types": [
-        "removed"
-      ],
-      "title": "RUINER",
-      "retailer": "Steam",
-      "previous_price_cents": 199,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/464060/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=%2FeyQAzTPH1qgJpOkX7AGJ7k%2FPqvcTbfpyDSODLLPELI%3D",
-      "retailer_url": "https://store.steampowered.com/app/464060/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ac21620da00b9a680616cc71",
-      "types": [
-        "new"
-      ],
-      "title": "Full Metal Furies",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 199,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/416600/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=9aJ9UjjMnXoHtJv0mJo4jE2nw8YSK%2BaievwDOenqlyE%3D",
-      "retailer_url": "https://store.steampowered.com/app/416600/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ae7e81cfd01b3b7a10e48f5a",
-      "types": [
-        "new"
-      ],
-      "title": "Space Colony: Steam Edition",
+      "title": "Biped",
       "retailer": "Steam",
       "previous_price_cents": null,
       "current_price_cents": 149,
@@ -213,165 +57,9 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/297920/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=TI7k2KXJnccSJaDWt1xNmZO5QihJb3%2FlHUtf%2BQiCifU%3D",
-      "retailer_url": "https://store.steampowered.com/app/297920/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "c3ac7a0257d8f8aa51958efe",
-      "types": [
-        "removed"
-      ],
-      "title": "The Next Penelope",
-      "retailer": "Steam",
-      "previous_price_cents": 129,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/332250/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=1w0Q%2BGPAAgMe8QP8lFX5TGO8kH%2FQ%2BF5Qmb5K0MYoE%2FU%3D",
-      "retailer_url": "https://store.steampowered.com/app/332250/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "c86efe75b58cb6b18e934222",
-      "types": [
-        "new"
-      ],
-      "title": "Mind Scanners",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 169,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1389550/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=OU5OtlcZVJfZZwoE6OyJqvOw2aA1i1XM9RB93sQW1tk%3D",
-      "retailer_url": "https://store.steampowered.com/app/1389550/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "e98a09695bd308887d5ebc2f",
-      "types": [
-        "removed"
-      ],
-      "title": "Ken Follett's The Pillars of the Earth",
-      "retailer": "Steam",
-      "previous_price_cents": 199,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/234270/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=nNrTCLD%2BZx85p1jM2qNEakFiEXaeuqbJtxEiJbM9AyI%3D",
-      "retailer_url": "https://store.steampowered.com/app/234270/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "f301e99d62dd152ebe069daa",
-      "types": [
-        "new"
-      ],
-      "title": "Trine 4: The Nightmare Prince",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 299,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/690640/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=mGKKM0YlaEPhCdpF9ggTLKXz4w4yqq57%2F%2BBOwAyLlzY%3D",
-      "retailer_url": "https://store.steampowered.com/app/690640/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "f753812fec1e9d448a3acf1e",
-      "types": [
-        "new"
-      ],
-      "title": "Tumblestone",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 624,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/269710/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=dJNCeHkZV3iaXZQFBSpYh3B2tz6ZuMvBaFpI6d1QYiU%3D",
-      "retailer_url": "https://store.steampowered.com/app/269710/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "f7dba7b2e270ecac499f3401",
-      "types": [
-        "new"
-      ],
-      "title": "Rogue Legacy",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 149,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/241600/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=79CFBAHVgXha%2FtaddqiaHhxlXvoGRcROj%2BVhgH1E%2FoI%3D",
-      "retailer_url": "https://store.steampowered.com/app/241600/",
+      "url": "https://store.steampowered.com/app/1071870/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=RpaI73PFb%2Bp3svQNV95XlcRwlwnAhkLjGrzp98fU8YM%3D",
+      "retailer_url": "https://store.steampowered.com/app/1071870/",
       "link_type": "retailer"
     }
   ]
