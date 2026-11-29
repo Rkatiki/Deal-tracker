@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-29T07:59:07.647676+00:00",
+  "retrieved_at": "2026-11-29T17:12:49.908509+00:00",
   "source": {
     "id": "toms-guide",
     "name": "Tom's Guide",
@@ -11,11 +11,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "01d9ca84d199827c8d0e966a",
+      "id": "02f289b505885c7bbb4d9463",
       "types": [
         "new"
       ],
-      "title": "This underrated Garmin watch should be the sleeper hit of the Black Friday sales — it’s $300 off!",
+      "title": "Act fast! The new iPad mini 8 is $100 off right now for Cyber Monday",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -31,43 +31,95 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/wellness/smartwatches/this-underrated-garmin-watch-should-be-the-sleeper-hit-of-the-black-friday-sales-its-usd300-off",
-      "source_url": "https://www.tomsguide.com/wellness/smartwatches/this-underrated-garmin-watch-should-be-the-sleeper-hit-of-the-black-friday-sales-its-usd300-off",
+      "url": "https://www.tomsguide.com/computing/ipads/act-fast-the-new-ipad-mini-8-is-usd100-off-right-now-for-cyber-monday",
+      "source_url": "https://www.tomsguide.com/computing/ipads/act-fast-the-new-ipad-mini-8-is-usd100-off-right-now-for-cyber-monday",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "1423a92d0ed79076034bccd2",
+      "id": "11f77db8318b912d36ffe9cf",
+      "types": [
+        "new"
+      ],
+      "title": "Cyber Monday laptop deals are here — save up to $1,100 on MacBooks, Dell, HP, Acer and more",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/computing/laptops/cyber-monday-laptop-deals-are-here-save-up-to-usd1-100-on-macbooks-dell-hp-acer-and-more",
+      "source_url": "https://www.tomsguide.com/computing/laptops/cyber-monday-laptop-deals-are-here-save-up-to-usd1-100-on-macbooks-dell-hp-acer-and-more",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1ac1939233a79c8119e02880",
+      "types": [
+        "new"
+      ],
+      "title": "I found the best Nintendo Switch 2 Cyber Monday deals: console bundles, Zelda stock, games, microSD cards, controllers and accessories",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/live/news/nintendo-switch-cyber-monday-deals-november-29-2026",
+      "source_url": "https://www.tomsguide.com/live/news/nintendo-switch-cyber-monday-deals-november-29-2026",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "28a11f2a967986a7414fc0ca",
       "types": [
         "removed"
       ],
-      "title": "I've found the perfect gaming mouse for MMOs and it's on sale for Black Friday",
+      "title": "Cyber Monday TV deals are already here, and I'm finding the lowest prices on LG, Samsung, Roku, TCL and more",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
-        "category": "other",
+        "category": "tv",
         "variant": null,
         "status": "price_unavailable",
         "score": 0,
-        "max_usd": null,
+        "max_usd": 500,
         "preferred_usd": null,
         "within_budget": null,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/gaming/gaming-peripherals/ive-found-the-perfect-gaming-mouse-for-mmos-and-its-on-sale-for-black-friday",
-      "source_url": "https://www.tomsguide.com/gaming/gaming-peripherals/ive-found-the-perfect-gaming-mouse-for-mmos-and-its-on-sale-for-black-friday",
+      "url": "https://www.tomsguide.com/live/news/cyber-monday-tv-deals-november-28-2026",
+      "source_url": "https://www.tomsguide.com/live/news/cyber-monday-tv-deals-november-28-2026",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "2c3f683e36f11ee8551e9598",
+      "id": "2c5b6906d82f860a0ddcee20",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "The best Cyber Weekend Activewear deals — shop up to 71% off Lululemon, Gymshark, Puma, Nike, Adidas and more",
+      "title": "Looking to spruce up your home? I’ve just spotted some great Wayfair Black Friday deals with up to 80% off today",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -83,15 +135,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/deals/bfcm-activewear-deals-au",
-      "source_url": "https://www.tomsguide.com/deals/bfcm-activewear-deals-au",
+      "url": "https://www.tomsguide.com/home/looking-to-spruce-up-your-home-ive-just-spotted-some-great-wayfair-black-friday-deals-with-up-to-80-percent-off-today",
+      "source_url": "https://www.tomsguide.com/home/looking-to-spruce-up-your-home-ive-just-spotted-some-great-wayfair-black-friday-deals-with-up-to-80-percent-off-today",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "2da70e49c9a01bdb271f6642",
+      "types": [
+        "removed"
+      ],
+      "title": "I'm tracking the 99+ best Amazon Black Friday deals still live on Apple, Bose, Ninja, Roku, Nintendo and more",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/live/news/best-amazon-black-friday-deals-you-can-still-get-november-28-2026",
+      "source_url": "https://www.tomsguide.com/live/news/best-amazon-black-friday-deals-you-can-still-get-november-28-2026",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "39fc2f54c2b7fe1b9e2d12fe",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "These Black Friday streaming deals are still LIVE from $0.99 on Disney+, Hulu, HBO Max, Apple TV, Paramount+ and more",
       "retailer": null,
@@ -115,11 +193,11 @@
       "link_type": "source"
     },
     {
-      "id": "44fb20ab5950b89dc7fff79b",
+      "id": "4054c83daa05224356fda465",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Black Friday PS5 deals LIVE: I’m tracking the best deals you can still get on games, controllers, accessories and more",
+      "title": "Save over 60% on Gymshark, Lululemon and Under Armour for Cyber Monday — 11 deals I'm shopping now",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -135,17 +213,173 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/live/news/best-black-friday-ps5-deals-november-28-2026",
-      "source_url": "https://www.tomsguide.com/live/news/best-black-friday-ps5-deals-november-28-2026",
+      "url": "https://www.tomsguide.com/wellness/fitness/save-over-60-percent-on-gymshark-lululemon-and-under-armour-for-cyber-monday-11-deals-im-shopping-now",
+      "source_url": "https://www.tomsguide.com/wellness/fitness/save-over-60-percent-on-gymshark-lululemon-and-under-armour-for-cyber-monday-11-deals-im-shopping-now",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "5a4bd35c4358dac5e6b6b8e8",
+      "id": "4314cd131731caf63b619f0b",
+      "types": [
+        "new"
+      ],
+      "title": "PS5 Cyber Monday deals LIVE: I'm tracking console stock, $54 DualSense controllers and the best games from $9",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/live/news/cyber-monday-ps5-deals-november-29-2026",
+      "source_url": "https://www.tomsguide.com/live/news/cyber-monday-ps5-deals-november-29-2026",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "50cf18718f52f2aa8c9e702e",
       "types": [
         "removed"
       ],
-      "title": "Black Friday streaming deals still LIVE from $0.99 on Disney+, Hulu, HBO Max, Apple TV, Paramount+ and more",
+      "title": "I've been a gamer for 30 years, and here are the 6 nostalgic Black Friday picks I'm buying to enjoy some classic retro games this holiday season",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/gaming/ive-been-a-gamer-for-30-years-and-here-are-the-6-nostalgic-black-friday-picks-im-buying-to-enjoy-some-classic-retro-games-this-holiday-season",
+      "source_url": "https://www.tomsguide.com/gaming/ive-been-a-gamer-for-30-years-and-here-are-the-6-nostalgic-black-friday-picks-im-buying-to-enjoy-some-classic-retro-games-this-holiday-season",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "557a995377587aab43ab02cb",
+      "types": [
+        "new"
+      ],
+      "title": "9 best Cyber Monday outdoor deals from Columbia, Stanley, Yeti and more",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/home/outdoors/gear-up-for-your-next-adventure-this-cyber-monday-with-9-essential-outdoor-deals-from-columbia-stanley-yeti-and-more",
+      "source_url": "https://www.tomsguide.com/home/outdoors/gear-up-for-your-next-adventure-this-cyber-monday-with-9-essential-outdoor-deals-from-columbia-stanley-yeti-and-more",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "5999e6b384dc5985322fb063",
+      "types": [
+        "new"
+      ],
+      "title": "I use AirPods every day, and I'm grabbing this AirPods Pro 3 Cyber Monday deal for just $149",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/sales-events/airpods-pro-3-black-friday-nov-28",
+      "source_url": "https://www.tomsguide.com/sales-events/airpods-pro-3-black-friday-nov-28",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "750f30a9a84ba459ba539cfc",
+      "types": [
+        "new"
+      ],
+      "title": "FastestVPN's Black Friday deal gets you a lifetime VPN – and a FREE password manager – for just $27",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/computing/vpns/fastestvpns-black-friday-deal-gets-you-a-lifetime-vpn-and-a-free-password-manager-for-just-usd27",
+      "source_url": "https://www.tomsguide.com/computing/vpns/fastestvpns-black-friday-deal-gets-you-a-lifetime-vpn-and-a-free-password-manager-for-just-usd27",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7d146d42256d4db96838671e",
+      "types": [
+        "removed"
+      ],
+      "title": "I kitted out a discrete wireless home theater setup with Black Friday deals — and it costs $1,000",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/audio/i-kitted-out-a-discrete-wireless-home-theater-setup-with-black-friday-deals-and-it-costs-usd1-000",
+      "source_url": "https://www.tomsguide.com/audio/i-kitted-out-a-discrete-wireless-home-theater-setup-with-black-friday-deals-and-it-costs-usd1-000",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "8315e5a15bd2fa7febabfc08",
+      "types": [
+        "new"
+      ],
+      "title": "Best Amazon Cyber Monday deals live now: 53% off Bose, Roku OLED TV lowest price ever and more",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -161,17 +395,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/live/news/black-friday-streaming-deals-still-available-saturday-november-28-2026",
-      "source_url": "https://www.tomsguide.com/live/news/black-friday-streaming-deals-still-available-saturday-november-28-2026",
+      "url": "https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-29-2026",
+      "source_url": "https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-29-2026",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "684ea1910f045c780a3c54f4",
+      "id": "94983f9b2c8e07d06213917b",
       "types": [
         "removed"
       ],
-      "title": "I’m tracking the best Apple Black Friday deals still live on AirPods, MacBooks, Apple Watch and more",
+      "title": "I thought Ninja’s vertical waffle maker was a gimmick, but it transformed my breakfast game — and it just crashed to $69 for Black Friday",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -187,17 +421,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/live/news/apple-black-friday-deals-still-available-saturday-november-28-2026",
-      "source_url": "https://www.tomsguide.com/live/news/apple-black-friday-deals-still-available-saturday-november-28-2026",
+      "url": "https://www.tomsguide.com/home/i-thought-ninjas-vertical-waffle-maker-was-a-gimmick-but-it-transformed-my-breakfast-game-and-it-just-crashed-to-usd69-for-black-friday",
+      "source_url": "https://www.tomsguide.com/home/i-thought-ninjas-vertical-waffle-maker-was-a-gimmick-but-it-transformed-my-breakfast-game-and-it-just-crashed-to-usd69-for-black-friday",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "7c34cf0ed4c9b6f44f99b420",
+      "id": "9f724b3f76e62e6f775b720d",
       "types": [
         "new"
       ],
-      "title": "The best cheap VPN just got even cheaper – grab Surfshark One for $2.29 a month before it's gone",
+      "title": "Best Apple Cyber Monday deals LIVE — AirPods Max hit lowest price ever, plus discounts on MacBooks, Apple Watch and iPads",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -213,17 +447,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/computing/vpns/the-best-cheap-vpn-just-got-even-cheaper-grab-surfshark-one-for-usd2-29-a-month-before-its-gone",
-      "source_url": "https://www.tomsguide.com/computing/vpns/the-best-cheap-vpn-just-got-even-cheaper-grab-surfshark-one-for-usd2-29-a-month-before-its-gone",
+      "url": "https://www.tomsguide.com/live/news/apple-cyber-monday-deals-november-29-2026",
+      "source_url": "https://www.tomsguide.com/live/news/apple-cyber-monday-deals-november-29-2026",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "8580c83b8e724a6863c5fb2a",
+      "id": "a331a652526b7a0f4f72d7ba",
       "types": [
         "removed"
       ],
-      "title": "I’m vetting the best Nintendo Switch 2 Black Friday deals LIVE: get $50 off Mario Kart World console bundle, games from $15 and more",
+      "title": "I’ve never built flatpack furniture before, but I constructed this king-size bed on my own (with no tools), and it’s 26% off in this Black Friday sale",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -239,43 +473,43 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/live/news/best-nintendo-switch-deals-november-28-2026",
-      "source_url": "https://www.tomsguide.com/live/news/best-nintendo-switch-deals-november-28-2026",
+      "url": "https://www.tomsguide.com/home/flexispot-bed-deal-november-27-26",
+      "source_url": "https://www.tomsguide.com/home/flexispot-bed-deal-november-27-26",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "8e12c2ca9df04b12c1d9d491",
+      "id": "ae5ed181f0174da38a423b18",
       "types": [
         "new"
       ],
-      "title": "I asked ChatGPT and Claude to build me a Cyber Monday deal tracker — and there’s a clear winner",
+      "title": "Best Cyber Monday streaming deals LIVE from $0.99 on Apple TV, Disney+, Hulu, Paramount+, Peacock and more",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
-        "category": "other",
+        "category": "tv",
         "variant": null,
         "status": "price_unavailable",
         "score": 0,
-        "max_usd": null,
+        "max_usd": 500,
         "preferred_usd": null,
         "within_budget": null,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner",
-      "source_url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner",
+      "url": "https://www.tomsguide.com/live/news/cyber-monday-streaming-deals-november-29-2026",
+      "source_url": "https://www.tomsguide.com/live/news/cyber-monday-streaming-deals-november-29-2026",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "98ad8727ab3a8b2fdbafc860",
+      "id": "b7c2af95a6b00a4c8eedb08d",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "NordVPN's Black Friday deal is running out – get 27 months for just $80",
+      "title": "15 REI Black Friday jacket deals — up to 69% off The North Face, Patagonia, Arc’teryx, Columbia, and more",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -291,17 +525,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/computing/vpns/nordvpns-black-friday-deal-is-running-out-get-27-months-for-just-usd80",
-      "source_url": "https://www.tomsguide.com/computing/vpns/nordvpns-black-friday-deal-is-running-out-get-27-months-for-just-usd80",
+      "url": "https://www.tomsguide.com/wellness/fitness/black-friday-rei-jacket-deals-28-nov",
+      "source_url": "https://www.tomsguide.com/wellness/fitness/black-friday-rei-jacket-deals-28-nov",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "b21a7f9e2fbcd72c0d3c4124",
+      "id": "c7394f1d681f07b10e260746",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "Last chance! Paramount+ is just $2.99 for Black Friday, but time is running out to score this massive streaming deal",
+      "title": "Looking for a mini PC for work or running a local LLM? I’ve found 5 Black Friday deals you can still get, including $120 off Apple Mac mini",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -317,17 +551,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/entertainment/paramount-plus/last-chance-paramount-is-just-usd2-99-for-black-friday-but-time-is-running-out-to-score-this-massive-streaming-deal",
-      "source_url": "https://www.tomsguide.com/entertainment/paramount-plus/last-chance-paramount-is-just-usd2-99-for-black-friday-but-time-is-running-out-to-score-this-massive-streaming-deal",
+      "url": "https://www.tomsguide.com/computing/mini-pcs/black-friday-mini-pc-deals-november-28-2026",
+      "source_url": "https://www.tomsguide.com/computing/mini-pcs/black-friday-mini-pc-deals-november-28-2026",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "de5bf4a4968525f7f4aba326",
+      "id": "d22558da92649cd5ae129010",
       "types": [
         "new"
       ],
-      "title": "I drove the Kia Seltos and Mazda CX-30 for a week — here's the sub-$38K subcompact SUV I recommend",
+      "title": "Cyber Monday Garmin deals: This is your last chance to save up to 38% on the Forerunner, Fenix, Venu, and Instinct lines",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -343,8 +577,112 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomsguide.com/vehicle-tech/i-drove-the-kia-seltos-and-mazda-cx-30-for-a-week-heres-the-sub-usd38k-subcompact-suv-i-recommend",
-      "source_url": "https://www.tomsguide.com/vehicle-tech/i-drove-the-kia-seltos-and-mazda-cx-30-for-a-week-heres-the-sub-usd38k-subcompact-suv-i-recommend",
+      "url": "https://www.tomsguide.com/wellness/smartwatches/cyber-monday-garmin-deals",
+      "source_url": "https://www.tomsguide.com/wellness/smartwatches/cyber-monday-garmin-deals",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e05ba8c7087ea60a4ae96e8b",
+      "types": [
+        "new"
+      ],
+      "title": "I've found top sleep tracker deals from Oura, Garmin and Apple under $300 for Black Friday and I'd recommend them all for accurate and helpful sleep data",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/wellness/sleep-tech/tested-and-recommended-black-friday-cyber-monday-sleep-tracker-deals-and-sales-oura-garmin-apple",
+      "source_url": "https://www.tomsguide.com/wellness/sleep-tech/tested-and-recommended-black-friday-cyber-monday-sleep-tracker-deals-and-sales-oura-garmin-apple",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "edf9203ce1750408c550eded",
+      "types": [
+        "new"
+      ],
+      "title": "Cyber Monday TV deals are here, and these are the lowest prices you'll get on Hisense, LG, Samsung, Roku and more",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/live/news/early-cyber-monday-tv-deals-sunday-november-29-2026",
+      "source_url": "https://www.tomsguide.com/live/news/early-cyber-monday-tv-deals-sunday-november-29-2026",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fa677de35c9eef4bddd16a85",
+      "types": [
+        "removed"
+      ],
+      "title": "There are STILL major savings on the best guitar tech at Guitar Center for Black Friday including guitars, headphones and accessories",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/audio/there-are-still-major-savings-on-the-best-guitar-tech-at-guitar-center-for-black-friday-including-guitars-headphones-and-accessories",
+      "source_url": "https://www.tomsguide.com/audio/there-are-still-major-savings-on-the-best-guitar-tech-at-guitar-center-for-black-friday-including-guitars-headphones-and-accessories",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fd5ae52b1cb51299ff3a8040",
+      "types": [
+        "removed"
+      ],
+      "title": "Save up to $400 on Snow Joe, WORX, SENIX and PowerSmart snow-clearing tools at Amazon this Black Friday",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/home/amazon-black-friday-snow-blower-deals",
+      "source_url": "https://www.tomsguide.com/home/amazon-black-friday-snow-blower-deals",
       "retailer_url": null,
       "link_type": "source"
     }

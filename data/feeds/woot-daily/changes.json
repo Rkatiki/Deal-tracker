@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-29T07:59:07.647676+00:00",
+  "retrieved_at": "2026-11-29T17:12:49.908509+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,58 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "216f9612668bbc7b5de6dfb5",
-      "types": [
-        "new"
-      ],
-      "title": "Billie Razor Refills Women, 4 ct",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/billie-razor-refills-women-4-ct",
-      "source_url": "https://forums.woot.com/t/billie-razor-refills-women-4-ct/2718157",
-      "retailer_url": "https://www.woot.com/offers/billie-razor-refills-women-4-ct",
-      "link_type": "retailer"
-    },
-    {
-      "id": "9d16564c574d2235f344a7ab",
-      "types": [
-        "removed"
-      ],
-      "title": "Peet's Coffee Major Dickason's Blend, 88 K-Cups",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/peets-coffee-major-dickasons-blend-88-k-cups-1",
-      "source_url": "https://forums.woot.com/t/peets-coffee-major-dickasons-blend-88-k-cups/2703752",
-      "retailer_url": "https://www.woot.com/offers/peets-coffee-major-dickasons-blend-88-k-cups-1",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }

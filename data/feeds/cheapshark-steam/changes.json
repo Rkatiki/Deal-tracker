@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-29T07:59:07.647676+00:00",
+  "retrieved_at": "2026-11-29T17:12:49.908509+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,58 +9,5 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "2e4c8e063a90d9d8d859d751",
-      "types": [
-        "removed"
-      ],
-      "title": "Time Loader",
-      "retailer": "Steam",
-      "previous_price_cents": 119,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1301950/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=Brh0Cx4GkEXEq8NnlGjK7HpcxJ3S%2FEvBSLriNO6CIp0%3D",
-      "retailer_url": "https://store.steampowered.com/app/1301950/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ae19b13061fef85eecc4171a",
-      "types": [
-        "new"
-      ],
-      "title": "Biped",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 149,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1071870/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=RpaI73PFb%2Bp3svQNV95XlcRwlwnAhkLjGrzp98fU8YM%3D",
-      "retailer_url": "https://store.steampowered.com/app/1071870/",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
