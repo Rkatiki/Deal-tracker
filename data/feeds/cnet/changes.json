@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-30T00:52:21.997867+00:00",
+  "retrieved_at": "2026-11-30T12:24:28.611409+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,32 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "308f15036e74a54d5c6ef1f6",
-      "types": [
-        "new"
-      ],
-      "title": "Cyber Monday Meta Quest 3S Deal Knocks $53 Off and Gets You $50 Free Amazon Credit",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/cyber-monday-meta-quest-3s-deal/",
-      "source_url": "https://www.cnet.com/deals/cyber-monday-meta-quest-3s-deal/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
