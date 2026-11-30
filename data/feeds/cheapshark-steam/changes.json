@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-29T17:12:49.908509+00:00",
+  "retrieved_at": "2026-11-30T00:52:21.997867+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,162 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "2cf7cab179af15bf51a72517",
+      "types": [
+        "removed"
+      ],
+      "title": "Mortal Kombat 11 Ultimate",
+      "retailer": "Steam",
+      "previous_price_cents": 899,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/518699/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=hBzFkwXV5CCVfkjbLZexRx1fhOrxUk1Idvnte3OGtao%3D",
+      "retailer_url": "https://store.steampowered.com/app/518699/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "5e58beae9cb248908cc744c9",
+      "types": [
+        "removed"
+      ],
+      "title": "Evil Genius",
+      "retailer": "Steam",
+      "previous_price_cents": 99,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/3720/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=EzzEvAvunBxvNdePvTwnzmKDv1w8UJTueI18Ej51btY%3D",
+      "retailer_url": "https://store.steampowered.com/app/3720/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "628cea5c6a14bd66be77a66e",
+      "types": [
+        "new"
+      ],
+      "title": "SteamWorld Dig 2",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 199,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/571310/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D",
+      "retailer_url": "https://store.steampowered.com/app/571310/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "9b445ea04ddebae96608c467",
+      "types": [
+        "removed"
+      ],
+      "title": "Door Kickers",
+      "retailer": "Steam",
+      "previous_price_cents": 299,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/248610/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=Ag5ntcKmi1Iih%2FgiSbn45z%2BBdchiBCri6L82VjGeFU8%3D",
+      "retailer_url": "https://store.steampowered.com/app/248610/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "aa8ca2aae36b94b90db28742",
+      "types": [
+        "new"
+      ],
+      "title": "SteamWorld Dig",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 99,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/252410/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=BkvJBPs4PxevlFx2qM9kiis3JraICQXSMa1oWgMzOQ0%3D",
+      "retailer_url": "https://store.steampowered.com/app/252410/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "bdb9867f5f907b1856eabff3",
+      "types": [
+        "new"
+      ],
+      "title": "SteamWorld Heist",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 149,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/322190/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=7v8eMWiU1mHorPOUtLlAi91DMIWhCoquw7wSDBg%2FzkI%3D",
+      "retailer_url": "https://store.steampowered.com/app/322190/",
+      "link_type": "retailer"
+    }
+  ]
 }
