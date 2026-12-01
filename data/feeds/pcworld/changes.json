@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-01T03:15:38.113062+00:00",
+  "retrieved_at": "2026-12-01T23:15:22.902924+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -11,9 +11,35 @@
   "baseline": false,
   "events": [
     {
+      "id": "0496e1c8b94c553dc3f0fcc0",
+      "types": [
+        "removed"
+      ],
+      "title": "The best Cyber Monday deals under $25: 11 can’t-miss tech bargains",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3278024/the-best-cyber-monday-tech-deals-under-25.html",
+      "source_url": "https://www.pcworld.com/article/3278024/the-best-cyber-monday-tech-deals-under-25.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "10f8c9334616e7ad8d140a16",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "This 240Hz OLED gaming monitor for $280 is a ludicrously good Cyber Monday deal",
       "retailer": null,
@@ -37,167 +63,11 @@
       "link_type": "source"
     },
     {
-      "id": "1d3d109431729a5a6fd4d5b3",
-      "types": [
-        "removed"
-      ],
-      "title": "I’m a Nintendo Switch super-fan. Here are 10 gifts I’d buy this Cyber Monday",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3289536/the-10-best-nintendo-switch-accessories-to-buy-for-the-holidays.html",
-      "source_url": "https://www.pcworld.com/article/3289536/the-10-best-nintendo-switch-accessories-to-buy-for-the-holidays.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "213955022d6d599f7e8e9ea1",
-      "types": [
-        "removed"
-      ],
-      "title": "The 9 Anker deals you actually want this Cyber Monday",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3294365/the-9-anker-deals-you-actually-want-this-cyber-monday.html",
-      "source_url": "https://www.pcworld.com/article/3294365/the-9-anker-deals-you-actually-want-this-cyber-monday.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "2151309ca9f0dabfd36b13b3",
-      "types": [
-        "removed"
-      ],
-      "title": "10 awesome Lego kits to grab for gifts during Cyber Monday",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3290925/10-awesome-lego-kits-to-grab-for-gifts-during-cyber-monday.html",
-      "source_url": "https://www.pcworld.com/article/3290925/10-awesome-lego-kits-to-grab-for-gifts-during-cyber-monday.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "258f47d0c70bbe68c5d31f7f",
-      "types": [
-        "removed"
-      ],
-      "title": "Cyber Monday sale: Get Word, Excel, PowerPoint, Outlook, and more for life for $40",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3297679/cyber-monday-sale-get-word-excel-powerpoint-outlook-and-more-for-life-for-40.html",
-      "source_url": "https://www.pcworld.com/article/3297679/cyber-monday-sale-get-word-excel-powerpoint-outlook-and-more-for-life-for-40.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "2a284fffba684f3bbb5d9149",
-      "types": [
-        "removed"
-      ],
-      "title": "Cyber Monday is your chance to get a popular new PDF editor for life for only $35",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3297696/cyber-monday-is-your-chance-to-get-a-popular-new-pdf-editor-for-life-for-only-35.html",
-      "source_url": "https://www.pcworld.com/article/3297696/cyber-monday-is-your-chance-to-get-a-popular-new-pdf-editor-for-life-for-only-35.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "33a55b9b223096587c00efb8",
-      "types": [
-        "removed"
-      ],
-      "title": "Skip the junk: These are Amazon’s best Cyber Monday tech deals",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/1384292/best-cyber-monday-amazon-tech-deals-2026.html",
-      "source_url": "https://www.pcworld.com/article/1384292/best-cyber-monday-amazon-tech-deals-2026.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "33c988f00bc1edae6780509a",
+      "id": "1ba95802bdcec6b59b34ee41",
       "types": [
         "new"
       ],
-      "title": "Never climb a ladder again—Govee’s permanent outdoor lights are $100 off",
+      "title": "Sony’s best noise-cancelling headphones hit new low (now $119 off)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -213,15 +83,67 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/3302130/never-climb-a-ladder-again-govees-permanent-outdoor-lights-are-100-off.html",
-      "source_url": "https://www.pcworld.com/article/3302130/never-climb-a-ladder-again-govees-permanent-outdoor-lights-are-100-off.html",
+      "url": "https://www.pcworld.com/article/3298881/sonys-best-noise-cancelling-headphones-hit-new-low-now-119-off.html",
+      "source_url": "https://www.pcworld.com/article/3298881/sonys-best-noise-cancelling-headphones-hit-new-low-now-119-off.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1bb223409d76e9530221acc3",
+      "types": [
+        "new"
+      ],
+      "title": "Today’s best laptop deals: Save big on work, school, home use, and gaming",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "source_url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "29cac41d81546b440dc964ef",
+      "types": [
+        "removed"
+      ],
+      "title": "7 Cyber Monday streaming deals to avoid (and the better deals I’d grab instead)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3297437/7-cyber-monday-streaming-deals-to-avoid-and-the-better-deals-id-grab-instead.html",
+      "source_url": "https://www.pcworld.com/article/3297437/7-cyber-monday-streaming-deals-to-avoid-and-the-better-deals-id-grab-instead.html",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "3594b6472e52bfd6731a8dd6",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Cyber Monday’s best gaming monitor deal: Alienware’s next-gen ultrawide OLED for $650",
       "retailer": null,
@@ -245,35 +167,9 @@
       "link_type": "source"
     },
     {
-      "id": "4aea37f196b8b4150a49e148",
-      "types": [
-        "removed"
-      ],
-      "title": "Cancel Microsoft 365 and get the same apps for life for a one-time payment of $100",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3297653/cancel-microsoft-365-and-get-the-same-apps-for-life-for-a-one-time-payment-of-100.html",
-      "source_url": "https://www.pcworld.com/article/3297653/cancel-microsoft-365-and-get-the-same-apps-for-life-for-a-one-time-payment-of-100.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "622969c8cde9fff6d33e0659",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Score Anker’s 100W USB-C cables for just $5 each during Cyber Monday",
       "retailer": null,
@@ -299,7 +195,7 @@
     {
       "id": "631febdd7b964dfd21c742b3",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "This $475 Acer laptop is a Cyber Monday treat for tab hoarders",
       "retailer": null,
@@ -325,7 +221,7 @@
     {
       "id": "63a353e56c97e011f61d39d9",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Get a Windows 11 Home key for $48 instead of $140 during Cyber Monday",
       "retailer": null,
@@ -351,7 +247,7 @@
     {
       "id": "71778af4d2b4b3eae3bd86ea",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Here’s the ultimate cheap Cyber Monday VPN + antivirus + password manager combo",
       "retailer": null,
@@ -377,7 +273,7 @@
     {
       "id": "7a05ba76a9be1481e9aff5db",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Get Superdanny’s loaded 16-in-1 tower power strip for an absurdly cheap $20",
       "retailer": null,
@@ -403,7 +299,7 @@
     {
       "id": "7e2a7e5c7c5899b41057b0c2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "This Acer Copilot+ laptop lasted 17 hours in our tests—and it’s $200 off",
       "retailer": null,
@@ -427,37 +323,11 @@
       "link_type": "source"
     },
     {
-      "id": "89b7f0923a8a05be028b81c5",
-      "types": [
-        "removed"
-      ],
-      "title": "Black Friday is your chance to get a $1,499.99 HP EliteBook for $430",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3297629/black-friday-is-your-chance-to-get-a-1499-99-hp-elitebook-for-430.html",
-      "source_url": "https://www.pcworld.com/article/3297629/black-friday-is-your-chance-to-get-a-1499-99-hp-elitebook-for-430.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "8aeea9758846fd3b6969e54f",
+      "id": "85f87991bf6dff2002555017",
       "types": [
         "new"
       ],
-      "title": "I hate the Cyber Monday Chromebook deals, except this $246 one",
+      "title": "DJI too pricey? This 4K drone with 84-min flights is only $90 today",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -473,15 +343,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/3302198/i-hate-the-cyber-monday-chromebook-deals-except-this-246-one.html",
-      "source_url": "https://www.pcworld.com/article/3302198/i-hate-the-cyber-monday-chromebook-deals-except-this-246-one.html",
+      "url": "https://www.pcworld.com/article/3303226/dji-too-pricey-this-4k-drone-with-84-min-flights-is-only-90-today.html",
+      "source_url": "https://www.pcworld.com/article/3303226/dji-too-pricey-this-4k-drone-with-84-min-flights-is-only-90-today.html",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "a8cfab48659413cf2e82725a",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Our top-ranked Windows antivirus is just $15 for 5 devices for Cyber Monday",
       "retailer": null,
@@ -505,11 +375,11 @@
       "link_type": "source"
     },
     {
-      "id": "a95b37e198ba9a5ce26b83fc",
+      "id": "d5351b00fdb9150bf5736e62",
       "types": [
         "removed"
       ],
-      "title": "Missed Black Friday? Office 2024 Pro Plus and Windows 11 Pro are still $44.97 together.",
+      "title": "Best Cyber Monday laptop deals: Save on notebooks while you still can",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -525,43 +395,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/3297611/missed-black-friday-office-2024-pro-plus-and-windows-11-pro-are-still-44-97-together.html",
-      "source_url": "https://www.pcworld.com/article/3297611/missed-black-friday-office-2024-pro-plus-and-windows-11-pro-are-still-44-97-together.html",
+      "url": "https://www.pcworld.com/article/1382155/best-black-friday-laptop-deals-2026.html",
+      "source_url": "https://www.pcworld.com/article/1382155/best-black-friday-laptop-deals-2026.html",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "b678fcbe11e05edee5cdce6a",
-      "types": [
-        "removed"
-      ],
-      "title": "Best Cyber Monday monitor deals: The perfect PC upgrade for 2026",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/1383757/best-cyber-monday-monitor-deals-2026.html",
-      "source_url": "https://www.pcworld.com/article/1383757/best-cyber-monday-monitor-deals-2026.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c8c7cd6d194b6f3591924c3e",
+      "id": "d6e88284ce91177016ba8cc1",
       "types": [
         "new"
       ],
-      "title": "Norton 360 Deluxe, our favorite antivirus, is a hefty 86% off during Cyber Monday",
+      "title": "Block ads on up to 9 family devices for life with this $14.97 Cyber Week deal",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -577,17 +421,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/3302250/sweet-norton-360-deluxe-is-a-hefty-86-off-during-cyber-monday.html",
-      "source_url": "https://www.pcworld.com/article/3302250/sweet-norton-360-deluxe-is-a-hefty-86-off-during-cyber-monday.html",
+      "url": "https://www.pcworld.com/article/3297932/block-ads-on-up-to-9-family-devices-for-life-with-this-14-97-cyber-week-deal.html",
+      "source_url": "https://www.pcworld.com/article/3297932/block-ads-on-up-to-9-family-devices-for-life-with-this-14-97-cyber-week-deal.html",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "ee90e53fa2d36c341ca8b744",
+      "id": "dae54e5ddcd1dc6b99ea3071",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "This Black Friday deal is still live: Get Microsoft Office and Windows 11 Pro for life for $29",
+      "title": "Samsung’s 34-inch ultrawide monitor just hit $190, a new low price",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -603,8 +447,34 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/3297674/this-black-friday-deal-is-still-live-get-microsoft-office-and-windows-11-pro-for-life-for-29.html",
-      "source_url": "https://www.pcworld.com/article/3297674/this-black-friday-deal-is-still-live-get-microsoft-office-and-windows-11-pro-for-life-for-29.html",
+      "url": "https://www.pcworld.com/article/3303059/samsungs-34-inch-ultrawide-monitor-just-hit-190-a-new-low-price.html",
+      "source_url": "https://www.pcworld.com/article/3303059/samsungs-34-inch-ultrawide-monitor-just-hit-190-a-new-low-price.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e27ed05caf6d089aa8a56fd1",
+      "types": [
+        "removed"
+      ],
+      "title": "13 boring (but practical) tech accessory deals to grab during Cyber Monday",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3278025/best-amazon-cyber-monday-accessory-deals-2026.html",
+      "source_url": "https://www.pcworld.com/article/3278025/best-amazon-cyber-monday-accessory-deals-2026.html",
       "retailer_url": null,
       "link_type": "source"
     }

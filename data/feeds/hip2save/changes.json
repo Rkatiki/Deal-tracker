@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-01T03:15:38.113062+00:00",
+  "retrieved_at": "2026-12-01T23:15:22.902924+00:00",
   "source": {
     "id": "hip2save",
     "name": "Hip2Save",
@@ -11,11 +11,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "097e5d7f0491c3c73df8cd20",
+      "id": "0395a2215617a782d0e40e43",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "lululemon Black Friday Bag Sale | Popular Styles from $29 Shipped (Reg. $58)",
+      "title": "Team-Fave Lancôme Mascaras from $13 Shipped on Amazon (Reg. $30)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -31,15 +31,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/lululemon-bags/",
-      "source_url": "https://hip2save.com/deals/lululemon-bags/",
+      "url": "https://hip2save.com/deals/lancome-mascara/",
+      "source_url": "https://hip2save.com/deals/lancome-mascara/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "06ca68fcad734f29641d5bbf",
+      "types": [
+        "new"
+      ],
+      "title": "Up to 80% Off Macys Dinnerware Sets | 12-Piece Set Only $15.86 (Reg. $92)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/macys-dinnerware/",
+      "source_url": "https://hip2save.com/deals/macys-dinnerware/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "0a5c26b0f373a9cd10bf2edf",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Doritos Snack Bags 10-Count Just $3.88 Shipped on Amazon",
       "retailer": null,
@@ -63,11 +89,11 @@
       "link_type": "source"
     },
     {
-      "id": "0eafb4d35f83b10a20d7ce43",
+      "id": "0aa54fcf92094441ef36bfc3",
       "types": [
         "removed"
       ],
-      "title": "Mrs. Meyer’s Hand Soap Just $2.97 Shipped on Amazon",
+      "title": "Last Chance to Shop Kohl’s Cyber Monday Deals (Stackable Coupons + $15 Kohl’s Cash)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -83,15 +109,93 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/mrs-meyers-hand-soap/",
-      "source_url": "https://hip2save.com/deals/mrs-meyers-hand-soap/",
+      "url": "https://hip2save.com/deals/kohls-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/kohls-cyber-monday/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "0cad29331828d52104ad3d9b",
+      "types": [
+        "new"
+      ],
+      "title": "Sam’s Club Cyber Monday Sale | Save BIG on Ninja, Bissell, Oral-B, & More",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/sams-club-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/sams-club-cyber-monday/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "0fee83f25fb4609fa5209de3",
+      "types": [
+        "new"
+      ],
+      "title": "Last Chance: Up to 60% Off Old Navy Cyber Monday Sale",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/old-navy-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/old-navy-cyber-monday/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "116747f1d50b3c4a894f29bd",
+      "types": [
+        "new"
+      ],
+      "title": "Feed 10 People for ONLY $35 w/ Walmart’s Holiday Ham or Turkey Meals!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/walmart-holiday-meal/",
+      "source_url": "https://hip2save.com/deals/walmart-holiday-meal/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "135f63447d936f7b81067cfa",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Dawn Powerwash 4-Pack Only $10.66 Shipped on Amazon",
       "retailer": null,
@@ -115,11 +219,11 @@
       "link_type": "source"
     },
     {
-      "id": "15b5a7070fab980a93b020e6",
+      "id": "182a4d194a00efebba6d1c8b",
       "types": [
         "new"
       ],
-      "title": "Nordstrom Cyber Monday Sale Live NOW | Up to 60% Off Shoes, Sweaters & More!",
+      "title": "Sun Joe Electric Pressure Washer Just $69.98 on SamsClub.com",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -135,67 +239,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/nordstrom-cyber-monday/",
-      "source_url": "https://hip2save.com/deals/nordstrom-cyber-monday/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "17a9d79d859b2b7a5f78dded",
-      "types": [
-        "removed"
-      ],
-      "title": "Magic Doodle Writing Tablet 2-Pack Just $5.59 on Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/magic-doodle-board/",
-      "source_url": "https://hip2save.com/deals/magic-doodle-board/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "19a733463a17e7e3865516f4",
-      "types": [
-        "removed"
-      ],
-      "title": "Gua Sha & Jade Roller Set Just $3.73 on Amazon | Beauty Lovers Stocking Stuffer",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/product-reviews/gua-sha-skincare-tool/",
-      "source_url": "https://hip2save.com/product-reviews/gua-sha-skincare-tool/",
+      "url": "https://hip2save.com/deals/sun-joe-pressure-washer/",
+      "source_url": "https://hip2save.com/deals/sun-joe-pressure-washer/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "1b63041b3a523f3fabcfa057",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Kohl’s Has The Best White Elephant Gift Ideas (And Start at $7!)",
       "retailer": null,
@@ -219,35 +271,9 @@
       "link_type": "source"
     },
     {
-      "id": "1bdb528f05aced521c50a590",
-      "types": [
-        "removed"
-      ],
-      "title": "Up to 50% Off Nike Hoodies on Zappos.com + FREE Shipping",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/zappos-nike/",
-      "source_url": "https://hip2save.com/deals/zappos-nike/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "1bf251165f729e4991ec4e73",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Beekeeper’s Naturals Cough Syrup $6 Shipped for Amazon Prime Members (Reg. $10)",
       "retailer": null,
@@ -273,7 +299,7 @@
     {
       "id": "1c8c7f97217a9dffb4208347",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "GO! Grinch Gain Scent Beads Just $4.97 After Walmart Cash (Reg. $10!)",
       "retailer": null,
@@ -297,35 +323,9 @@
       "link_type": "source"
     },
     {
-      "id": "1f632a1619279a4dfaaa1767",
-      "types": [
-        "new"
-      ],
-      "title": "RUN! Minky Couture Cyber Monday Doorbuster: $289 Santa Blanket ONLY $99 Shipped",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/minky-couture-blankets/",
-      "source_url": "https://hip2save.com/deals/minky-couture-blankets/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "20c5303b78834b085fedc632",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Nordstrom Rack Cyber Monday Sale | Up to 90% Off Clothing, Jewelry & More!",
       "retailer": null,
@@ -349,11 +349,11 @@
       "link_type": "source"
     },
     {
-      "id": "2216b283055e931ebfbf1ca4",
+      "id": "21d188d0d4a606c96bd2555b",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Hollister Black Friday Sale Extended | Up to 50% Off Jeans, Hoodies & More",
+      "title": "Wayfair Spring Cyber Week Sale + Free Shipping = Up to 75% Off Furniture",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -369,41 +369,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/hollister-black-friday/",
-      "source_url": "https://hip2save.com/deals/hollister-black-friday/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "2277d5faba59440c876fa916",
-      "types": [
-        "removed"
-      ],
-      "title": "This Fun UNO Advent Calendar Is Only $9.99 on Amazon (Reg. $25)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/uno-advent-calendar/",
-      "source_url": "https://hip2save.com/deals/uno-advent-calendar/",
+      "url": "https://hip2save.com/deals/wayfair-cyber-week-sale/",
+      "source_url": "https://hip2save.com/deals/wayfair-cyber-week-sale/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "23c3ae9d436ed2bab105a70f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Neutrogena Hydro Boost Night Serum JUST $6.69 Shipped on Amazon (Reg. $27)",
       "retailer": null,
@@ -427,11 +401,11 @@
       "link_type": "source"
     },
     {
-      "id": "287d251f638b9fba63749791",
+      "id": "2906d8139c2d6623788b9bfa",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "NEW Walmart Flash Deals | Up to 65% Off Crocs, iPads, & More",
+      "title": "Bissell TurboClean Carpet Cleaner from $79.99 Shipped (Reg. $124)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -447,17 +421,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/walmart-flash-deals/",
-      "source_url": "https://hip2save.com/deals/walmart-flash-deals/",
+      "url": "https://hip2save.com/deals/bissell-carpet-cleaner/",
+      "source_url": "https://hip2save.com/deals/bissell-carpet-cleaner/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "2c005a6e972b50b9a3abdae0",
+      "id": "2d64c666faefc64653e0602a",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Clinique Dramatically Different Hydrating Jelly Only $19 Shipped on Amazon (Reg. $49)",
+      "title": "e.l.f. Cosmetics Mystery Boxes From $25 | 6 Full-Size Beauty Faves in Every Box (While Supplies Last)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -473,17 +447,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/amazon-clinique/",
-      "source_url": "https://hip2save.com/deals/amazon-clinique/",
+      "url": "https://hip2save.com/deals/elf-cosmetics/",
+      "source_url": "https://hip2save.com/deals/elf-cosmetics/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "315a30a152574a634a4fed2f",
+      "id": "2eb3409b08d027b11da9e538",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Walmart’s Cyber Monday NeeDoh & Pokémon Drops",
+      "title": "THREE Gratitude Journals Only $23.98 Shipped – Just $7.99 EACH!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -499,17 +473,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/walmart-needoh/",
-      "source_url": "https://hip2save.com/deals/walmart-needoh/",
+      "url": "https://hip2save.com/deals/gratitude-journal/",
+      "source_url": "https://hip2save.com/deals/gratitude-journal/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "37da44a2f6fc8aa24ffde906",
+      "id": "32756f004085ed4444b84b36",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Last Chance for Kobalt Mini Tool Boxes for $14.98 Shipped on Lowes.com",
+      "title": "Shop Best Buy’s Cyber Week Deals NOW | Save BIG on HP, Sony, Samsung & More",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -525,15 +499,119 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/kobalt-mini-tool-boxes/",
-      "source_url": "https://hip2save.com/deals/kobalt-mini-tool-boxes/",
+      "url": "https://hip2save.com/deals/best-buy-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/best-buy-cyber-monday/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "3539d215a86dbe9f5fdf5694",
+      "types": [
+        "new"
+      ],
+      "title": "Mainstays King & Queen Bed in a Bag Sets Only $28 on Walmart.com",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/walmart-bedding/",
+      "source_url": "https://hip2save.com/deals/walmart-bedding/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "392889dcfe92b425d4cfad9b",
+      "types": [
+        "new"
+      ],
+      "title": "Over 70% Off Linens & Hutch Comforter Sets + FREE Shipping",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/linens-and-hutch-comforter/",
+      "source_url": "https://hip2save.com/deals/linens-and-hutch-comforter/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "3b777dbdef3e518cc7544b38",
+      "types": [
+        "new"
+      ],
+      "title": "Get an iPhone 16e from Metro by T-Mobile w/ $55/Month Unlimited 5G Service",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/metro-by-t-mobile/",
+      "source_url": "https://hip2save.com/deals/metro-by-t-mobile/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "3e743080ad5ec0e8c100556e",
+      "types": [
+        "new"
+      ],
+      "title": "Gui Gui by Salish Matter 120-Piece Mega Slime Pack $40 Shipped on Walmart.com (Reg. $100!)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/gui-gui/",
+      "source_url": "https://hip2save.com/deals/gui-gui/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "40fcc9ba88140043ee4da506",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "ULTA Cyber Monday Sale + RARE Coupon = Hot Deals on tarte, Sol de Janeiro & More",
       "retailer": null,
@@ -559,9 +637,9 @@
     {
       "id": "41f6b6ff61da4b1caedfb48d",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Walmart’s Cyber Monday Deals Are Finally Here & Selling Fast – Online Only!",
+      "title": "15 Top Walmart Cyber Monday Deals You Can Still Score, Including $10 Sweaters!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -583,9 +661,35 @@
       "link_type": "source"
     },
     {
-      "id": "431d87f4f26ff36cbadbed74",
+      "id": "42d34ffd9b68a9aeb489c3d6",
       "types": [
         "new"
+      ],
+      "title": "Hurry! 1-Year BJ’s Membership ONLY $9 (Reg. $60) – Ends Tonight",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/bjs-membership/",
+      "source_url": "https://hip2save.com/deals/bjs-membership/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "431d87f4f26ff36cbadbed74",
+      "types": [
+        "removed"
       ],
       "title": "Cheetos Puffs 40-Pack Only $10 Shipped on Amazon (Reg. $23)",
       "retailer": null,
@@ -609,9 +713,61 @@
       "link_type": "source"
     },
     {
-      "id": "45d0810a9c94bec58f747180",
+      "id": "45351edda934ac7e7708c7f8",
+      "types": [
+        "removed"
+      ],
+      "title": "Turn Your Favorite Photos Into Gifts for Just $4.50 Each at Walgreens!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/walgreens-photo-tilepix/",
+      "source_url": "https://hip2save.com/deals/walgreens-photo-tilepix/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "45823c584f84d6e13413fead",
       "types": [
         "new"
+      ],
+      "title": "Jet-Puffed Marshmallow Bits Shaker Only $1.34 Shipped on Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/jet-puffed-marshmallow-bits/",
+      "source_url": "https://hip2save.com/deals/jet-puffed-marshmallow-bits/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "45d0810a9c94bec58f747180",
+      "types": [
+        "removed"
       ],
       "title": "Kate Spade Cyber Monday Sale + Free Shipping | Wristlets Only $22.50 Shipped (Reg. $99)",
       "retailer": null,
@@ -635,37 +791,11 @@
       "link_type": "source"
     },
     {
-      "id": "48161e267dd009b64c8c55ff",
-      "types": [
-        "removed"
-      ],
-      "title": "BOGO 50% Off Target Beauty Sets | Gift Ideas from $7.99 Each",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/target-beauty-gift-sets/",
-      "source_url": "https://hip2save.com/deals/target-beauty-gift-sets/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "48dd4f9367e97a011ed9c35c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Fahlo Black Friday Sale | Tracking Bracelets ONLY $10 Shipped",
+      "title": "Fahlo Tracking Bracelets ONLY $10 Shipped (Unique Stocking Stuffer!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -687,11 +817,11 @@
       "link_type": "source"
     },
     {
-      "id": "4b12f916beadf2e2c5b526df",
+      "id": "4996d12b7bdc31dde2c66553",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "Macy’s Cyber Monday Sale | Up to 70% Off Cozy Home Finds, Toys, Beauty & More",
+      "title": "Smart Bird Feeder Only $29.69 Shipped on Amazon (Get Alerts Sent Straight To Your Phone!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -707,17 +837,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/macys-cyber-monday/",
-      "source_url": "https://hip2save.com/deals/macys-cyber-monday/",
+      "url": "https://hip2save.com/deals/wansview-smart-bird-feeder/",
+      "source_url": "https://hip2save.com/deals/wansview-smart-bird-feeder/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "4b69c987c5e32f1a63f04caa",
+      "id": "4afe8b44b8593cb86560b963",
       "types": [
         "removed"
       ],
-      "title": "Women’s Heated Vest Only $34.99 Shipped on Amazon (Reg. $50)",
+      "title": "Walmart’s $10 No Boundaries Sweaters Are Giving Major Designer Vibes!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -733,15 +863,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/heated-vest-amazon/",
-      "source_url": "https://hip2save.com/deals/heated-vest-amazon/",
+      "url": "https://hip2save.com/deals/no-boundaries-sweater/",
+      "source_url": "https://hip2save.com/deals/no-boundaries-sweater/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "4bf469b73ba3781dc86a0bba",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today Only: Up to 80% Off Video Games + FREE Shipping for Prime Members",
       "retailer": null,
@@ -765,37 +895,11 @@
       "link_type": "source"
     },
     {
-      "id": "4faf5e4fc85f2f53914c3e9b",
-      "types": [
-        "removed"
-      ],
-      "title": "Old Spice Men’s Deodorant 3-Pack Just $6 Shipped on Amazon (Reg. $13)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/amazon-old-spice-deodorant/",
-      "source_url": "https://hip2save.com/deals/amazon-old-spice-deodorant/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "4fc7a90ecf159e67d4a36638",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Makeup Brush & Blending Sponge 12-Piece Set Only $4 on Amazon",
+      "title": "Makeup Brush & Blending Sponge 12-Piece Set Only $4.79 on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -817,35 +921,9 @@
       "link_type": "source"
     },
     {
-      "id": "517c5def0ec7fdbad02491fa",
-      "types": [
-        "removed"
-      ],
-      "title": "50% Off Maybelline Lash Sensational Sky High Mascaras on Amazon – As Low As $6.86 Shipped (Reg. $14)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/maybelline-sky-high-mascara/",
-      "source_url": "https://hip2save.com/deals/maybelline-sky-high-mascara/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "5311550e3fb0233095baf987",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "How Cute Are Walmart’s Christmas Icon Glasses?! Grab Them for Under $5 Each!",
       "retailer": null,
@@ -869,37 +947,11 @@
       "link_type": "source"
     },
     {
-      "id": "5332714a817dcbdc66cc0202",
-      "types": [
-        "removed"
-      ],
-      "title": "FIVE ULTA Sweet & Shimmer Minis Just $4.50 (Perfect Teen Stocking Stuffers!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/ulta-beauty-sweet-and-shimmer/",
-      "source_url": "https://hip2save.com/deals/ulta-beauty-sweet-and-shimmer/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "53c73b3c1ac3c20513487bc4",
+      "id": "5892bb34178b01b8cb3952dc",
       "types": [
         "new"
       ],
-      "title": "*RARE* 30% Off Quince Cyber Monday + Free Shipping | Boxy Tee Just $12.50 Shipped",
+      "title": "Crocs Cyber Monday Deal: TWO Pairs Just $50 Shipped – Christmas Gift Ideas!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -915,17 +967,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/quince-cyber-monday/",
-      "source_url": "https://hip2save.com/deals/quince-cyber-monday/",
+      "url": "https://hip2save.com/deals/crocs-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/crocs-cyber-monday/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "5707b32b885c94edd5348d18",
+      "id": "5bb3331d852641aa16b6f6a9",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "EXTRA 50% Off New Balance Sale Shoes + Free Shipping (Sizes Are Going Fast!)",
+      "title": "BOGO 50% Off Hallmark Character Ornaments + FREE Shipping",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -941,93 +993,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/new-balance-shoes/",
-      "source_url": "https://hip2save.com/deals/new-balance-shoes/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5a362b5cb743e8b5effd4b3f",
-      "types": [
-        "removed"
-      ],
-      "title": "*HOT* Disney+ & Hulu ONLY $4.99/Month for a YEAR (New & Returning Customers!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/disney-plus-hulu-bundle/",
-      "source_url": "https://hip2save.com/deals/disney-plus-hulu-bundle/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5d0d3df0323d568992327beb",
-      "types": [
-        "removed"
-      ],
-      "title": "Kohl’s Has BIG Price Drops on LEGO Sets (Starting at $3.99!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/kohls-legos/",
-      "source_url": "https://hip2save.com/deals/kohls-legos/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5e0202c9bd155c1801c3b0e3",
-      "types": [
-        "removed"
-      ],
-      "title": "Flat Hair Clips 10-Pack Just $5.99 on Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/claw-clips/",
-      "source_url": "https://hip2save.com/deals/claw-clips/",
+      "url": "https://hip2save.com/deals/hallmark-ornaments/",
+      "source_url": "https://hip2save.com/deals/hallmark-ornaments/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "5f357a6e6055d870b8185121",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Home Depot Cyber Monday Sale | Up to 50% Off Holiday Decor, Tools, Appliances & More!",
       "retailer": null,
@@ -1051,11 +1025,11 @@
       "link_type": "source"
     },
     {
-      "id": "617d6f624e2c518f40590f89",
+      "id": "5f8cea6f5db430c41bc73615",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "Amazon Kids Electric Ride-Ons from $159.99 Shipped | Land Rover, BMW, Porsche & More",
+      "title": "Acrylic Paint Markers 36-Pack Only $8.98 Shipped on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1071,15 +1045,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/amazon-ride-on-toys/",
-      "source_url": "https://hip2save.com/deals/amazon-ride-on-toys/",
+      "url": "https://hip2save.com/deals/artistro-paint-pens/",
+      "source_url": "https://hip2save.com/deals/artistro-paint-pens/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "619cc6ca7bd02c41c2433c09",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "3-in-1 Kids Art Easel Bundles from $59.84 Shipped on Amazon",
       "retailer": null,
@@ -1103,9 +1077,61 @@
       "link_type": "source"
     },
     {
-      "id": "63cacd3f445dfae0cf69f469",
+      "id": "61c8f695a870cb2380216b60",
       "types": [
         "new"
+      ],
+      "title": "Last Chance to Save on Our Fave Personalized Name Necklace!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/product-reviews/name-necklace/",
+      "source_url": "https://hip2save.com/product-reviews/name-necklace/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "6330b920b7b78e9239f04105",
+      "types": [
+        "removed"
+      ],
+      "title": "This $19 Walmart Tote is Water-Resistant, Carries a Ton & Has Serious Hulken Vibes!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/walmart-folding-rolling-tote/",
+      "source_url": "https://hip2save.com/deals/walmart-folding-rolling-tote/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "63cacd3f445dfae0cf69f469",
+      "types": [
+        "removed"
       ],
       "title": "BaubleBar Cyber Monday Sale = $10 Bracelets (Including Disney!)",
       "retailer": null,
@@ -1129,11 +1155,11 @@
       "link_type": "source"
     },
     {
-      "id": "66c6f406c443576811cae0dc",
+      "id": "64695b1a626d5893d78d1012",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "FOUR Touchland Sprays + Crocs Case Just $31 Shipped on Amazon ($70 Value!)",
+      "title": "5-Foot Giant Elf on the Shelf Dolls Only $99 Shipped at Lowe’s (Reg. $149!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1149,15 +1175,145 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/amazon-touchland/",
-      "source_url": "https://hip2save.com/deals/amazon-touchland/",
+      "url": "https://hip2save.com/deals/life-size-elf-on-the-shelf/",
+      "source_url": "https://hip2save.com/deals/life-size-elf-on-the-shelf/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "64bfc94a1b730fdc99a6c645",
+      "types": [
+        "new"
+      ],
+      "title": "Einstein Bros. Bagels: FREE Bagel & Shmear Today + 12 Days of Holiday Deals!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/einstein-bagels-coupons/",
+      "source_url": "https://hip2save.com/deals/einstein-bagels-coupons/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "64cfa022167b36fe32b6fcad",
+      "types": [
+        "new"
+      ],
+      "title": "Doughlicious Advent Calendar Only $11.99 at Target",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/doughlicious-frozen-advent-calendar/",
+      "source_url": "https://hip2save.com/deals/doughlicious-frozen-advent-calendar/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "66751e9b83c624b76fe0daf4",
+      "types": [
+        "new"
+      ],
+      "title": "Get Over $270 of Allure Beauty Products for Just $15 Shipped!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/allure-beauty-box/",
+      "source_url": "https://hip2save.com/deals/allure-beauty-box/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "68b43795f1e76357935fcecb",
+      "types": [
+        "removed"
+      ],
+      "title": "Get the High-End Vuori Wide-Leg Look on Amazon for $27!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/amazon-womens-wide-leg-pants/",
+      "source_url": "https://hip2save.com/deals/amazon-womens-wide-leg-pants/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "68dd765e1be2eba95bc8d65b",
+      "types": [
+        "new"
+      ],
+      "title": "Quaker Oatmeal Cereal 3-Pack Only $5 Shipped on Amazon ($1.67 Each)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/quaker-oatmeal-squares-cereal/",
+      "source_url": "https://hip2save.com/deals/quaker-oatmeal-squares-cereal/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "6b3b6a851be659b3dd918fff",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "MaryRuth’s Liquid Morning Multivitamin Only $21.57 Shipped on Amazon (Reg. $43)",
       "retailer": null,
@@ -1181,11 +1337,11 @@
       "link_type": "source"
     },
     {
-      "id": "6e0ca9e3b269388e97474ad2",
+      "id": "6b648f3d3e338ee19491c2b0",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Best Target Sales This Week | HOT Cyber Monday Deals On Toys, Appliances + Gift Cards",
+      "title": "JLab Wireless Earbuds & Headphones from $14.53 on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1201,17 +1357,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/target-sales-this-week/",
-      "source_url": "https://hip2save.com/deals/target-sales-this-week/",
+      "url": "https://hip2save.com/deals/jlab-wireless-headphones/",
+      "source_url": "https://hip2save.com/deals/jlab-wireless-headphones/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "6e87ebc0fb2c71e55cc72c1c",
+      "id": "6e0c477a6fc3f77a8fcde2b6",
       "types": [
         "removed"
       ],
-      "title": "Today ONLY: Brooks Running Shoes from $53.89 Shipped (Reg. $140)",
+      "title": "Lands’ End Cyber Monday | Score Up to 85% Off + Free Shipping Today!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1227,15 +1383,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/brooks-running-shoes/",
-      "source_url": "https://hip2save.com/deals/brooks-running-shoes/",
+      "url": "https://hip2save.com/deals/lands-end-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/lands-end-cyber-monday/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "6fbe6bf0aafc9a9ecedf3962",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Fritos Corn Chips 40-Count Only $10 Shipped on Amazon",
       "retailer": null,
@@ -1259,35 +1415,9 @@
       "link_type": "source"
     },
     {
-      "id": "6fd94a751285990fb365de0f",
-      "types": [
-        "removed"
-      ],
-      "title": "Physician’s Choice Collagen Peptides Only $9.74 Shipped on Amazon (Reg. $20)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/physicians-choice-collagen/",
-      "source_url": "https://hip2save.com/deals/physicians-choice-collagen/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "70726a6f85ab3dde3aae010f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "ULTA Beauty Advent Calendars Start UNDER $10",
       "retailer": null,
@@ -1311,11 +1441,11 @@
       "link_type": "source"
     },
     {
-      "id": "713cbe130d24b3580cc86f41",
+      "id": "70cc6ceb61e738701d82bd0d",
       "types": [
         "new"
       ],
-      "title": "Under Armour Cyber Monday Sale | Up to 70% Off Clothing & Shoes + FREE Shipping",
+      "title": "12 Days of Socks Sets Just $10 on Walmart.com (Reg. $25)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1331,41 +1461,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/under-armour-cyber-monday/",
-      "source_url": "https://hip2save.com/deals/under-armour-cyber-monday/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "71c708318cf290d55742ba6e",
-      "types": [
-        "removed"
-      ],
-      "title": "Funko Pop! Cyber Week Sale : Up to 70% Off + Buy More, Save More!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/funko-pop-figures/",
-      "source_url": "https://hip2save.com/deals/funko-pop-figures/",
+      "url": "https://hip2save.com/deals/walmart-12-days-of-socks-sets/",
+      "source_url": "https://hip2save.com/deals/walmart-12-days-of-socks-sets/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "7457e61caa01e17159f6516e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Starbucks Coffee & Protein 12-Pack Just $19 Shipped on Amazon | Only $1.60 Per Bottle!",
       "retailer": null,
@@ -1391,7 +1495,7 @@
     {
       "id": "748e6b9d6d67c59b2b23a9f8",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "LAST CHANCE: 10 HOT Cyber Monday Streaming Deals From 99¢/Month!",
       "retailer": null,
@@ -1415,11 +1519,11 @@
       "link_type": "source"
     },
     {
-      "id": "789b454fc338a2eb62067533",
+      "id": "7b354c7b1eb8ccc878775769",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "CVS Custom Photo Mugs Only $8 + FREE Pickup",
+      "title": "Victoria’s Secret Cyber Monday Beauty Deals End Tonight | Up to 60% Off + Free Shipping Offer",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1435,17 +1539,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/cvs-photo-mugs/",
-      "source_url": "https://hip2save.com/deals/cvs-photo-mugs/",
+      "url": "https://hip2save.com/deals/victorias-secret-beauty-products/",
+      "source_url": "https://hip2save.com/deals/victorias-secret-beauty-products/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "7b7c6e770f1d4b657e049170",
+      "id": "7b473ff76548b1108665fc9b",
       "types": [
         "new"
       ],
-      "title": "Highly-Rated Makeup Sponge 5-Pack Only $2.56 Shipped on Amazon",
+      "title": "BIOptimizers Cyber Monday Sale: Up to 40% Off Collin’s Go-To Magnesium + More!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1461,15 +1565,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/beakey-makeup-sponges/",
-      "source_url": "https://hip2save.com/deals/beakey-makeup-sponges/",
+      "url": "https://hip2save.com/deals/bioptimizers-supplements/",
+      "source_url": "https://hip2save.com/deals/bioptimizers-supplements/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "7ce44858f4429d8130d9cb61",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Kohl’s Tek Gear Hooded Jacket Only $18.89 – Looks Like $200 lululemon Jacket!",
       "retailer": null,
@@ -1495,9 +1599,9 @@
     {
       "id": "7d33cafe25d5b88c2534609f",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "*HOT* Anthropologie Extra 60% Off Sale: Score Cute Finds from Just $5!",
+      "title": "Anthropologie Extra 50% Off Sale Items",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1519,61 +1623,9 @@
       "link_type": "source"
     },
     {
-      "id": "7e51c257ad1cf8ef544e5251",
-      "types": [
-        "removed"
-      ],
-      "title": "Price Drop: Fairlife Protein Shakes 12-Pack Just $17.70 Shipped on Amazon (Reg. $42)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/fairlife-core-power/",
-      "source_url": "https://hip2save.com/deals/fairlife-core-power/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7ed66eb73f8d41bb85479a46",
-      "types": [
-        "removed"
-      ],
-      "title": "Laneige Lip Sleeping Mask Set Just $17.48 Shipped on Amazon (Reg. $24)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/laneige-lip-sleeping-mask/",
-      "source_url": "https://hip2save.com/deals/laneige-lip-sleeping-mask/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "821a593e84c075928adc8872",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Accio Sugar! Harry Potter Finishing Sugars Only $2 Shipped on Amazon",
       "retailer": null,
@@ -1597,11 +1649,11 @@
       "link_type": "source"
     },
     {
-      "id": "8275b1754ef6da8a54fea670",
+      "id": "826d0f490d849d65e94f8614",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "e.l.f. Black Friday Sale: Score 4 FREE Gifts + Free Shipping!",
+      "title": "Up to 50% Off Ruggable’s Cyber Week Sale + Free Shipping (Washable Rugs from $59.50 Shipped!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1617,17 +1669,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/elf-black-friday-sale/",
-      "source_url": "https://hip2save.com/deals/elf-black-friday-sale/",
+      "url": "https://hip2save.com/product-reviews/ruggable-rugs-coupon/",
+      "source_url": "https://hip2save.com/product-reviews/ruggable-rugs-coupon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "843e4bb825833418bcdd6d93",
+      "id": "83d896c8540849f21deefa2e",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Last Chance to Get the BEST Deal on the Nintendo Switch 2",
+      "title": "MUK LUKS Women’s Socks 2-Pack Only $5 on Walmart.com",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1643,15 +1695,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/nintendo-switch-2/",
-      "source_url": "https://hip2save.com/deals/nintendo-switch-2/",
+      "url": "https://hip2save.com/deals/muk-luks-socks/",
+      "source_url": "https://hip2save.com/deals/muk-luks-socks/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "844221b948bfc47e4402bae1",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Up to 80% Off Wayfair Cyber Monday Sale + Everything Ships Free – Today ONLY!",
       "retailer": null,
@@ -1675,11 +1727,11 @@
       "link_type": "source"
     },
     {
-      "id": "84f8031e376f258efb2f2046",
+      "id": "85fd7eb4bbc8b183524fdda4",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Up to 65% Off OTOTO Kitchen Accessories for Prime Members (Fun Gift Ideas from $6.99 Shipped)",
+      "title": "Toniebox 2 Pokemon Bundle Just $99.97 Shipped on Walmart.com (Cheaper Than Black Friday!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1695,15 +1747,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/ototo-kitchen-accessories/",
-      "source_url": "https://hip2save.com/deals/ototo-kitchen-accessories/",
+      "url": "https://hip2save.com/deals/walmart-tonies/",
+      "source_url": "https://hip2save.com/deals/walmart-tonies/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "8630bba17e1b745792edb1ea",
+      "types": [
+        "new"
+      ],
+      "title": "Bath & Body Works Cyber Monday Sale | 50% Off EVERYTHING – Today Only!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/bath-and-body-works-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/bath-and-body-works-cyber-monday/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "864589ed6d62acb6947d208b",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Get $5 Off Your Next Great Clips Haircut",
       "retailer": null,
@@ -1727,37 +1805,11 @@
       "link_type": "source"
     },
     {
-      "id": "89a7e52412d11a32e99fc6ac",
-      "types": [
-        "removed"
-      ],
-      "title": "Quince Black Friday Deals | Rare Discounts on HIGHLY Rated Jeans, Sweaters & Luggage",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/quince-black-friday/",
-      "source_url": "https://hip2save.com/deals/quince-black-friday/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "8b777baf66c4d1a475f480b8",
+      "id": "87dedab01eb3f872ceee3d15",
       "types": [
         "new"
       ],
-      "title": "Amazon Cyber Monday Deal: Prime Video Channels from 99¢/Month!",
+      "title": "These Christmas Icon Serving Bowls Sets Are on Sale UNDER $20!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1773,17 +1825,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/prime-video-subscription/",
-      "source_url": "https://hip2save.com/deals/prime-video-subscription/",
+      "url": "https://hip2save.com/deals/members-mark-icon-serving-bowls/",
+      "source_url": "https://hip2save.com/deals/members-mark-icon-serving-bowls/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "8c3bd5a7c5d3bc4f1f20aefe",
+      "id": "88518046a8383c0a005167fe",
       "types": [
         "new"
       ],
-      "title": "Up to 70% Off Folding Electric Scooters + FREE Shipping",
+      "title": "LEGO Ornaments Just $8.99 on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1799,17 +1851,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/aliexpress-electric-scooter/",
-      "source_url": "https://hip2save.com/deals/aliexpress-electric-scooter/",
+      "url": "https://hip2save.com/deals/lego-holiday-ornaments/",
+      "source_url": "https://hip2save.com/deals/lego-holiday-ornaments/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "8cc386faab2110ca627054cd",
+      "id": "8ac63713e23b7e3c11974836",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Pilates Reformer Board Set Only $24.99 Shipped on Amazon (Reg. $60)",
+      "title": "Linens & Hutch Bubble Faux Fur Throw Blanket Just $40 Shipped (Reg. $169!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1825,15 +1877,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/pilates-board-set/",
-      "source_url": "https://hip2save.com/deals/pilates-board-set/",
+      "url": "https://hip2save.com/deals/linens-and-hutch-blanket/",
+      "source_url": "https://hip2save.com/deals/linens-and-hutch-blanket/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "8ce14dd3590e3fb695a5ac4e",
+      "types": [
+        "new"
+      ],
+      "title": "Have You Seen This Christmas Owala Bottle?! It’s Only $23.99 on Walmart.com",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/owala-water-bottle/",
+      "source_url": "https://hip2save.com/deals/owala-water-bottle/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "92814657febed4a608450fd1",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Neutrogena Stubborn Acne Pimple Patches Just $1 Shipped on Amazon (Reg. $8)",
       "retailer": null,
@@ -1857,11 +1935,11 @@
       "link_type": "source"
     },
     {
-      "id": "92cf0db101c08e6f2d1ea876",
+      "id": "96c982853c16493aca1fafde",
       "types": [
         "new"
       ],
-      "title": "Kitchen Knife 14-Piece Set Just $10.49 on Amazon (Reg. $30)",
+      "title": "NEW Target Fillable Christmas Ornaments from $1 (Perfect for Gift Cards!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1877,67 +1955,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/kitchen-knife-set/",
-      "source_url": "https://hip2save.com/deals/kitchen-knife-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "95de1345ebaade4f810cbbb9",
-      "types": [
-        "removed"
-      ],
-      "title": "Women’s Sweaters from $9.99 on Amazon (Several Cute Styles!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/amazon-womens-sweaters/",
-      "source_url": "https://hip2save.com/deals/amazon-womens-sweaters/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "970776884a4c108a37c399d0",
-      "types": [
-        "removed"
-      ],
-      "title": "Up to 55% Off Board Games on Amazon | Trouble Game Only $5",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/amazon-board-games/",
-      "source_url": "https://hip2save.com/deals/amazon-board-games/",
+      "url": "https://hip2save.com/deals/target-christmas-ornaments/",
+      "source_url": "https://hip2save.com/deals/target-christmas-ornaments/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "979c46cf0b53b7118ef79a14",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Chapstick Holiday 4-Pack Gift Set Just $3.80 Shipped on Amazon (Reg. $7)",
       "retailer": null,
@@ -1961,11 +1987,11 @@
       "link_type": "source"
     },
     {
-      "id": "98d6c0c66dbc9f1ab1dbce74",
+      "id": "998cb0acfe38cae2aee1a66e",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Viral Ninja Fireside360 Fire Pit & Heater From $299",
+      "title": "Kohl’s Just Dropped a NEW 40% Off Mystery Coupon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1981,15 +2007,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/ninja-fire-pit-heater/",
-      "source_url": "https://hip2save.com/deals/ninja-fire-pit-heater/",
+      "url": "https://hip2save.com/deals/kohls-mystery-coupon/",
+      "source_url": "https://hip2save.com/deals/kohls-mystery-coupon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "9b0766ea6980c68d6332ab0c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "32 Degrees Cyber Monday Sale | Up to 85% Off Jackets, Fleece & More + Free Shipping",
       "retailer": null,
@@ -2013,9 +2039,35 @@
       "link_type": "source"
     },
     {
-      "id": "9c4415db72d777944439e469",
+      "id": "9baa9cfe145e284cd32135bb",
       "types": [
         "new"
+      ],
+      "title": "Dot’s Homestyle Pretzels Twists 1lb Bags Just $3.99 Shipped on Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/dots-pretzels/",
+      "source_url": "https://hip2save.com/deals/dots-pretzels/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9c4415db72d777944439e469",
+      "types": [
+        "removed"
       ],
       "title": "LOFT Cyber Monday Sale | Up to 90% Off Clothing & Accessories + FREE Shipping",
       "retailer": null,
@@ -2039,11 +2091,11 @@
       "link_type": "source"
     },
     {
-      "id": "9f03c529b5488ddd5bae83b3",
+      "id": "9e5c9b22b5de11dde72d321d",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "These Sam’s Club Black Friday Deals End TONIGHT | Top Toys, Appliances & More",
+      "title": "75% Off Kitsch Hair Perfume = $90 Worth of Hair Care Just $35 Shipped",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2059,67 +2111,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/sams-club-black-friday/",
-      "source_url": "https://hip2save.com/deals/sams-club-black-friday/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a0038d95ef0e94b108e73069",
-      "types": [
-        "removed"
-      ],
-      "title": "Last Chance: These Walmart Black Friday Deals End Tonight!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/walmart-black-friday/",
-      "source_url": "https://hip2save.com/deals/walmart-black-friday/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a080440697612e49d2369b87",
-      "types": [
-        "removed"
-      ],
-      "title": "Best CVS Deals This Week | 50¢ Colgate Toothpaste, $1.79 Axe Deodorant + More!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/cvs-deals-this-week/",
-      "source_url": "https://hip2save.com/deals/cvs-deals-this-week/",
+      "url": "https://hip2save.com/deals/kitsch/",
+      "source_url": "https://hip2save.com/deals/kitsch/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "a2e71c5ca04753ad601378fa",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "Walmart Cyber Deals Start 11/30: NEW Mini TilePix (+ Save on Classic TilePix 8-Piece Sets!)",
       "retailer": null,
@@ -2143,11 +2143,11 @@
       "link_type": "source"
     },
     {
-      "id": "a7cb8c9c5bbf60e069a058ff",
+      "id": "a5915e310d87cf0309b76c78",
       "types": [
         "new"
       ],
-      "title": "Cyber Monday Price Drop! Levi’s Wide-Leg Vintage Jeans Only $19 on Walmart.com",
+      "title": "Puffs Plus Lotion 8-Pack Only $9.58 Shipped on Amazon (Reg. $18)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2163,41 +2163,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/levis-strauss-womens-jeans/",
-      "source_url": "https://hip2save.com/deals/levis-strauss-womens-jeans/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "aa990599cb56ff6a75297e86",
-      "types": [
-        "new"
-      ],
-      "title": "SEVEN Pairs of Fuzzy Socks Just $6.36 Shipped for Amazon Prime Members",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/amazon-fuzzy-socks/",
-      "source_url": "https://hip2save.com/deals/amazon-fuzzy-socks/",
+      "url": "https://hip2save.com/deals/amazon-puffs-plus-lotion/",
+      "source_url": "https://hip2save.com/deals/amazon-puffs-plus-lotion/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "ac32b877e053a4f89940aee3",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Telescoping LED Flashlight & Magnetic Pickup Tool Only $8.99 on Amazon (Stocking Stuffer Idea!)",
       "retailer": null,
@@ -2223,7 +2197,7 @@
     {
       "id": "ad42af06ae172b95b3c3bbf0",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Women’s Cowboy Boots from $17 Shipped on Amazon (Reg. $70)",
       "retailer": null,
@@ -2247,63 +2221,11 @@
       "link_type": "source"
     },
     {
-      "id": "b25ae77524e8023539bcf103",
-      "types": [
-        "removed"
-      ],
-      "title": "*HOT* $56 Worth of Sol de Janeiro UNDER $19 Shipped on Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/sol-de-janeiro-sets/",
-      "source_url": "https://hip2save.com/deals/sol-de-janeiro-sets/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "b2a55d0acbae79e3edc1900c",
-      "types": [
-        "removed"
-      ],
-      "title": "OGX Shampoo, Conditioner and Hair Oils from $4 Shipped on Amazon (Regularly $9+)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/ogx-shampoo/",
-      "source_url": "https://hip2save.com/deals/ogx-shampoo/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "b60d879db1faa6c784be47f9",
+      "id": "b2e4aaafb787f6aadef0c722",
       "types": [
         "new"
       ],
-      "title": "These Are The BEST Amazon Cyber Monday Deals Our Team Actually Owns",
+      "title": "Smartfood Popcorn 40-Count Only $10 Shipped on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2319,17 +2241,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/amazon-cyber-monday-team-faves/",
-      "source_url": "https://hip2save.com/deals/amazon-cyber-monday-team-faves/",
+      "url": "https://hip2save.com/deals/smartfood-popcorn/",
+      "source_url": "https://hip2save.com/deals/smartfood-popcorn/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "b6404e1561afeb3315886f59",
+      "id": "b62a18e52e01a4c03badd2bf",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Best Walgreens Weekly Ad Deals | $60 Worth Of Products Only $2 After Rewards",
+      "title": "Gatorade Thirst Quencher 20oz 12-Packs Only $9 Shipped on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2345,15 +2267,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/walgreens-weekly-ad/",
-      "source_url": "https://hip2save.com/deals/walgreens-weekly-ad/",
+      "url": "https://hip2save.com/deals/gatorade-thirst-quencher/",
+      "source_url": "https://hip2save.com/deals/gatorade-thirst-quencher/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b6b4e329d8af980695369008",
+      "types": [
+        "new"
+      ],
+      "title": "Rudolph OREO Cookies 14-Ct Snack Pack Just $3.57 Shipped on Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/limited-edition-oreos/",
+      "source_url": "https://hip2save.com/deals/limited-edition-oreos/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "b76b9a614e86f3cfeabbc464",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "medicube Black Friday Sale on Amazon | Viral Hydrogel Eye Patches Only $14.56 Shipped",
       "retailer": null,
@@ -2377,9 +2325,35 @@
       "link_type": "source"
     },
     {
-      "id": "bd70b532c1fe7016695a7d3e",
+      "id": "b9f358fe73bf6aae1933aad1",
       "types": [
         "new"
+      ],
+      "title": "Highlights Hardest Hidden Pictures Book Ever Just $3.77 on Amazon (Reg. $10)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/highlights-hidden-pictures/",
+      "source_url": "https://hip2save.com/deals/highlights-hidden-pictures/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bd70b532c1fe7016695a7d3e",
+      "types": [
+        "removed"
       ],
       "title": "ELEMIS Cyber Monday Deals on Amazon – Up to 43% Off Luxury Skincare!",
       "retailer": null,
@@ -2405,7 +2379,7 @@
     {
       "id": "beb5016a2b54864c52891965",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Dual-Sided Stainless Steel Cutting Board Only $11.87 on Amazon",
       "retailer": null,
@@ -2431,7 +2405,7 @@
     {
       "id": "bfe5249a06f518f6adb3325f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Amazon Grocery Canned Pumpkin Only $1 Shipped",
       "retailer": null,
@@ -2455,35 +2429,9 @@
       "link_type": "source"
     },
     {
-      "id": "c1405e18fbdc8b23ba5813dc",
-      "types": [
-        "removed"
-      ],
-      "title": "Burt’s Bees Baby Christmas Pajama Sale Just Got BETTER – From $5.40 Shipped!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/burts-bees-pajamas/",
-      "source_url": "https://hip2save.com/deals/burts-bees-pajamas/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "c2c9356d53c506f219e210fb",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Catrice Under Eye Brightener Just $4.56 Shipped on Amazon (Thousands of 5-Star Reviews)",
       "retailer": null,
@@ -2507,9 +2455,35 @@
       "link_type": "source"
     },
     {
+      "id": "c3e17641096ab6d0e0a116fa",
+      "types": [
+        "removed"
+      ],
+      "title": "Target’s Cyber Monday Sale LIVE | Up to 65% Off Appliances, TVs, Toys & More",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/target-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/target-cyber-monday/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "c568419d1b1fbfbedbcc9bd5",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "50 Goody Ouchless Hair Ties Just $2 Shipped on Amazon",
       "retailer": null,
@@ -2533,11 +2507,11 @@
       "link_type": "source"
     },
     {
-      "id": "c7e865dbf692b39595f07075",
+      "id": "c8c1a8bbce769cdffd1efd80",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Tek Gear Fleece Hoodies & Sweatpants Just $7.79 on Kohls.com (Reg. $30)",
+      "title": "VitaUp Magnesium Sleep Support 2-Month Supply Only $12.58 Shipped on Amazon (Reg. $27)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2553,15 +2527,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/kohls-tek-gear-clothing/",
-      "source_url": "https://hip2save.com/deals/kohls-tek-gear-clothing/",
+      "url": "https://hip2save.com/deals/vitaup-sleep-support/",
+      "source_url": "https://hip2save.com/deals/vitaup-sleep-support/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "ca7a6dea87793e1c2318210e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "LEGO Christmas Table Decoration Only $23.99 on Amazon (Reg. $40)",
       "retailer": null,
@@ -2585,61 +2559,9 @@
       "link_type": "source"
     },
     {
-      "id": "cecc32e26baded9bf9ba8405",
-      "types": [
-        "removed"
-      ],
-      "title": "Amazon Basics 13-Gallon Trash Bags 45-Count Just $4.85 Shipped",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/amazon-basics-trash-bags/",
-      "source_url": "https://hip2save.com/deals/amazon-basics-trash-bags/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "cfbce5bdad69bfda3d48af45",
-      "types": [
-        "removed"
-      ],
-      "title": "Wait… These Gorgeous Candles Are ONLY $5 on Walmart.com?!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/walmart-better-homes-gardens-candles/",
-      "source_url": "https://hip2save.com/deals/walmart-better-homes-gardens-candles/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "d00897b7eb1e7451feab4494",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Wet Brush Detangler Brush from $4 on Amazon (Reg. $8) – Great Stocking Stuffers!",
       "retailer": null,
@@ -2663,11 +2585,11 @@
       "link_type": "source"
     },
     {
-      "id": "d09280ef2dd405b08c094f55",
+      "id": "d20a74b440a538cfadceea6e",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "CVS Peel & Stick Photo Posters Just $5",
+      "title": "Stock Up on Beauty & Get $10 Amazon Credit!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2683,17 +2605,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/cvs-photo-coupon/",
-      "source_url": "https://hip2save.com/deals/cvs-photo-coupon/",
+      "url": "https://hip2save.com/deals/amazon-beauty/",
+      "source_url": "https://hip2save.com/deals/amazon-beauty/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "d23973f133e93b9c6c0e9d71",
+      "id": "d2d7bc107fe2750eb76f9cf4",
       "types": [
         "removed"
       ],
-      "title": "Rhinestone Bedazzling 32,000-Piece Kit Just $5.59 Shipped on Amazon for Prime Members",
+      "title": "Ends Tonight! EllieMD Black Friday Deal: FREE Month of Peptides + Lower GLP Prices",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2709,15 +2631,119 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/amazon-rhinestone-bedazzling-kit/",
-      "source_url": "https://hip2save.com/deals/amazon-rhinestone-bedazzling-kit/",
+      "url": "https://hip2save.com/deals/ellie-md-peptide-deals/",
+      "source_url": "https://hip2save.com/deals/ellie-md-peptide-deals/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d3712784252e7b53684c4fec",
+      "types": [
+        "removed"
+      ],
+      "title": "Highly-Rated Dr. Scholl’s Glass Foot File Only $6.83 Shipped on Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/dr-scholls-foot-file/",
+      "source_url": "https://hip2save.com/deals/dr-scholls-foot-file/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d569d51a7f71a51c1fa7b9db",
+      "types": [
+        "new"
+      ],
+      "title": "Target Circle 360 Members: Claim Your Freebie NOW!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/tips/what-is-target-circle/",
+      "source_url": "https://hip2save.com/tips/what-is-target-circle/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d61ef686d06c6914103d8bc7",
+      "types": [
+        "new"
+      ],
+      "title": "Muk Luks Women’s Beanie & Gloves Sets Just $7 on Walmart.com",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/muk-luks-beanie-gloves-set/",
+      "source_url": "https://hip2save.com/deals/muk-luks-beanie-gloves-set/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d8a702fd7b7ea8a73cbee3ae",
+      "types": [
+        "removed"
+      ],
+      "title": "Up to 80% Off Fanatics Cyber Monday Sale (Includes lululemon NFL Gear!)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/fanatics-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/fanatics-cyber-monday/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "daccd7d5e857b1835d9c6f8a",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Poise Daily Liners 48-Count ONLY $1.46 Shipped on Amazon",
       "retailer": null,
@@ -2741,35 +2767,9 @@
       "link_type": "source"
     },
     {
-      "id": "db55bbe9a4e5042b8f5c91f2",
-      "types": [
-        "new"
-      ],
-      "title": "Journaling Pens 8-Pack Just $8 Shipped on Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/journaling-pens/",
-      "source_url": "https://hip2save.com/deals/journaling-pens/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "dcd090574c9287652018a2fe",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Bloom Pop Cyber Monday Amazon Deal: Up to 40% Off Prebiotic Soda (Collin Is Obsessed!)",
       "retailer": null,
@@ -2795,7 +2795,7 @@
     {
       "id": "dd5d253dc340fabf0609a885",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "lululemon Cyber Monday Sale | Accessories, Leggings, Jackets & More from $14 Shipped",
       "retailer": null,
@@ -2819,35 +2819,9 @@
       "link_type": "source"
     },
     {
-      "id": "dda8200cb8c0b4dc109a1165",
-      "types": [
-        "removed"
-      ],
-      "title": "Tufted Storage Bench Only $19.95 Shipped (Reg. $80)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/aliexpress-storage-ottoman/",
-      "source_url": "https://hip2save.com/deals/aliexpress-storage-ottoman/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "e06e213a2e01cbaf9f982671",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "FREE Subway Footlong With Every $50 in Gift Cards Purchased (Plus Subs From $3.99!)",
       "retailer": null,
@@ -2871,63 +2845,11 @@
       "link_type": "source"
     },
     {
-      "id": "e335da91e81baf7ff16322a2",
-      "types": [
-        "removed"
-      ],
-      "title": "Your New Favorite Bra Is Only $7.83 on Amazon (Includes Plus Sizes)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/oeak-jelly-bra/",
-      "source_url": "https://hip2save.com/deals/oeak-jelly-bra/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e45513aeca67c17c4de861aa",
-      "types": [
-        "removed"
-      ],
-      "title": "Up to 70% Off Kohl’s Women’s Sweaters | Cozy Styles from $9.59",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/kohls-sweaters-for-women/",
-      "source_url": "https://hip2save.com/deals/kohls-sweaters-for-women/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e5fe4b2c987b674af65743f8",
+      "id": "e37773d48c543591e74d8187",
       "types": [
         "new"
       ],
-      "title": "Get Glowing Skin at Home w/ This Light Therapy Face Mask ($150 Off w/ Amazon Prime)",
+      "title": "Thyme & Table Cook & Bake 35-Piece Set ONLY $78 Shipped on Walmart.com",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -2943,15 +2865,67 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/nanoleaf-light-therapy-face-mask/",
-      "source_url": "https://hip2save.com/deals/nanoleaf-light-therapy-face-mask/",
+      "url": "https://hip2save.com/deals/thyme-table-cookware/",
+      "source_url": "https://hip2save.com/deals/thyme-table-cookware/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e44f0c44de79bc2bd57b26a2",
+      "types": [
+        "new"
+      ],
+      "title": "De’Longhi Espresso Machine w/ Frother Only $59 Shipped on Walmart.com (Reg. $150)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/delonghi-espresso-machine/",
+      "source_url": "https://hip2save.com/deals/delonghi-espresso-machine/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e822852e7c7e7db078e7cd1d",
+      "types": [
+        "new"
+      ],
+      "title": "Collin Paid WAY MORE for This Walking Pad… Now It’s $135 Off + FREE Mat!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/walking-pad-x/",
+      "source_url": "https://hip2save.com/deals/walking-pad-x/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "e92816226f41eb21c2736e25",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Engraved Sterling Silver Hug Ring Just $13.99 on Amazon (Reg. $30) | Thoughtful Gift Idea",
       "retailer": null,
@@ -2975,61 +2949,9 @@
       "link_type": "source"
     },
     {
-      "id": "e9fcb07045f7e5a4d0232a91",
-      "types": [
-        "removed"
-      ],
-      "title": "Play Nine Card Game Only $15.99 on Amazon (Family Game Night Gift Idea!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/play-nine-card-game/",
-      "source_url": "https://hip2save.com/deals/play-nine-card-game/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "eb4f025afd2376f5ac8fb1dd",
-      "types": [
-        "removed"
-      ],
-      "title": "Color Stack Challenge Game ONLY $10 on Amazon (40K Recently Sold!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/color-stack-challenge-game/",
-      "source_url": "https://hip2save.com/deals/color-stack-challenge-game/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "ec84778c52070c347db5281f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Up to 60% Off Barefoot Dreams Throws, Robes & More + Free Gift w/ $150+",
       "retailer": null,
@@ -3053,9 +2975,35 @@
       "link_type": "source"
     },
     {
-      "id": "ede76a5657c99f4521d8ec40",
+      "id": "ed2026c70f1c63a4bd8fbc6f",
       "types": [
         "new"
+      ],
+      "title": "Yesterday’s Best Amazon Deals You Can Still Grab",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/amazon-top-sellers/",
+      "source_url": "https://hip2save.com/deals/amazon-top-sellers/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ede76a5657c99f4521d8ec40",
+      "types": [
+        "removed"
       ],
       "title": "10 BEST Amazon Fashion Cyber Monday Deals",
       "retailer": null,
@@ -3079,9 +3027,35 @@
       "link_type": "source"
     },
     {
+      "id": "efa3a39beedc531cf1997f93",
+      "types": [
+        "removed"
+      ],
+      "title": "Batiste Dry Shampoo 3-Pack from $16 Shipped on Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/batiste-dry-shampoo/",
+      "source_url": "https://hip2save.com/deals/batiste-dry-shampoo/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "efb70cd8caa06955f2810837",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Michael Kors Cyber Monday Sale: Wristlets Only $22 Shipped + More!",
       "retailer": null,
@@ -3107,7 +3081,7 @@
     {
       "id": "f16ec054cce7558bb5169b5e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Custom Neon Signs from $9.99 Shipped on Amazon (Teen Gift Idea!)",
       "retailer": null,
@@ -3131,9 +3105,35 @@
       "link_type": "source"
     },
     {
-      "id": "f22e45312c19d8435e5e875d",
+      "id": "f2298bac5755fe7f189eaab9",
       "types": [
         "new"
+      ],
+      "title": "Walmart Dropped a NEW Wellness Box & It’s UNDER $12 Shipped",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://hip2save.com/deals/walmart-wellness-box/",
+      "source_url": "https://hip2save.com/deals/walmart-wellness-box/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f22e45312c19d8435e5e875d",
+      "types": [
+        "removed"
       ],
       "title": "Cyber Monday Cheat Sheet: 15 of the BEST Deals to Shop TODAY!",
       "retailer": null,
@@ -3157,35 +3157,9 @@
       "link_type": "source"
     },
     {
-      "id": "f2e521a1ed54fd0eb3706f55",
-      "types": [
-        "removed"
-      ],
-      "title": "Lysol Laundry Sanitizer Huge 90oz Bottle Just $9.95 Shipped on Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/lysol-laundry-sanitizer/",
-      "source_url": "https://hip2save.com/deals/lysol-laundry-sanitizer/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "f3f715d20ae52c141d86b39c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "15 Top Luxury Gift Ideas (& They’re ALL On Sale!)",
       "retailer": null,
@@ -3209,11 +3183,11 @@
       "link_type": "source"
     },
     {
-      "id": "f8e4e282664f1af668ac7356",
+      "id": "f582363403c343d8517917e6",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "WOW! Dove Deodorant Just 77¢ or LESS After Amazon Credit (Reg. $8!)",
+      "title": "Macy’s Giving Away 40,000 FREE $10 Gift Cards This Weekend (No Purchase Necessary!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -3229,17 +3203,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/dove-deodorant/",
-      "source_url": "https://hip2save.com/deals/dove-deodorant/",
+      "url": "https://hip2save.com/deals/macys-store-event/",
+      "source_url": "https://hip2save.com/deals/macys-store-event/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f933bf42b40fcc6540e05ac3",
+      "id": "f6181ce00ac2320bf4b88ab7",
       "types": [
         "removed"
       ],
-      "title": "Solve Your Next Mystery! Popular Murdle Puzzle Books from $7.72 on Amazon (Reg. $16)",
+      "title": "Lowe’s Cyber Monday Sale Ends Tonight | Save BIG on Tools, Christmas Decor, & More",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -3255,17 +3229,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/murdle-book/",
-      "source_url": "https://hip2save.com/deals/murdle-book/",
+      "url": "https://hip2save.com/deals/lowes-cyber-monday/",
+      "source_url": "https://hip2save.com/deals/lowes-cyber-monday/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f9917b2c7a797d56c7eec07b",
+      "id": "f786a1d5f2b80079e3efcbf1",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Bissell CrossWave Wet-Dry Vacuum & Mop Only $199.99 Shipped on Amazon (Reg. $330)",
+      "title": "This $3 Target Ornament Hides Gift Cards & Mini Treats",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -3281,17 +3255,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/bissell-crosswave-reach-wet-dry-vacuum-mop/",
-      "source_url": "https://hip2save.com/deals/bissell-crosswave-reach-wet-dry-vacuum-mop/",
+      "url": "https://hip2save.com/deals/target-wondershop-gem-ornament/",
+      "source_url": "https://hip2save.com/deals/target-wondershop-gem-ornament/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f9b3743ab5332da571c80346",
+      "id": "fa55d84a79a1cd87783104bf",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Amazon Echo Show 5 Only $54.99 Shipped on Amazon (Regularly $100)",
+      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -3307,15 +3281,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://hip2save.com/deals/echo-show-5/",
-      "source_url": "https://hip2save.com/deals/echo-show-5/",
+      "url": "https://hip2save.com/deals/scott-toilet-paper/",
+      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "fb30b77cac3bd0264bd8424f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Rare Costco Membership Deal + FREE $45 Costco Shop Card",
       "retailer": null,
@@ -3339,35 +3313,9 @@
       "link_type": "source"
     },
     {
-      "id": "ff275b4e47dd643578506dee",
-      "types": [
-        "removed"
-      ],
-      "title": "Buy 1, Get 1 FREE Adjustable Sleep Number Pillows + Free Shipping",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://hip2save.com/deals/sleep-number-pillows/",
-      "source_url": "https://hip2save.com/deals/sleep-number-pillows/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "ffa883538bed943ace7533a4",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Washable Cat Runner Rug Only $23.79 on Amazon",
       "retailer": null,
