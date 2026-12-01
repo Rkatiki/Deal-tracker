@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-30T12:24:28.611409+00:00",
+  "retrieved_at": "2026-12-01T03:15:38.113062+00:00",
   "source": {
     "id": "dealnews",
     "name": "DealNews",
@@ -10,18 +10,18 @@
   "baseline": false,
   "events": [
     {
-      "id": "0150b576695e7a82edc67053",
+      "id": "019133e3f148bc4d0b33ea3b",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Dick's Sporting Goods Cyber Monday Clearance Deals: Up to 90% off + free shipping w/ $49",
-      "retailer": "Dick's Sporting Goods",
+      "title": "Puree 2.6L Slushie Machine & Soft Serve Ice Cream Maker for $149 + free shipping",
+      "retailer": "Walmart",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 14900,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -30,20 +30,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Dicks-Sporting-Goods-Cyber-Monday-Clearance-Deals-Up-to-90-off-free-shipping-w-49/22447676.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Dicks-Sporting-Goods-Cyber-Monday-Clearance-Deals-Up-to-90-off-free-shipping-w-49/22447676.html?iref=rss",
+      "url": "https://www.dealnews.com/Puree-2-6-L-Slushie-Machine-Soft-Serve-Ice-Cream-Maker-for-149-free-shipping/22450833.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Puree-2-6-L-Slushie-Machine-Soft-Serve-Ice-Cream-Maker-for-149-free-shipping/22450833.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "01cab8dd38b9db10648c795b",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Tiny Marvels Baby Bottle Washer, Sterilizer, and Dryer for $161 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 16149,
+      "previous_price_cents": 16149,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -62,9 +62,35 @@
       "link_type": "source"
     },
     {
-      "id": "03e0aa23a10bb677063d8cba",
+      "id": "0251babbd4ef55beeae650b5",
       "types": [
         "new"
+      ],
+      "title": "PULIDIKI Car Cleaning Gel Putty for $6 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 599,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/PULIDIKI-Car-Cleaning-Gel-Putty-for-6-free-shipping-w-Prime/22451560.html?iref=rss",
+      "source_url": "https://www.dealnews.com/PULIDIKI-Car-Cleaning-Gel-Putty-for-6-free-shipping-w-Prime/22451560.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "03e0aa23a10bb677063d8cba",
+      "types": [
+        "removed"
       ],
       "title": "Shokz Cyber Monday Deals at Amazon: Up to 40% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -88,66 +114,14 @@
       "link_type": "source"
     },
     {
-      "id": "054492e28d9969b8a42dedb9",
-      "types": [
-        "removed"
-      ],
-      "title": "Vivian Seven Women's Striped Hooded Down Feather Midi Puffer Coat for $408 + free shipping",
-      "retailer": "Vivian Seven",
-      "previous_price_cents": 40800,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Vivian-Seven-Womens-Striped-Hooded-Down-Feather-Midi-Puffer-Coat-for-408-free-shipping/22425006.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Vivian-Seven-Womens-Striped-Hooded-Down-Feather-Midi-Puffer-Coat-for-408-free-shipping/22425006.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0700d8f28c444399680a7049",
-      "types": [
-        "removed"
-      ],
-      "title": "B&H Photo Video Cyber Monday Sale: Up to 97% off + free shipping",
-      "retailer": "B&H Photo Video",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/B-H-Photo-Video-Cyber-Monday-Sale-Up-to-97-off-free-shipping/22447756.html?iref=rss",
-      "source_url": "https://www.dealnews.com/B-H-Photo-Video-Cyber-Monday-Sale-Up-to-97-off-free-shipping/22447756.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "0782ef611f97095a1b086788",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Dog Grooming Vacuum and Clipper Kit for $59 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 5949,
+      "previous_price_cents": 5949,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -166,14 +140,14 @@
       "link_type": "source"
     },
     {
-      "id": "0ca29f5368834d94c5aef4a5",
+      "id": "080ddb448ff5c302a4c9b916",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Samsung Galaxy Watch 8 40mm Smartwatch (2025) for $199 + free shipping w/ Prime",
+      "title": "Harvest Indoor Garden with LED Grow Light for $60 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": 19900,
-      "current_price_cents": null,
+      "previous_price_cents": null,
+      "current_price_cents": 6000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -186,15 +160,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Watch-8-40-mm-Smartwatch-2025/496955.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Watch-8-40-mm-Smartwatch-2025/496955.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Aero-Garden/Harvest-Indoor-Garden-with-LED-Grow-Light/326801.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Aero-Garden/Harvest-Indoor-Garden-with-LED-Grow-Light/326801.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "0ad3305ac0a58166917b332a",
+      "types": [
+        "new"
+      ],
+      "title": "Apple Wired EarPods for $10 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 999,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Apple/Apple-Wired-Ear-Pods-with-USB-C/496142.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Apple/Apple-Wired-Ear-Pods-with-USB-C/496142.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "0f70f8767f61311a5e0e38a2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Lowe's Cyber Monday Tool Deals: 2 free tools w/ purchases + free shipping w/ $25",
       "retailer": "Lowe's",
@@ -218,35 +218,9 @@
       "link_type": "source"
     },
     {
-      "id": "127d2dcf12d09c26d4a5f0b5",
-      "types": [
-        "removed"
-      ],
-      "title": "Under Armour Women's Black Friday Deals: Up to 50% off + free shipping",
-      "retailer": "Under Armour",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Under-Armour-Womens-Black-Friday-Deals-Up-to-50-off-free-shipping/22447579.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-Womens-Black-Friday-Deals-Up-to-50-off-free-shipping/22447579.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "1537d6c03d8a18be18d57373",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Google Pixel Cyber Monday Deals at Amazon: Up to 27% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -270,174 +244,18 @@
       "link_type": "source"
     },
     {
-      "id": "15878778e72250bf627cf5d3",
+      "id": "1b162ace1c77544a72ccebb6",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Nike Men's or Women's Jordan Flight Court Shoes for $47 + free shipping w/ $50",
-      "retailer": "Nike",
-      "previous_price_cents": 4700,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Nike-Mens-or-Womens-Jordan-Flight-Court-Shoes-for-47-free-shipping-w-50/22447577.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nike-Mens-or-Womens-Jordan-Flight-Court-Shoes-for-47-free-shipping-w-50/22447577.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "176cd60b3f0237ffa638b229",
-      "types": [
-        "removed"
-      ],
-      "title": "Timex Peanuts Weekender 38mm Analog Watch for $53 + free shipping",
-      "retailer": "Amazon",
-      "previous_price_cents": 5300,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/products/Timex/Timex-Peanuts-Weekender-38-mm-Analog-Watch/566140.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Timex/Timex-Peanuts-Weekender-38-mm-Analog-Watch/566140.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1b3a0a1c1b0f447ae9399220",
-      "types": [
-        "removed"
-      ],
-      "title": "Under Armour Men's or Women's Performance Tech 6-Pack Quarter Socks for $10 + free shipping",
-      "retailer": "Under Armour",
-      "previous_price_cents": 1000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Under-Armour-Mens-or-Womens-Performance-Tech-6-Pack-Quarter-Socks-for-10-free-shipping/22447580.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-Mens-or-Womens-Performance-Tech-6-Pack-Quarter-Socks-for-10-free-shipping/22447580.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1f068df6c311951cdb4774ce",
-      "types": [
-        "removed"
-      ],
-      "title": "Nike Men's V5 RNR Shoes (Sizes 12 & 13 only) for $43 + free shipping w/ $50",
-      "retailer": "Nike",
-      "previous_price_cents": 4300,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Nike-Mens-V5-RNR-Shoes-Sizes-12-13-only-for-43-free-shipping-w-50/22447561.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nike-Mens-V5-RNR-Shoes-Sizes-12-13-only-for-43-free-shipping-w-50/22447561.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "220a09627b2d4b3c5662b0c0",
-      "types": [
-        "removed"
-      ],
-      "title": "Under Armour UA Golf Tapered Men's Pants for $33 + free shipping",
-      "retailer": "Under Armour",
-      "previous_price_cents": 3300,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Under-Armour-UA-Golf-Tapered-Mens-Pants-for-33-free-shipping/22447599.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-UA-Golf-Tapered-Mens-Pants-for-33-free-shipping/22447599.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "24bf9affaf201e680e260645",
-      "types": [
-        "removed"
-      ],
-      "title": "Little Giant Ladders Multi M22 22-Foot Telescoping Multi-Position Ladder for $189 + free shipping",
-      "retailer": "Lowe's",
-      "previous_price_cents": 18900,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Little-Giant-Ladders-Multi-M22-22-Foot-Telescoping-Multi-Position-Ladder-for-189-free-shipping/22447560.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Little-Giant-Ladders-Multi-M22-22-Foot-Telescoping-Multi-Position-Ladder-for-189-free-shipping/22447560.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "2515e58fa1ae89161ade0759",
-      "types": [
-        "removed"
-      ],
-      "title": "Kohl's Cyber Monday Sephora Beauty Deals: Up to 75% off + free shipping w/ $25",
-      "retailer": "Kohl's",
+      "title": "Pokemon Mew 24\" Plush for $25 + free shipping w/ $35",
+      "retailer": "Walmart",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 2500,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -446,15 +264,119 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Kohls-Cyber-Monday-Sephora-Beauty-Deals-Up-to-75-off-free-shipping-w-25/22447618.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Kohls-Cyber-Monday-Sephora-Beauty-Deals-Up-to-75-off-free-shipping-w-25/22447618.html?iref=rss",
+      "url": "https://www.dealnews.com/Pokemon-Mew-24-Plush-for-25-free-shipping-w-35/22450831.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Pokemon-Mew-24-Plush-for-25-free-shipping-w-35/22450831.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1ef9fab4e70614cbb405b0b2",
+      "types": [
+        "new"
+      ],
+      "title": "NordicTrack T10 Treadmill for $942 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 94200,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Nordic-Track/Nordic-Track-T10-Treadmill/535849.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Nordic-Track/Nordic-Track-T10-Treadmill/535849.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1f91a17ffe04e36f07dd9c59",
+      "types": [
+        "new"
+      ],
+      "title": "Shark Cordless Pet Stick Vacuum Cleaner for $160 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 16000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Shark/Shark-Cordless-Pet-Stick-Vacuum-Cleaner/566629.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Shark/Shark-Cordless-Pet-Stick-Vacuum-Cleaner/566629.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "219cf68bd98d9206ff403f66",
+      "types": [
+        "new"
+      ],
+      "title": "Motor Trend FlexTough Deep Dish All-Weather Rubber Floor Mats for $30 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 3000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Motor-Trend/Motor-Trend-Flex-Tough-Deep-Dish-All-Weather-Rubber-Floor-Mats/566663.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Motor-Trend/Motor-Trend-Flex-Tough-Deep-Dish-All-Weather-Rubber-Floor-Mats/566663.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "266082db7db683aecc113043",
+      "types": [
+        "new"
+      ],
+      "title": "Kobalt Mini Rapid Aluminum 3/4\" 3-Blade Retractable Utility Knife 3-Pack for $5 + free shipping",
+      "retailer": "Lowe's",
+      "previous_price_cents": null,
+      "current_price_cents": 498,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Kobalt/Kobalt-Mini-Rapid-Aluminum-3-4-3-Blade-Retractable-Utility-Knife-3-Pack/566643.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Kobalt/Kobalt-Mini-Rapid-Aluminum-3-4-3-Blade-Retractable-Utility-Knife-3-Pack/566643.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "2b4cfea25cc2e2c16b36a200",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Best Buy Half-Price (or Better) Cyber Monday Deals: At least 50% off everything + free shipping",
       "retailer": "Best Buy",
@@ -478,35 +400,9 @@
       "link_type": "source"
     },
     {
-      "id": "2c40b00af6cbbdce48597841",
-      "types": [
-        "removed"
-      ],
-      "title": "Nielfoi 100-Foot 300 LED White Christmas String Lights for $15 + free shipping w/ Prime",
-      "retailer": "Amazon",
-      "previous_price_cents": 1500,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Nielfoi-100-Foot-300-LED-White-Christmas-String-Lights-for-15-free-shipping-w-Prime/22447716.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nielfoi-100-Foot-300-LED-White-Christmas-String-Lights-for-15-free-shipping-w-Prime/22447716.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "302a82c7e232a16e58c926dd",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Belkin Cyber Monday Deals at Amazon: Up to 50% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -532,12 +428,12 @@
     {
       "id": "3384c165f6722c3b0091be34",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Permanent Outdoor RGB+IC Lights 201-Foot 100-Count for $68 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 6849,
+      "previous_price_cents": 6849,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -556,14 +452,14 @@
       "link_type": "source"
     },
     {
-      "id": "371b5abd7d9b49320c2b0f6c",
+      "id": "3402dd77a61c88cb446bc228",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Nike Men's or Women's SB Zoom Tennis Classic Skate Shoes for $42 + free shipping w/ $50",
-      "retailer": "Nike",
-      "previous_price_cents": 4200,
-      "current_price_cents": null,
+      "title": "Bose QuietComfort Bluetooth Noise Cancelling Over-Ear Headphones for $125 + free shipping",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 12500,
       "rank": {
         "category": "other",
         "variant": null,
@@ -576,15 +472,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Nike-Mens-or-Womens-SB-Zoom-Tennis-Classic-Skate-Shoes-for-42-free-shipping-w-50/22447578.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nike-Mens-or-Womens-SB-Zoom-Tennis-Classic-Skate-Shoes-for-42-free-shipping-w-50/22447578.html?iref=rss",
+      "url": "https://www.dealnews.com/Bose-Quiet-Comfort-Bluetooth-Noise-Cancelling-Over-Ear-Headphones-for-125-free-shipping/22450900.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Bose-Quiet-Comfort-Bluetooth-Noise-Cancelling-Over-Ear-Headphones-for-125-free-shipping/22450900.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "398df0da7daafc8e8c67d0ae",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "adidas Men's Cyber Monday Deals: Up to 60% off + extra 40% off + Free shipping",
       "retailer": "adidas",
@@ -610,12 +506,12 @@
     {
       "id": "3a3fd2ded204d87b8b223256",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Unlocked Motorola razr ultra 512GB Android Phone (2025) for $650 + free shipping",
       "retailer": "Best Buy",
-      "previous_price_cents": null,
-      "current_price_cents": 65000,
+      "previous_price_cents": 65000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -636,7 +532,7 @@
     {
       "id": "3a98fa3f715fb2075c055208",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Apple Half-Price (or Better) Cyber Monday Deals at Best Buy: At least 50% off everything + free shipping",
       "retailer": "Best Buy",
@@ -660,14 +556,14 @@
       "link_type": "source"
     },
     {
-      "id": "3b4e327fd52d7227ccf44b1d",
+      "id": "3d86c9edc1eeec28cfad79e8",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Artisan Outdoor Pizza Oven for $200 + free shipping",
+      "title": "SleekJtre Massage Heated Reclining Big & Tall Office Chair w/ Footrest for $161 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": 20000,
-      "current_price_cents": null,
+      "previous_price_cents": null,
+      "current_price_cents": 16100,
       "rank": {
         "category": "other",
         "variant": null,
@@ -680,46 +576,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Ninja/Artisan-Outdoor-Pizza-Oven/490239.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Ninja/Artisan-Outdoor-Pizza-Oven/490239.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "3f3f638a49e07f56ac4db611",
-      "types": [
-        "removed"
-      ],
-      "title": "Kohl's Cyber Monday Small Appliances Deals: Up to 50% off + extra 40% off + free shipping w/ $25",
-      "retailer": "Kohl's",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Kohls-Cyber-Monday-Small-Appliances-Deals-Up-to-50-off-extra-40-off-free-shipping-w-25/22447635.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Kohls-Cyber-Monday-Small-Appliances-Deals-Up-to-50-off-extra-40-off-free-shipping-w-25/22447635.html?iref=rss",
+      "url": "https://www.dealnews.com/Sleek-Jtre-Massage-Heated-Reclining-Big-Tall-Office-Chair-w-Footrest-for-161-free-shipping/22450885.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Sleek-Jtre-Massage-Heated-Reclining-Big-Tall-Office-Chair-w-Footrest-for-161-free-shipping/22450885.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "3fa0a95366969fe3471b0906",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Carote 15-Piece Kitchen Knife Block Set for $30 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 2999,
+      "previous_price_cents": 2999,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -738,18 +608,18 @@
       "link_type": "source"
     },
     {
-      "id": "41a03356d2e80f6fc379b232",
+      "id": "41df9599cee1001d0d94d2ca",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Kohl's Cyber Monday Games & Puzzles Deals: Up to 50% off + free shipping w/ $25",
-      "retailer": "Kohl's",
+      "title": "CAP 160-lb. Olympic Bumper Plate Weight Set for $127 + free shipping",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 12700,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -758,15 +628,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Kohls-Cyber-Monday-Games-Puzzles-Deals-Up-to-50-off-free-shipping-w-25/22447634.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Kohls-Cyber-Monday-Games-Puzzles-Deals-Up-to-50-off-free-shipping-w-25/22447634.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Cap-Barbell/CAP-160-lb-Olympic-Bumper-Plate-Weight-Set/566623.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Cap-Barbell/CAP-160-lb-Olympic-Bumper-Plate-Weight-Set/566623.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "44023b96fc7eaf56363bce2a",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Amazon Cyber Monday Tablet Deals: Up to 60% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -790,14 +660,14 @@
       "link_type": "source"
     },
     {
-      "id": "454c18b59ff4509943f0e3d3",
+      "id": "45317b49ad50f286b19db836",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Energizer Alkaline Power AAA Batteries 32-Pack for $13 w/ Subscribe & Save + free shipping w/ Prime",
+      "title": "Greenworks 40V 12\" Cordless Chainsaw Kit w/ 2Ah Battery & Charger for $120 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": 1300,
-      "current_price_cents": null,
+      "previous_price_cents": null,
+      "current_price_cents": 12000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -810,46 +680,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Energizer/Energizer-Alkaline-Power-AAA-Batteries-32-Pack/566124.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Energizer/Energizer-Alkaline-Power-AAA-Batteries-32-Pack/566124.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "4885322f13002100cded3765",
-      "types": [
-        "removed"
-      ],
-      "title": "Nike Men's or Women's Dri-Fit Club Structured Golf Hat for $9 + free shipping w/ $49",
-      "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": 897,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Nike-Mens-or-Womens-Dri-Fit-Club-Structured-Golf-Hat-for-9-free-shipping-w-49/22447678.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nike-Mens-or-Womens-Dri-Fit-Club-Structured-Golf-Hat-for-9-free-shipping-w-49/22447678.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Greenworks/Greenworks-40-V-12-Cordless-Chainsaw-Kit-w-2-Ah-Battery-Charger/566627.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Greenworks/Greenworks-40-V-12-Cordless-Chainsaw-Kit-w-2-Ah-Battery-Charger/566627.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "4b414cd432be3c2aa5aa8b4a",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Amazon Essentials Men's Straight-Fit Stretch Chino Pants for $9 + free shipping w/ Prime",
       "retailer": "Woot! An Amazon Company",
-      "previous_price_cents": null,
-      "current_price_cents": 900,
+      "previous_price_cents": 900,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -868,18 +712,18 @@
       "link_type": "source"
     },
     {
-      "id": "4c500f45bd65e871575eb109",
+      "id": "4da6b73ec47f6ed31fc811eb",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Keen Footwear Cyber Week Sale: 25% to 50% off + free shipping",
-      "retailer": "Keen Footwear",
+      "title": "Artistro 36-Color Dual-Tip Acrylic Paint Marker Set for $9 + free shipping w/ Prime",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 945,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -888,24 +732,24 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Keen-Footwear-Cyber-Week-Sale-25-to-50-off-free-shipping/22447713.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Keen-Footwear-Cyber-Week-Sale-25-to-50-off-free-shipping/22447713.html?iref=rss",
+      "url": "https://www.dealnews.com/Artistro-36-Color-Dual-Tip-Acrylic-Paint-Marker-Set-for-9-free-shipping-w-Prime/22451675.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Artistro-36-Color-Dual-Tip-Acrylic-Paint-Marker-Set-for-9-free-shipping-w-Prime/22451675.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "52e4fcc37de6a0e4049d6014",
+      "id": "4e4b18c064c8dd1e205ffd44",
       "types": [
         "new"
       ],
-      "title": "Azuna Odor Eliminator and Air Freshener Black Friday Deals: Up to 73% off + free shipping",
-      "retailer": "AZUNA",
+      "title": "GTRACING Adjustable Height RGB Electric Sit or Stand Computer Desk w/ LED Lights for $74 + free shipping",
+      "retailer": "Walmart",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 7400,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -914,15 +758,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Azuna-Odor-Eliminator-and-Air-Freshener-Black-Friday-Deals-Up-to-73-off-free-shipping/22433931.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Azuna-Odor-Eliminator-and-Air-Freshener-Black-Friday-Deals-Up-to-73-off-free-shipping/22433931.html?iref=rss",
+      "url": "https://www.dealnews.com/GTRACING-Adjustable-Height-RGB-Electric-Sit-or-Stand-Computer-Desk-w-LED-Lights-for-74-free-shipping/22450862.html?iref=rss",
+      "source_url": "https://www.dealnews.com/GTRACING-Adjustable-Height-RGB-Electric-Sit-or-Stand-Computer-Desk-w-LED-Lights-for-74-free-shipping/22450862.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "5521ef12aff08ce02814da50",
+      "types": [
+        "new"
+      ],
+      "title": "1 BY ONE Bluetooth Turntable HiFi System w/ 36-Watt Bookshelf Speakers for $190 w/ Prime + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 19000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/1-BY-ONE-Bluetooth-Turntable-Hi-Fi-System-w-36-Watt-Bookshelf-Speakers-for-190-w-Prime-free-shipping/22450901.html?iref=rss",
+      "source_url": "https://www.dealnews.com/1-BY-ONE-Bluetooth-Turntable-Hi-Fi-System-w-36-Watt-Bookshelf-Speakers-for-190-w-Prime-free-shipping/22450901.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "59f2b44c1a9dc9b1d3f6f42c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Bose Cyber Monday Deals at Amazon: Up to 50% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -948,12 +818,12 @@
     {
       "id": "5a8abc8c1ff4b4ac6d2081ad",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Cobectal 3-in-1 H14 True HEPA Air Purifier for up to 1,650-Square Feet for $30 + free shipping w/ Prime",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 2999,
+      "previous_price_cents": 2999,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -972,12 +842,12 @@
       "link_type": "source"
     },
     {
-      "id": "5c6a9b32312db2539a349725",
+      "id": "5ba0307669c01ba32179c5ee",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Nordstrom Cyber Monday Sale: Up to 60% off + free shipping",
-      "retailer": "Nordstrom",
+      "title": "lululemon Cyber Monday Savings Event: Up to 55% off + free shipping",
+      "retailer": "lululemon",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -992,67 +862,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Nordstrom-Cyber-Monday-Sale-Up-to-60-off-free-shipping/22447736.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nordstrom-Cyber-Monday-Sale-Up-to-60-off-free-shipping/22447736.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5da7c8701f403c38bee83d05",
-      "types": [
-        "removed"
-      ],
-      "title": "Nike Men's Roshe G Waterproof Leather Golf Shoes for $57 + free shipping",
-      "retailer": "Nike",
-      "previous_price_cents": 5700,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Nike-Mens-Roshe-G-Waterproof-Leather-Golf-Shoes-for-57-free-shipping/22447598.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nike-Mens-Roshe-G-Waterproof-Leather-Golf-Shoes-for-57-free-shipping/22447598.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5f6ccf224e3c84f3cf9c9c2d",
-      "types": [
-        "removed"
-      ],
-      "title": "Telescoping Magnetic Pickup Tool & Inspection Mirror Set w/ LED Flashlight for $24 + free shipping w/ Prime",
-      "retailer": "Amazon",
-      "previous_price_cents": 2400,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Telescoping-Magnetic-Pickup-Tool-Inspection-Mirror-Set-w-LED-Flashlight-for-24-free-shipping-w-Prime/22447757.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Telescoping-Magnetic-Pickup-Tool-Inspection-Mirror-Set-w-LED-Flashlight-for-24-free-shipping-w-Prime/22447757.html?iref=rss",
+      "url": "https://www.dealnews.com/lululemon-Cyber-Monday-Savings-Event-Up-to-55-off-free-shipping/22449304.html?iref=rss",
+      "source_url": "https://www.dealnews.com/lululemon-Cyber-Monday-Savings-Event-Up-to-55-off-free-shipping/22449304.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "600d67554440dbc73a3f34c4",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Tractor Supply Co. Cyber Days Sale: Up to 50% off + free shipping w/ $49",
       "retailer": "Tractor Supply Co.",
@@ -1078,12 +896,12 @@
     {
       "id": "60ca9d87426b3d1c0775d6d2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "8BitDo 64 Bluetooth Controller for $28 + free shipping w/ Prime",
       "retailer": "Woot! An Amazon Company",
-      "previous_price_cents": null,
-      "current_price_cents": 2800,
+      "previous_price_cents": 2800,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1102,40 +920,14 @@
       "link_type": "source"
     },
     {
-      "id": "61aa136e4cffe8809254e3f2",
+      "id": "643adf68034597e900ae01b2",
       "types": [
         "removed"
       ],
-      "title": "Timex x Peanuts Weekender Charlie Brown 38mm Analog Watch for $54 + free shipping",
-      "retailer": "Amazon",
-      "previous_price_cents": 5400,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Timex-x-Peanuts-Weekender-Charlie-Brown-38-mm-Analog-Watch-for-54-free-shipping/22447735.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Timex-x-Peanuts-Weekender-Charlie-Brown-38-mm-Analog-Watch-for-54-free-shipping/22447735.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "643adf68034597e900ae01b2",
-      "types": [
-        "new"
-      ],
       "title": "CRKD Gibson Les Paul Guitar Controller for Xbox & PC for $60 + free shipping w/ Prime",
       "retailer": "Woot! An Amazon Company",
-      "previous_price_cents": null,
-      "current_price_cents": 6000,
+      "previous_price_cents": 6000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1156,7 +948,7 @@
     {
       "id": "6523a7ee6a59e45bc041ac09",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Amazon Cyber Monday Gift-Worthy Tech Deals: Up to 78% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -1180,14 +972,40 @@
       "link_type": "source"
     },
     {
+      "id": "6739e492d2ca6a103d5ad2dc",
+      "types": [
+        "removed"
+      ],
+      "title": "6KU M11 Drift Electric Ride-on Cart for $90 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": 8999,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/6-KU-M11-Drift-Electric-Ride-on-Cart-for-90-free-shipping/22425029.html?iref=rss",
+      "source_url": "https://www.dealnews.com/6-KU-M11-Drift-Electric-Ride-on-Cart-for-90-free-shipping/22425029.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "6ad4e92524e274459c5b7ceb",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Ferietelf 4K GPS Quadcopter Drone with 2 Batteries for $30 + free shipping w/ Prime",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 2999,
+      "previous_price_cents": 2999,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1206,35 +1024,9 @@
       "link_type": "source"
     },
     {
-      "id": "6b198213488ca37cb7b383fe",
-      "types": [
-        "removed"
-      ],
-      "title": "Cabela's Cyber Week Sale: Up to 50% off + free shipping w/ $50",
-      "retailer": "Cabela's",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Cabelas-Cyber-Week-Sale-Up-to-50-off-free-shipping-w-50/22447717.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Cabelas-Cyber-Week-Sale-Up-to-50-off-free-shipping-w-50/22447717.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "70bc50d99a17f9ebf9cf1718",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Amazon Cyber Monday Musical Instruments Deals: Up to 80% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -1258,14 +1050,40 @@
       "link_type": "source"
     },
     {
-      "id": "74e729cb6f59a52b3114e217",
+      "id": "73aa5d5fd91084b2a5ae504e",
       "types": [
         "new"
       ],
+      "title": "JBL Go 4 Ultra-Portable Bluetooth Speaker for $32 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 3200,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/JBL/JBL-Go-4-Ultra-Portable-Bluetooth-Speaker/566642.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/JBL/JBL-Go-4-Ultra-Portable-Bluetooth-Speaker/566642.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "74e729cb6f59a52b3114e217",
+      "types": [
+        "removed"
+      ],
       "title": "Performance Tool 1/2\" Drive Click Torque Wrench for $26 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 2600,
+      "previous_price_cents": 2600,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1286,7 +1104,7 @@
     {
       "id": "75146783fa40f4c09f30b1aa",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "TJ Maxx Cyber Monday Clearance Deals: Up to 75% off + free shipping w/ $89",
       "retailer": "T.J.Maxx",
@@ -1310,12 +1128,90 @@
       "link_type": "source"
     },
     {
-      "id": "75c32dbc37fd1d1892f602c7",
+      "id": "758be66ecc08b75fc3fb23bc",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Lenovo Cyber Monday Laptop Deals: Up to 58% off + free shipping",
-      "retailer": "Lenovo",
+      "title": "Govee 100-Foot RGBIC LED Strip Lights for $40 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 4000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Govee/Govee-100-Foot-RGBIC-LED-Strip-Lights/487776.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Govee/Govee-100-Foot-RGBIC-LED-Strip-Lights/487776.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7ac58c13429ccf4e87e927b2",
+      "types": [
+        "new"
+      ],
+      "title": "TempPro TempSwift Instant Read Meat Thermometer for $13 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 1300,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Temp-Pro/Temp-Pro-Temp-Swift-Instant-Read-Meat-Thermometer/566630.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Temp-Pro/Temp-Pro-Temp-Swift-Instant-Read-Meat-Thermometer/566630.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7b5a01965c4a9b083aa30aa6",
+      "types": [
+        "new"
+      ],
+      "title": "Transformers Scooby Doo Mysterious Prime & Automutt for $25 + free shipping w/ $35",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 2500,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Transformers-Scooby-Doo-Mysterious-Prime-Automutt-for-25-free-shipping-w-35/22450846.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Transformers-Scooby-Doo-Mysterious-Prime-Automutt-for-25-free-shipping-w-35/22450846.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7cccc3624b18d92062a7aa7e",
+      "types": [
+        "new"
+      ],
+      "title": "Dick's Sporting Goods Cyber Monday Men's Clearance Deals: Up to 87% off + free shipping w/ $49",
+      "retailer": "Dick's Sporting Goods",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -1330,24 +1226,24 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Lenovo-Cyber-Monday-Laptop-Deals-Up-to-58-off-free-shipping/22447758.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Lenovo-Cyber-Monday-Laptop-Deals-Up-to-58-off-free-shipping/22447758.html?iref=rss",
+      "url": "https://www.dealnews.com/Dicks-Sporting-Goods-Cyber-Monday-Mens-Clearance-Deals-Up-to-87-off-free-shipping-w-49/22450828.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Dicks-Sporting-Goods-Cyber-Monday-Mens-Clearance-Deals-Up-to-87-off-free-shipping-w-49/22450828.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "7b759dd4b81e35c73cbd494f",
+      "id": "7ef0eb252c841c6e046b90ef",
       "types": [
         "removed"
       ],
-      "title": "Tineco Carpet One Spot DualHeat Spot Cleaner for $169 + free shipping",
-      "retailer": "Amazon",
-      "previous_price_cents": 16900,
+      "title": "Fanatics Cyber Monday Sale: Up to an extra 60% off",
+      "retailer": "Fanatics",
+      "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "watch",
+        "status": "price_unavailable",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -1356,15 +1252,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Tineco/Tineco-Carpet-One-Spot-Dual-Heat-Spot-Cleaner/560680.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Tineco/Tineco-Carpet-One-Spot-Dual-Heat-Spot-Cleaner/560680.html?iref=rss",
+      "url": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "84121e7865eb6d5c4b162177",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Banana Republic Cyber Week Event: 40% off + free shipping w/ $50",
       "retailer": "Banana Republic",
@@ -1390,7 +1286,7 @@
     {
       "id": "84e9dcb82ed5578a8089fb66",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Samsung Storage, Monitor, and Tablet Cyber Monday Deals at Amazon: Up to 49% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -1414,14 +1310,14 @@
       "link_type": "source"
     },
     {
-      "id": "89715210235e244b4938ef71",
+      "id": "8631c94db5e397aee6d7201b",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Converse Men's or Women's Chuck Taylor All-Star High Top Shoes for $38 ... or less + free shipping w/ $49",
-      "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": 3800,
-      "current_price_cents": null,
+      "title": "National Geographic Motorized Shark 3D Wood Puzzle Model Kit for $15 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 1500,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1434,15 +1330,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Converse-Mens-or-Womens-Chuck-Taylor-All-Star-High-Top-Shoes-for-38-or-less-free-shipping-w-49/22447697.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Converse-Mens-or-Womens-Chuck-Taylor-All-Star-High-Top-Shoes-for-38-or-less-free-shipping-w-49/22447697.html?iref=rss",
+      "url": "https://www.dealnews.com/products/National-Geographic/National-Geographic-Motorized-Shark-3-D-Wood-Puzzle-Model-Kit/566649.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/National-Geographic/National-Geographic-Motorized-Shark-3-D-Wood-Puzzle-Model-Kit/566649.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "8a01d649e54d1d8a1094d669",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Gap Cyber Monday Sale: 50% off sitewide + free shipping w/ $50",
       "retailer": "Gap",
@@ -1466,9 +1362,35 @@
       "link_type": "source"
     },
     {
-      "id": "8bccc1c6a49bf1a9e9c3b520",
+      "id": "8b854f0d448c74ea7d068adc",
       "types": [
         "new"
+      ],
+      "title": "RealPlay Tzumi 10-in-1 Multi Game Table for $69 + free shipping",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 6900,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Real-Play-Tzumi-10-in-1-Multi-Game-Table-for-69-free-shipping/22450882.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Real-Play-Tzumi-10-in-1-Multi-Game-Table-for-69-free-shipping/22450882.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "8bccc1c6a49bf1a9e9c3b520",
+      "types": [
+        "removed"
       ],
       "title": "Harbor Freight Cyber Monday Sale: Up to 60% off + shipping varies",
       "retailer": "Harbor Freight Tools",
@@ -1492,14 +1414,14 @@
       "link_type": "source"
     },
     {
-      "id": "8e6c5a0b15f72c481ad3086b",
+      "id": "8c9068f34d0aa3376d4b41c2",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Samsung Galaxy Tab A11+ 128GB Android Tablet for $200 + free shipping",
-      "retailer": "Amazon",
-      "previous_price_cents": 20000,
-      "current_price_cents": null,
+      "title": "Muk Luks Men's Moccasin Slippers for $13 + free shipping w/ $35",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 1300,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1512,20 +1434,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Tab-A11-128-GB-Android-Tablet/497627.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Tab-A11-128-GB-Android-Tablet/497627.html?iref=rss",
+      "url": "https://www.dealnews.com/Muk-Luks-Mens-Moccasin-Slippers-for-13-free-shipping-w-35/22450878.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Muk-Luks-Mens-Moccasin-Slippers-for-13-free-shipping-w-35/22450878.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "91f6e0308a745e75fda9bb80",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Hisense U6 Pro 65U6SF Pro 65\" 4K Smart Fire TV for $450 + free shipping",
       "retailer": "Best Buy",
-      "previous_price_cents": null,
-      "current_price_cents": 45000,
+      "previous_price_cents": 45000,
+      "current_price_cents": null,
       "rank": {
         "category": "tv",
         "variant": null,
@@ -1544,14 +1466,40 @@
       "link_type": "source"
     },
     {
-      "id": "9312ee197a885c8d45718163",
+      "id": "924ad3410dbde0467dc65c72",
       "types": [
         "new"
       ],
+      "title": "Segway ZT3 Pro Electric Scooter for $790 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 79000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Segway-ZT3-Pro-Electric-Scooter-for-790-free-shipping/22450898.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Segway-ZT3-Pro-Electric-Scooter-for-790-free-shipping/22450898.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9312ee197a885c8d45718163",
+      "types": [
+        "removed"
+      ],
       "title": "My Arcade Atari Gamestation Go Handheld Retro Game Console for $96 + free shipping w/ Prime",
       "retailer": "Woot! An Amazon Company",
-      "previous_price_cents": null,
-      "current_price_cents": 9600,
+      "previous_price_cents": 9600,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1570,70 +1518,96 @@
       "link_type": "source"
     },
     {
-      "id": "936fcecc168378e45be97631",
+      "id": "94702ab70da116a9a5c086cb",
+      "types": [
+        "new"
+      ],
+      "title": "Alienware Core 5 210H 15.3\" Gaming Laptop w/ RTX 5050 for $899 + free shipping",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 89900,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Alienware-Core-5-210-H-15-3-Gaming-Laptop-w-RTX-5050-for-899-free-shipping/22450836.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Alienware-Core-5-210-H-15-3-Gaming-Laptop-w-RTX-5050-for-899-free-shipping/22450836.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9528c77c02268f3455a359c8",
+      "types": [
+        "new"
+      ],
+      "title": "AliExpress Cyber Monday Sale: Up to 90% off + extra $3 to $180 off + free shipping",
+      "retailer": "AliExpress",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Ali-Express-Cyber-Monday-Sale-Up-to-90-off-extra-3-to-180-off-free-shipping/22449417.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Ali-Express-Cyber-Monday-Sale-Up-to-90-off-extra-3-to-180-off-free-shipping/22449417.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9c080836cbadb149912d071a",
+      "types": [
+        "new"
+      ],
+      "title": "Govee Floor Lamp 3 for $119 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 11900,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Govee/Govee-Floor-Lamp-3/560657.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Govee/Govee-Floor-Lamp-3/560657.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9cfb739898945ccbda6fea8c",
       "types": [
         "removed"
       ],
-      "title": "Kohl's Cyber Monday Sports Fan Deals: 50% off + free shipping w/ $25",
-      "retailer": "Kohl's",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Kohls-Cyber-Monday-Sports-Fan-Deals-50-off-free-shipping-w-25/22447620.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Kohls-Cyber-Monday-Sports-Fan-Deals-50-off-free-shipping-w-25/22447620.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "941f1b2a7237e49f76858def",
-      "types": [
-        "new"
-      ],
-      "title": "Home Depot Cyber Monday Appliance Doorbusters: Up to 50% off + bundle offers + free delivery w/ $398",
-      "retailer": "Home Depot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Home-Depot-Cyber-Monday-Appliance-Doorbusters-Up-to-50-off-bundle-offers-free-delivery-w-398/22449319.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Home-Depot-Cyber-Monday-Appliance-Doorbusters-Up-to-50-off-bundle-offers-free-delivery-w-398/22449319.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9d0f256022f031bb304d5237",
-      "types": [
-        "new"
-      ],
-      "title": "Prime Video Black Friday Subscription Deals: Up to 79% off + free shipping",
+      "title": "HBO Max Basic Black Friday Subscription Deal on Prime Video for $5.49/month for 12 months + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
+      "previous_price_cents": 549,
       "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -1642,15 +1616,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Prime-Video-Black-Friday-Subscription-Deals-Up-to-79-off-free-shipping/22449460.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Prime-Video-Black-Friday-Subscription-Deals-Up-to-79-off-free-shipping/22449460.html?iref=rss",
+      "url": "https://www.dealnews.com/HBO-Max-Basic-Black-Friday-Subscription-Deal-on-Prime-Video-for-5-49-month-for-12-months-free-shipping/22446849.html?iref=rss",
+      "source_url": "https://www.dealnews.com/HBO-Max-Basic-Black-Friday-Subscription-Deal-on-Prime-Video-for-5-49-month-for-12-months-free-shipping/22446849.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "9ef4d19293d1fe9be999285e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Canon Cyber Monday Deals at Amazon: Up to 49% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -1674,40 +1648,14 @@
       "link_type": "source"
     },
     {
-      "id": "a11ed425b52d7a84802cedac",
+      "id": "9f4b10d66f929d58d146b2bb",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Kohl's Cyber Monday Deals for $10 & under + free shipping w/ $25",
-      "retailer": "Kohl's",
-      "previous_price_cents": 1000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Kohls-Cyber-Monday-Deals-for-10-under-free-shipping-w-25/22447654.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Kohls-Cyber-Monday-Deals-for-10-under-free-shipping-w-25/22447654.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a69208b49f1964b5853003d7",
-      "types": [
-        "removed"
-      ],
-      "title": "Under Armour Men's Charged Edge Shoes for $40 + free shipping",
+      "title": "ecobee Smart Thermostat Essential Wi-Fi Thermostat for $110 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": 4000,
-      "current_price_cents": null,
+      "previous_price_cents": null,
+      "current_price_cents": 11000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1720,20 +1668,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Under-Armour-Mens-Charged-Edge-Shoes-for-40-free-shipping/22447675.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-Mens-Charged-Edge-Shoes-for-40-free-shipping/22447675.html?iref=rss",
+      "url": "https://www.dealnews.com/products/ecobee/ecobee-Smart-Thermostat-Essential-Wi-Fi-Thermostat/566620.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/ecobee/ecobee-Smart-Thermostat-Essential-Wi-Fi-Thermostat/566620.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "a8e6340d9aa306c47007c95c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Elongated Electric Bidet Toilet Seat w/ Digital Display for $182 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 18168,
+      "previous_price_cents": 18168,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1752,18 +1700,18 @@
       "link_type": "source"
     },
     {
-      "id": "aabef1c8a225b018623b1456",
+      "id": "a93c83413c0d9b0f85668595",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "AliExpress Black Friday Sale: Up to 90% off + extra $3 to $180 off + free shipping",
-      "retailer": "AliExpress",
+      "title": "Garmin Instinct 3 Solar 50mm GPS Smartwatch for $290 + free shipping",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 29000,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -1772,46 +1720,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Ali-Express-Black-Friday-Sale-Up-to-90-off-extra-3-to-180-off-free-shipping/22446847.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Ali-Express-Black-Friday-Sale-Up-to-90-off-extra-3-to-180-off-free-shipping/22446847.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Garmin/Garmin-Instinct-3-Solar-50-mm-GPS-Smartwatch/566622.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Garmin/Garmin-Instinct-3-Solar-50-mm-GPS-Smartwatch/566622.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "ab00ce8aaed0d8ec5a005120",
+      "id": "ac67d55b52e58463dbb418f9",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
-      "retailer": "eBay",
+      "title": "Just Dance: Decades of Hits Limited Edition for Nintendo Switch 2 for $25 + free shipping w/ $35",
+      "retailer": "Target",
       "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss",
-      "source_url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "ac17d2cbfa940e4dd37c6f61",
-      "types": [
-        "removed"
-      ],
-      "title": "Ninja Professional 1,000W 72-oz Blender for $69 + free shipping",
-      "retailer": "Amazon",
-      "previous_price_cents": 6900,
-      "current_price_cents": null,
+      "current_price_cents": 2500,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1824,20 +1746,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Ninja/Ninja-Professional-1-000-W-72-oz-Blender/520151.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Ninja/Ninja-Professional-1-000-W-72-oz-Blender/520151.html?iref=rss",
+      "url": "https://www.dealnews.com/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch-2-for-25-free-shipping-w-35/22450844.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch-2-for-25-free-shipping-w-35/22450844.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "ac36c5ffa69fb16f33d6f062",
+      "id": "aef2da6295e32a65ddc6fb8c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Olight O'Pen 3 Rechargeable Pen Light for $64 + free shipping",
-      "retailer": "Amazon",
-      "previous_price_cents": 6399,
-      "current_price_cents": null,
+      "title": "Kreg 720PRO Plus Pocket-Hole Jig for $99 + free shipping",
+      "retailer": "Lowe's",
+      "previous_price_cents": null,
+      "current_price_cents": 9900,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1850,20 +1772,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Olight/Olight-OPen-3-Rechargeable-Pen-Light/560618.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Olight/Olight-OPen-3-Rechargeable-Pen-Light/560618.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Kreg/Kreg-720-PRO-Plus-Pocket-Hole-Jig/566626.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Kreg/Kreg-720-PRO-Plus-Pocket-Hole-Jig/566626.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "b0f79f816c64941cace4f681",
+      "id": "b0252e7416189b5133479efd",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "OCTOBUDDY Classic Silicone Suction Phone Case Adhesive Mount for $10 + free shipping w/ Prime",
+      "title": "CLIF Protein Energy Bars 15-Count Box for $12 w/ Subscribe & Save + free shipping w/ Prime",
       "retailer": "Amazon",
-      "previous_price_cents": 1000,
-      "current_price_cents": null,
+      "previous_price_cents": null,
+      "current_price_cents": 1200,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1876,15 +1798,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Octobuddy/OCTOBUDDY-Classic-Silicone-Suction-Phone-Case-Adhesive-Mount/566131.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Octobuddy/OCTOBUDDY-Classic-Silicone-Suction-Phone-Case-Adhesive-Mount/566131.html?iref=rss",
+      "url": "https://www.dealnews.com/CLIF-Protein-Energy-Bars-15-Count-Box-for-12-w-Subscribe-Save-free-shipping-w-Prime/22451402.html?iref=rss",
+      "source_url": "https://www.dealnews.com/CLIF-Protein-Energy-Bars-15-Count-Box-for-12-w-Subscribe-Save-free-shipping-w-Prime/22451402.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "b13e87937eac3417092170c6",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Samsung TV & Audio Cyber Monday Deals at Amazon: Up to 50% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -1908,14 +1830,14 @@
       "link_type": "source"
     },
     {
-      "id": "b22815a9a5b4a0e10ce11d18",
+      "id": "bad62fc90a2c7db8c866b0e7",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Intuit TurboTax Premier 2026 Federal & State Tax Software Download for Windows 11 & Mac for $83 + download",
+      "title": "LEGO Animal Crossing Isabelle's House Visit 389-Piece Building Set for $28 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": 8300,
-      "current_price_cents": null,
+      "previous_price_cents": null,
+      "current_price_cents": 2800,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1928,20 +1850,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Intuit-Turbo-Tax-Premier-2026-Federal-State-Tax-Software-Download-for-Windows-11-Mac-for-83-download/22447715.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Intuit-Turbo-Tax-Premier-2026-Federal-State-Tax-Software-Download-for-Windows-11-Mac-for-83-download/22447715.html?iref=rss",
+      "url": "https://www.dealnews.com/products/LEGO/LEGO-Animal-Crossing-Isabelles-House-Visit-389-Piece-Building-Set/566619.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/LEGO/LEGO-Animal-Crossing-Isabelles-House-Visit-389-Piece-Building-Set/566619.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "bcf21ad5a8ba678b68cf4d40",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Anker Nano 45W Foldable USB-C GaN Charger for $26 + free shipping w/ Prime",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 2600,
+      "previous_price_cents": 2600,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1960,35 +1882,9 @@
       "link_type": "source"
     },
     {
-      "id": "bf6f02e04ff53091a037d7aa",
-      "types": [
-        "removed"
-      ],
-      "title": "Black Friday Sale at The Jacket Maker: Up to 25% off + extra 12% off + free shipping",
-      "retailer": "The Jacket Maker",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Black-Friday-Sale-at-The-Jacket-Maker-Up-to-25-off-extra-12-off-free-shipping/22443191.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Black-Friday-Sale-at-The-Jacket-Maker-Up-to-25-off-extra-12-off-free-shipping/22443191.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "c08969b88e874ec32a00f300",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Best Buy 24-Hour Cyber Monday Flash Deals: Up to 67% off + free shipping",
       "retailer": "Best Buy",
@@ -2012,9 +1908,35 @@
       "link_type": "source"
     },
     {
-      "id": "c4e8e91442a4735079e09818",
+      "id": "c42bfcd96a7888d43650b0fc",
       "types": [
         "new"
+      ],
+      "title": "Apple MacBook Neo A18 Pro 13\" Laptop PC w/ 512GB SSD for $699 + free shipping",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 69900,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Apple-Mac-Book-Neo-A18-Pro-13-Laptop-PC-w-512-GB-SSD-for-699-free-shipping/22450860.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Apple-Mac-Book-Neo-A18-Pro-13-Laptop-PC-w-512-GB-SSD-for-699-free-shipping/22450860.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "c4e8e91442a4735079e09818",
+      "types": [
+        "removed"
       ],
       "title": "Samsung Galaxy Cyber Monday Deals at Amazon: Up to 34% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -2038,14 +1960,14 @@
       "link_type": "source"
     },
     {
-      "id": "ce4f5a49de2a3000b9d37273",
+      "id": "c6758dca2e5f9db1fe16e959",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Under Armour Men's Performance Tech 6\" 3-Pack Boxerjock for $28 + free shipping",
-      "retailer": "Under Armour",
-      "previous_price_cents": 2800,
-      "current_price_cents": null,
+      "title": "Govee Christmas RGBIC 316 LED 6.1-Foot Cone Tree Lights for $110 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 11000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2058,20 +1980,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Under-Armour-Mens-Performance-Tech-6-3-Pack-Boxerjock-for-28-free-shipping/22447653.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-Mens-Performance-Tech-6-3-Pack-Boxerjock-for-28-free-shipping/22447653.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Govee/Govee-Christmas-RGBIC-316-LED-6-1-Foot-Cone-Tree-Lights/566628.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Govee/Govee-Christmas-RGBIC-316-LED-6-1-Foot-Cone-Tree-Lights/566628.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "cea61b3f3a5a475eaeb8e328",
+      "id": "cd6d04e6332a171d227e07a7",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Under Armour Men's UA Pursuit 4 Running Shoes for $37 + free shipping",
-      "retailer": "Under Armour",
-      "previous_price_cents": 3700,
-      "current_price_cents": null,
+      "title": "August Grove Anias TV Stand w/ Electric Fireplace for TVs up to 70\" for $200 + free 2-day shipping",
+      "retailer": "Wayfair",
+      "previous_price_cents": null,
+      "current_price_cents": 20000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2084,20 +2006,72 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Under-Armour-Mens-UA-Pursuit-4-Running-Shoes-for-37-free-shipping/22447633.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-Mens-UA-Pursuit-4-Running-Shoes-for-37-free-shipping/22447633.html?iref=rss",
+      "url": "https://www.dealnews.com/August-Grove-Anias-TV-Stand-w-Electric-Fireplace-for-TVs-up-to-70-for-200-free-2-day-shipping/22450861.html?iref=rss",
+      "source_url": "https://www.dealnews.com/August-Grove-Anias-TV-Stand-w-Electric-Fireplace-for-TVs-up-to-70-for-200-free-2-day-shipping/22450861.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "cfa6aac9f94a3cc174e70b1e",
+      "types": [
+        "new"
+      ],
+      "title": "Gear One XLR Microphone Cable 4-Pack for $28 + free shipping",
+      "retailer": "Musician's Friend",
+      "previous_price_cents": null,
+      "current_price_cents": 2800,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Gear-One-XLR-Microphone-Cable-4-Pack-for-28-free-shipping/22451195.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Gear-One-XLR-Microphone-Cable-4-Pack-for-28-free-shipping/22451195.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d01da8efe4ad62b97930e4c9",
+      "types": [
+        "new"
+      ],
+      "title": "Dick's Sporting Goods Golf Cyber Monday Deals: Up to 88% off + free shipping w/ $49",
+      "retailer": "Dick's Sporting Goods",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Dicks-Sporting-Goods-Golf-Cyber-Monday-Deals-Up-to-88-off-free-shipping-w-49/22450819.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Dicks-Sporting-Goods-Golf-Cyber-Monday-Deals-Up-to-88-off-free-shipping-w-49/22450819.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "d422e0a7d5703670999ba9ab",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "adidas Purechill Slides for $19.80 + Free shipping",
       "retailer": "adidas",
-      "previous_price_cents": null,
-      "current_price_cents": 1980,
+      "previous_price_cents": 1980,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2116,14 +2090,14 @@
       "link_type": "source"
     },
     {
-      "id": "d82619a76d570d1c44ab1f9b",
+      "id": "d4556c602a9e5e1a8844ef87",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Under Armour Men's UA Waffle Crew Long Sleeve for $19 + free shipping",
-      "retailer": "Under Armour",
-      "previous_price_cents": 1900,
-      "current_price_cents": null,
+      "title": "The Wes Anderson Archive: The Criterion Collection 4K UHD Blu-ray Box Set for $250 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 25000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2136,15 +2110,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Under-Armour-Mens-UA-Waffle-Crew-Long-Sleeve-for-19-free-shipping/22447619.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Under-Armour-Mens-UA-Waffle-Crew-Long-Sleeve-for-19-free-shipping/22447619.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d99d0478f247cbb17270d8fe",
+      "types": [
+        "new"
+      ],
+      "title": "Under Armour Cyber Monday Sale: 30 to 50% off sitewide + extra 20% off + free shipping",
+      "retailer": "Under Armour",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Under-Armour-Cyber-Monday-Sale-30-to-50-off-sitewide-extra-20-off-free-shipping/22450038.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Under-Armour-Cyber-Monday-Sale-30-to-50-off-sitewide-extra-20-off-free-shipping/22450038.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "dd68c68ad6bb83ae7cb62dae",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Hey Dude Cyber Monday Deals at Amazon: Up to 50% off + free shipping w/ Prime",
       "retailer": "Amazon",
@@ -2168,14 +2168,40 @@
       "link_type": "source"
     },
     {
-      "id": "e88cf88e4c53b241984c3872",
+      "id": "e56f3ba86a116c7cdcd254e7",
       "types": [
         "new"
       ],
+      "title": "Amazon Echo Show 11 for $155 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 15500,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Amazon/Amazon-Echo-Show-11/496759.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Amazon/Amazon-Echo-Show-11/496759.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e88cf88e4c53b241984c3872",
+      "types": [
+        "removed"
+      ],
       "title": "Amazon Essentials Men's Cotton Canvas Barn Jacket for $15 + free shipping w/ Prime",
       "retailer": "Woot! An Amazon Company",
-      "previous_price_cents": null,
-      "current_price_cents": 1500,
+      "previous_price_cents": 1500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2196,7 +2222,7 @@
     {
       "id": "ea5ecff4a9f5eed08832bb2a",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Bark Black Friday Dog Adoption Event at Pupstarz Rescue: Adopt with no fees + free shipping",
       "retailer": "BarkBox",
@@ -2220,14 +2246,92 @@
       "link_type": "source"
     },
     {
-      "id": "f5eb01199c0b1c010bfb6425",
+      "id": "eb452ed293d686659116f650",
       "types": [
         "new"
       ],
+      "title": "Squier by Fender Debut Series Stratocaster Electric Guitar for $120 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 12000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Squier-Guitars/Squier-by-Fender-Debut-Series-Stratocaster-Electric-Guitar/566648.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Squier-Guitars/Squier-by-Fender-Debut-Series-Stratocaster-Electric-Guitar/566648.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f3fa8d4668a83188b2e84509",
+      "types": [
+        "new"
+      ],
+      "title": "Webroot Internet Security Complete 2026 Antivirus Software for $20 + digital delivery",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 2000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Webroot-Internet-Security-Complete-2026-Antivirus-Software-for-20-digital-delivery/22450837.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Webroot-Internet-Security-Complete-2026-Antivirus-Software-for-20-digital-delivery/22450837.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f4933560e42371ce83153a82",
+      "types": [
+        "removed"
+      ],
+      "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+      "retailer": "adidas",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f5eb01199c0b1c010bfb6425",
+      "types": [
+        "removed"
+      ],
       "title": "Tommy Hilfiger Men's Hooded Packable Jacket for $30, 2 for $50 + free shipping w/ Prime",
       "retailer": "Woot! An Amazon Company",
-      "previous_price_cents": null,
-      "current_price_cents": 3000,
+      "previous_price_cents": 3000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2246,12 +2350,12 @@
       "link_type": "source"
     },
     {
-      "id": "f70e1d2ecae7ac995dfaed92",
+      "id": "fac9b521baf2dbde7e2117de",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Bark Black Friday Dog Adoption Event at Pupstarz Rescue: Adopt with no fees + free shipping",
-      "retailer": "BarkBox",
+      "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
+      "retailer": "eBay",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -2266,15 +2370,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Bark-Black-Friday-Dog-Adoption-Event-at-Pupstarz-Rescue-Adopt-with-no-fees-free-shipping/22430912.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Bark-Black-Friday-Dog-Adoption-Event-at-Pupstarz-Rescue-Adopt-with-no-fees-free-shipping/22430912.html?iref=rss",
+      "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22449413.html?iref=rss",
+      "source_url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22449413.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fb347147439f87462ae41719",
+      "types": [
+        "new"
+      ],
+      "title": "Entina Tina2 Plus 3D Printer for $208 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 20800,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Entina-Tina2-Plus-3-D-Printer-for-208-free-shipping/22450872.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Entina-Tina2-Plus-3-D-Printer-for-208-free-shipping/22450872.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "fd2cd17e97211506b0077dc0",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "J.Crew Cyber Monday Sale: 40% off + extra 10% off + free shipping",
       "retailer": "J.Crew",
