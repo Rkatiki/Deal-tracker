@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T22:07:40.330143+00:00",
+  "retrieved_at": "2026-12-03T21:52:19.131019+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,110 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "14164f4066056a578f47eab5",
+      "types": [
+        "removed"
+      ],
+      "title": "Caribou Blend Medium Roast K-Cups, 24 Ct (4 Pack)",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/caribou-blend-medium-roast-k-cups-24-ct-4-pack-1",
+      "source_url": "https://forums.woot.com/t/caribou-blend-medium-roast-k-cups-24-ct-4-pack/2703762",
+      "retailer_url": "https://www.woot.com/offers/caribou-blend-medium-roast-k-cups-24-ct-4-pack-1",
+      "link_type": "retailer"
+    },
+    {
+      "id": "6c404ed417e1967b481f6d1d",
+      "types": [
+        "new"
+      ],
+      "title": "Keurig K-Suite Single Cup Brewing System, Medium",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/keurig-k-suite-single-cup-brewing-system-medium",
+      "source_url": "https://forums.woot.com/t/keurig-k-suite-single-cup-brewing-system-medium/2725291",
+      "retailer_url": "https://www.woot.com/offers/keurig-k-suite-single-cup-brewing-system-medium",
+      "link_type": "retailer"
+    },
+    {
+      "id": "b496427539b1a793b5876401",
+      "types": [
+        "new"
+      ],
+      "title": "Wow in The World Kids’ Binoculars & Nature Kit",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/wow-in-the-world-kids-binoculars-nature-kit-6",
+      "source_url": "https://forums.woot.com/t/wow-in-the-world-kids-binoculars-nature-kit/2726029",
+      "retailer_url": "https://www.woot.com/offers/wow-in-the-world-kids-binoculars-nature-kit-6",
+      "link_type": "retailer"
+    },
+    {
+      "id": "ebf740fbb45b6a2690ad4d6f",
+      "types": [
+        "removed"
+      ],
+      "title": "Barista Prima French Roast K-Cups, 96 Count",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/barista-prima-french-roast-k-cups-96-count-1",
+      "source_url": "https://forums.woot.com/t/barista-prima-french-roast-k-cups-96-count/2703765",
+      "retailer_url": "https://www.woot.com/offers/barista-prima-french-roast-k-cups-96-count-1",
+      "link_type": "retailer"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T22:07:40.330143+00:00",
+  "retrieved_at": "2026-12-03T21:52:19.131019+00:00",
   "source": {
     "id": "clark-deals",
     "name": "Clark Deals",
@@ -10,11 +10,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "00bae8ff2b27956d3adefb8e",
+      "id": "01e90e34378f59cd7f646c64",
       "types": [
         "removed"
       ],
-      "title": "Save 58% on a 16-night Hawaiian cruise + FREE guests",
+      "title": "The best deals at Amazon available now",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -30,15 +30,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/cruise/16-night-hawaiian-cruise/",
-      "source_url": "https://clarkdeals.com/travel/cruise/16-night-hawaiian-cruise/",
+      "url": "https://clarkdeals.com/home-kitchen/great-deals-at-amazon/",
+      "source_url": "https://clarkdeals.com/home-kitchen/great-deals-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "0347721333b19f58fa30c5d0",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Ridgid 16-gallon wet/dry shop vac with filter for $60",
       "retailer": null,
@@ -62,37 +62,37 @@
       "link_type": "source"
     },
     {
-      "id": "04e1294bbbd22b9597515d41",
+      "id": "036873692f66d8260f56cfcd",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Save up to 32% on a 14-night Australia & New Zealand cruise",
+      "title": "The best deals on TVs available now!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
-        "category": "other",
+        "category": "tv",
         "variant": null,
         "status": "price_unavailable",
         "score": 0,
-        "max_usd": null,
+        "max_usd": 500,
         "preferred_usd": null,
         "within_budget": null,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/cruise/australia-new-zealand/",
-      "source_url": "https://clarkdeals.com/travel/cruise/australia-new-zealand/",
+      "url": "https://clarkdeals.com/best-deals/great-deals-on-tvs/",
+      "source_url": "https://clarkdeals.com/best-deals/great-deals-on-tvs/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "09a10ce1b3fbe873390354e9",
+      "id": "047e34fcd5e5abcce21278cf",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Smoothie King: Get a FREE 12-oz holiday smoothie today only!",
+      "title": "Nespresso Vertuo Next with Aeroccino milk frother for $95",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -108,17 +108,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/free/free-smoothie-king-smoothie/",
-      "source_url": "https://clarkdeals.com/free/free-smoothie-king-smoothie/",
+      "url": "https://clarkdeals.com/home-kitchen/nespresso-vertuo-next-with-aeroccino-milk-frother/",
+      "source_url": "https://clarkdeals.com/home-kitchen/nespresso-vertuo-next-with-aeroccino-milk-frother/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "1271a5cbcdb8d28d8c71f741",
+      "id": "06f5c913f38b254f8315a9d7",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Apple iPhone Air MagSafe battery for $59",
+      "title": "Logitech Signature M550 wireless mouse in off white for $17",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -134,15 +134,93 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/electronics/apple-iphone-air-magsafe-battery/",
-      "source_url": "https://clarkdeals.com/electronics/apple-iphone-air-magsafe-battery/",
+      "url": "https://clarkdeals.com/electronics/logitech-signature-m550-wireless-mouse-in-off-white/",
+      "source_url": "https://clarkdeals.com/electronics/logitech-signature-m550-wireless-mouse-in-off-white/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "0dfeb1edf23dc6c4289f39c4",
+      "types": [
+        "new"
+      ],
+      "title": "Dewalt 20V Max orbital sander for $91",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/tools-diy/dewalt-20v-max-orbital-sander/",
+      "source_url": "https://clarkdeals.com/tools-diy/dewalt-20v-max-orbital-sander/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "106140b88f0aa6e72ff0cffd",
+      "types": [
+        "new"
+      ],
+      "title": "Rust-Oleum Whink rust stain remover, 32 oz, for $8",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/rust-oleum-whink-rust-stain-remover-32-oz/",
+      "source_url": "https://clarkdeals.com/home-kitchen/rust-oleum-whink-rust-stain-remover-32-oz/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "10cd1ce094079d9813bec8af",
+      "types": [
+        "new"
+      ],
+      "title": "Hot Wheels Mario Wheelie Motocross RC for $23",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/toys/hot-wheels-mario-wheelie-motocross-rc/",
+      "source_url": "https://clarkdeals.com/toys/hot-wheels-mario-wheelie-motocross-rc/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "140937a26f9ab87ae11a47a1",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Garmin Venu 3 GPS smartwatch for $299",
       "retailer": null,
@@ -166,11 +244,11 @@
       "link_type": "source"
     },
     {
-      "id": "17b01b156303c875d73eb77a",
+      "id": "1b5622c58b649474dad8471c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Princess Caribbean cruises from $80/night + FREE guests",
+      "title": "Today only: Dewalt Tough Grip 55-piece screwdriver bit set for $15",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -186,15 +264,67 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/cruise/princess-caribbean-cruises/",
-      "source_url": "https://clarkdeals.com/travel/cruise/princess-caribbean-cruises/",
+      "url": "https://clarkdeals.com/tools-diy/dewalt-tough-grip-55-piece-screwdriver-bit-set/",
+      "source_url": "https://clarkdeals.com/tools-diy/dewalt-tough-grip-55-piece-screwdriver-bit-set/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1da024ce68326fb164355780",
+      "types": [
+        "new"
+      ],
+      "title": "2-pack of 28-count Duracell AAA batteries for $26",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/electronics/2-pack-of-28-count-duracell-aaa-batteries/",
+      "source_url": "https://clarkdeals.com/electronics/2-pack-of-28-count-duracell-aaa-batteries/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1f11b5145b0a7c032d05392c",
+      "types": [
+        "new"
+      ],
+      "title": "Hydro Flask 40-ounce travel tumbler for $17",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/sporting-goods/40-oz-hydro-flask-travel-tumbler/",
+      "source_url": "https://clarkdeals.com/sporting-goods/40-oz-hydro-flask-travel-tumbler/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "1f8777760e222314aed1e8d0",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Sunbeam 1520W handheld travel steamer for $13 shipped",
       "retailer": null,
@@ -218,9 +348,35 @@
       "link_type": "source"
     },
     {
-      "id": "223bf73c19a02f1833e49aff",
+      "id": "2120cf2e1b52557744cbc9f7",
       "types": [
         "new"
+      ],
+      "title": "Today only: Hammacher Schlemmer rechargeable mini chain or circular saw for $30 shipped",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/tools-diy/hammacher-schlemmer-rechargeable-mini-circular-saw-and-or-chainsaw/",
+      "source_url": "https://clarkdeals.com/tools-diy/hammacher-schlemmer-rechargeable-mini-circular-saw-and-or-chainsaw/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "223bf73c19a02f1833e49aff",
+      "types": [
+        "removed"
       ],
       "title": "Keen women’s Hightrail waterproof hiking boots for $80",
       "retailer": null,
@@ -244,35 +400,9 @@
       "link_type": "source"
     },
     {
-      "id": "235b526c9bd086d7220ff2c1",
-      "types": [
-        "removed"
-      ],
-      "title": "Costway 5-foot PVC artificial pencil Christmas tree for $20",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/costway-5-pvc-artificial-pencil-christmas-tree/",
-      "source_url": "https://clarkdeals.com/home-kitchen/costway-5-pvc-artificial-pencil-christmas-tree/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "23c77be76c233d6bf45fa615",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "The Office: The Complete Series DVD for $24",
       "retailer": null,
@@ -296,9 +426,35 @@
       "link_type": "source"
     },
     {
+      "id": "2443e15ecd4d41ecd4838fd1",
+      "types": [
+        "removed"
+      ],
+      "title": "Insignia wireless microphone set for $40",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/electronics/insignia-wireless-microphone-set/",
+      "source_url": "https://clarkdeals.com/electronics/insignia-wireless-microphone-set/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "2c88a08cbce91a829521e6c2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Set of 4 Joola family premium ping pong paddles with balls for $17",
       "retailer": null,
@@ -322,11 +478,11 @@
       "link_type": "source"
     },
     {
-      "id": "3960d73aea804684195e3370",
+      "id": "2e2786408fedaec1eb0de143",
       "types": [
         "removed"
       ],
-      "title": "Today only: Moonstruck ultra soft 4-piece lounge & robe set for $20 shipped",
+      "title": "Amelia Island, Florida escapes: Save $100 when you book 3 nights",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -342,17 +498,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/clothing/moonstruck-ultra-soft-4-piece-lounge-robe-set/",
-      "source_url": "https://clarkdeals.com/clothing/moonstruck-ultra-soft-4-piece-lounge-robe-set/",
+      "url": "https://clarkdeals.com/travel/amelia-island-florida/",
+      "source_url": "https://clarkdeals.com/travel/amelia-island-florida/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "3a3c1affc80bd225d2e60171",
+      "id": "37676b8456b7df00891e250c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Costco members: Hoto Magdock cordless spin scrubber for $30",
+      "title": "Get a 3rd night FREE in Santa Barbara",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -368,15 +524,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/tools-diy/hoto-magdock-cordless-spin-scrubber/",
-      "source_url": "https://clarkdeals.com/tools-diy/hoto-magdock-cordless-spin-scrubber/",
+      "url": "https://clarkdeals.com/travel/hotels/santa-barbara/",
+      "source_url": "https://clarkdeals.com/travel/hotels/santa-barbara/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "395ce23f169703ae9f220051",
+      "types": [
+        "removed"
+      ],
+      "title": "The Home Depot Cyber Week: The best deals available now!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/black-friday/the-home-depot-black-friday-ad/",
+      "source_url": "https://clarkdeals.com/black-friday/the-home-depot-black-friday-ad/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "3c110c43b490ce2ec9795ca8",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Save up to 57% on Alaska cruises + FREE guests",
       "retailer": null,
@@ -402,7 +584,7 @@
     {
       "id": "3ce82f1f63ddcb2b5ddf1dc5",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Save up to 39% on the 7-night Tasmania cruise + FREE guests",
       "retailer": null,
@@ -426,11 +608,11 @@
       "link_type": "source"
     },
     {
-      "id": "3ef5b457989d44d958d03739",
+      "id": "43fe9fb53eb78e3e89aea6bd",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Today only: Dewalt Atomic impact driver kit with Bluetooth speaker for $129",
+      "title": "Fiskars 6-in. easy action micro-tip scissors for $12",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -446,17 +628,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/tools-diy/dewalt-atomic-impact-driver-kit-with-bluetooth-speaker/",
-      "source_url": "https://clarkdeals.com/tools-diy/dewalt-atomic-impact-driver-kit-with-bluetooth-speaker/",
+      "url": "https://clarkdeals.com/home-kitchen/fiskars-6-in-easy-action-micro-tip-scissors/",
+      "source_url": "https://clarkdeals.com/home-kitchen/fiskars-6-in-easy-action-micro-tip-scissors/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "450fc97707a5c78c37f03c94",
+      "id": "447e79ea458e941d859428cc",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Today only: 2-pack All-In-One Copper Infused fitted mattress protector for $20 shipped",
+      "title": "4-count Paper Mate Flair felt tip pens medium point 0.7mm for $4",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -472,17 +654,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/all-in-one-copper-infused-fitted-mattress-and-pillow-protector/",
-      "source_url": "https://clarkdeals.com/home-kitchen/all-in-one-copper-infused-fitted-mattress-and-pillow-protector/",
+      "url": "https://clarkdeals.com/office-education/4-count-paper-mate-flair-felt-tip-pens-medium-point-0-7mm/",
+      "source_url": "https://clarkdeals.com/office-education/4-count-paper-mate-flair-felt-tip-pens-medium-point-0-7mm/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "487b5d85b1988dc88eca3b86",
+      "id": "45546d63a60aa8c9e4cf6840",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Today only: Bella Pro MultiBrew 12-cup drip & single-serve coffee maker for $50",
+      "title": "Govee smart plug outlet extender with night light for $28",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -498,41 +680,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/bella-pro-multibrew-12-cup-drip-single-serve-coffee-maker/",
-      "source_url": "https://clarkdeals.com/home-kitchen/bella-pro-multibrew-12-cup-drip-single-serve-coffee-maker/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "495840c19d5d0a2b695ae23d",
-      "types": [
-        "removed"
-      ],
-      "title": "Today only: 3-pack Powerxcel magnetic wireless 15W fast chargers for $12 shipped",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/electronics/powerxcel-magnetic-wireless-15w-fast-chargers/",
-      "source_url": "https://clarkdeals.com/electronics/powerxcel-magnetic-wireless-15w-fast-chargers/",
+      "url": "https://clarkdeals.com/home-kitchen/govee-smart-plug-outlet-extender-with-night-light/",
+      "source_url": "https://clarkdeals.com/home-kitchen/govee-smart-plug-outlet-extender-with-night-light/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "4a12fbfcb2b20e2881ba8f5c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Worx 4V ZipSnip electric cordless scissors for $20",
       "retailer": null,
@@ -556,35 +712,35 @@
       "link_type": "source"
     },
     {
-      "id": "4d00488c4ae29b9fc6b6b5c9",
+      "id": "4ac622ec357229cbf86d90db",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Costway 5′ white artificial PVC Christmas tree with stand for $18",
+      "title": "Ninja Air Fryer Pro XL 6.5-quart for $100",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
-        "category": "other",
+        "category": "air_fryer",
         "variant": null,
         "status": "price_unavailable",
         "score": 0,
-        "max_usd": null,
+        "max_usd": 75,
         "preferred_usd": null,
         "within_budget": null,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/costway-5-white-artificial-pvc-christmas-tree-with-stand/",
-      "source_url": "https://clarkdeals.com/home-kitchen/costway-5-white-artificial-pvc-christmas-tree-with-stand/",
+      "url": "https://clarkdeals.com/home-kitchen/ninja-air-fryer-pro-xl-6-5-quart/",
+      "source_url": "https://clarkdeals.com/home-kitchen/ninja-air-fryer-pro-xl-6-5-quart/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "50d01272d4c4e47dfdb8b2e7",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: 2-pack LocknLock Everyday 10-piece square food storage set for $25 shipped",
       "retailer": null,
@@ -608,11 +764,37 @@
       "link_type": "source"
     },
     {
-      "id": "51d11d2ae9b40f5cd3d79ddf",
+      "id": "514f9a30f803b4159d7e5e2a",
       "types": [
         "removed"
       ],
-      "title": "American Tourister 4 Kix 3.0 softside carry-on spinner suitcase for $49",
+      "title": "Samsung 3.1-channel soundbar with subwoofer for $198",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "soundbar",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 100,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/electronics/samsung-3-1-channel-soundbar-with-subwoofer/",
+      "source_url": "https://clarkdeals.com/electronics/samsung-3-1-channel-soundbar-with-subwoofer/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "51891578d07fc787b126ad6d",
+      "types": [
+        "new"
+      ],
+      "title": "Lite Trends Northern Lights aurora projector for $11",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -628,15 +810,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/luggage/american-tourister-4-kix-3-0-softside-carry-on-spinner-suitcase/",
-      "source_url": "https://clarkdeals.com/home-kitchen/luggage/american-tourister-4-kix-3-0-softside-carry-on-spinner-suitcase/",
+      "url": "https://clarkdeals.com/deal/lite-trends-northern-lights-aurora-projector/",
+      "source_url": "https://clarkdeals.com/deal/lite-trends-northern-lights-aurora-projector/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "540134e1f9589d8cd13035ef",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Get a FREE 8×10 photo print from Walgreens",
       "retailer": null,
@@ -662,7 +844,7 @@
     {
       "id": "541b0b122012ace054ea82bb",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Spectrum Optics TourStar 70 refractor telescope for $40 shipped",
       "retailer": null,
@@ -686,11 +868,11 @@
       "link_type": "source"
     },
     {
-      "id": "60701ad119801b15c2820b24",
+      "id": "5e27823bf01d59c8a6883338",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Save up to 46% on a 10-night Japan cruise + FREE guests",
+      "title": "Limited time: OXO Outdoor grill prep and carry set for $15",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -706,15 +888,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/cruise/japan-cruise-princess/",
-      "source_url": "https://clarkdeals.com/travel/cruise/japan-cruise-princess/",
+      "url": "https://clarkdeals.com/home-kitchen/oxo-outdoor-grill-prep-and-carry-set/",
+      "source_url": "https://clarkdeals.com/home-kitchen/oxo-outdoor-grill-prep-and-carry-set/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "63a81b9c83612e7813d628ce",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "The best deals on laptops right now",
       "retailer": null,
@@ -740,7 +922,7 @@
     {
       "id": "645a35a2a9618d61c23faa2e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Workpro 2,180-pound 5-tier storage shelf for $40",
       "retailer": null,
@@ -764,11 +946,11 @@
       "link_type": "source"
     },
     {
-      "id": "64782b0a64500e54f82edff8",
+      "id": "6d2125e4078a9b911cc85afb",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Syedee 1,250-pound chest press machine for $153",
+      "title": "Dewalt Atomic 20V Max compact 1/4-inch impact driver kit for $99",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -784,67 +966,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/sporting-goods/syedee-1250-pound-chest-press-machine/",
-      "source_url": "https://clarkdeals.com/sporting-goods/syedee-1250-pound-chest-press-machine/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "6b3a2590138fe393dd986eb8",
-      "types": [
-        "removed"
-      ],
-      "title": "Today only: Fanttik S1 Apex electric screwdriver with pivot handle for $40 shipped",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/tools-diy/fanttik-s1-apex-electric-screwdriver-with-pivot-handle/",
-      "source_url": "https://clarkdeals.com/tools-diy/fanttik-s1-apex-electric-screwdriver-with-pivot-handle/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "70d1c676e11b9eb0b1cf0ac4",
-      "types": [
-        "removed"
-      ],
-      "title": "Today only: Save up to $1,090 on NewAge garage storage",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/newage-garage-storage-and-accessories/",
-      "source_url": "https://clarkdeals.com/home-kitchen/newage-garage-storage-and-accessories/",
+      "url": "https://clarkdeals.com/tools-diy/dewalt-atomic-20v-max-compact-1-4-inch-impact-driver-kit/",
+      "source_url": "https://clarkdeals.com/tools-diy/dewalt-atomic-20v-max-compact-1-4-inch-impact-driver-kit/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "73ee81f6afb7076f76ce4e10",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "11-piece Dremel EZ728-01 EZ Lock cutting accessory kit for $16",
       "retailer": null,
@@ -868,11 +998,11 @@
       "link_type": "source"
     },
     {
-      "id": "849dec6c8e64a9f544d97268",
+      "id": "8362b87aa6724d38e95b88d9",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Wet Brush shine enhancer boar bristle brush for $7",
+      "title": "Chamberlain myQ smart garage door video keypad for $30",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -888,17 +1018,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/health-beauty/wet-brush-shine-enhancer-boar-bristle-brush/",
-      "source_url": "https://clarkdeals.com/health-beauty/wet-brush-shine-enhancer-boar-bristle-brush/",
+      "url": "https://clarkdeals.com/electronics/chamberlain-myq-smart-garage-door-video-keypad/",
+      "source_url": "https://clarkdeals.com/electronics/chamberlain-myq-smart-garage-door-video-keypad/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "9417a87a02813f843e258a67",
+      "id": "872b75d2231f26a6dffff674",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "iYofe Ford Bronco Raptor electric ride-on kids car for $130",
+      "title": "XSHOT Excel Crusher belt-fed foam dart blaster for $16",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -914,15 +1044,119 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/sporting-goods/iyofe-ford-bronco-raptor-electric-ride-on-kids-car/",
-      "source_url": "https://clarkdeals.com/sporting-goods/iyofe-ford-bronco-raptor-electric-ride-on-kids-car/",
+      "url": "https://clarkdeals.com/toys/xshot-excel-crusher-belt-fed-foam-dart-blaster/",
+      "source_url": "https://clarkdeals.com/toys/xshot-excel-crusher-belt-fed-foam-dart-blaster/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "8d92aa2425c5118c45696a00",
+      "types": [
+        "new"
+      ],
+      "title": "Under Armour men’s Storm Forefront waterproof jacket for $29",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/clothing/under-armour-storm-forefront-waterproof-jacket/",
+      "source_url": "https://clarkdeals.com/clothing/under-armour-storm-forefront-waterproof-jacket/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9248f96ff66dc5a396a9f4ad",
+      "types": [
+        "new"
+      ],
+      "title": "Goodyear men’s Teton outdoor hiker work boots for $22",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/shoes/goodyear-mens-teton-outdoor-hiker-work-boots/",
+      "source_url": "https://clarkdeals.com/shoes/goodyear-mens-teton-outdoor-hiker-work-boots/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9555bae5031516dd292d55f7",
+      "types": [
+        "new"
+      ],
+      "title": "Today only: Fanttik NB8 Flip portable pressure washer gun for $30",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/lawn-garden/fanttik-nb8-flip-portable-pressure-washer-gun/",
+      "source_url": "https://clarkdeals.com/lawn-garden/fanttik-nb8-flip-portable-pressure-washer-gun/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "95893cdd2b77b8d04069bcdb",
+      "types": [
+        "new"
+      ],
+      "title": "Knka large room air purifier for $100",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/knka-large-room-air-purifier/",
+      "source_url": "https://clarkdeals.com/home-kitchen/knka-large-room-air-purifier/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "978f70c4e593d1715a352cb4",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Werner 6-foot fiberglass step ladder for $50",
       "retailer": null,
@@ -946,63 +1180,11 @@
       "link_type": "source"
     },
     {
-      "id": "97c5de06a8446ee929ac415f",
-      "types": [
-        "removed"
-      ],
-      "title": "Arctic King 48-can stainless-steel beverage fridge and cooler for $49",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/arctic-king-48-can-stainless-steel-beverage-fridge-and-cooler/",
-      "source_url": "https://clarkdeals.com/home-kitchen/arctic-king-48-can-stainless-steel-beverage-fridge-and-cooler/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9bab599ec2e67f52815d45e2",
-      "types": [
-        "removed"
-      ],
-      "title": "L’Oréal Paris Telescopic waterproof mascara for $6",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/health-beauty/loreal-paris-telescopic-waterproof-mascara/",
-      "source_url": "https://clarkdeals.com/health-beauty/loreal-paris-telescopic-waterproof-mascara/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a3d7da05df634dda4431abb4",
+      "id": "98e18b114763aefba2a4975e",
       "types": [
         "new"
       ],
-      "title": "Today only: Take up to 45% off home appliances and tools",
+      "title": "Save 46% on a Panama Canal cruise",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1018,15 +1200,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/appliances/refrigeration-appliances/",
-      "source_url": "https://clarkdeals.com/appliances/refrigeration-appliances/",
+      "url": "https://clarkdeals.com/travel/cruise/panama-canal-cruises/",
+      "source_url": "https://clarkdeals.com/travel/cruise/panama-canal-cruises/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "a4338721ac46a4e4a598e6b2",
+      "types": [
+        "removed"
+      ],
+      "title": "Kleenex Lotion facial tissues 8-pack for $10",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/kleenex-lotion-facial-tissues-8-pack/",
+      "source_url": "https://clarkdeals.com/home-kitchen/kleenex-lotion-facial-tissues-8-pack/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "a7f68907953c6d712862dcc5",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Workpro small metal garage storage cabinet with locking doors for $80",
       "retailer": null,
@@ -1050,11 +1258,11 @@
       "link_type": "source"
     },
     {
-      "id": "a97b24b5dc1fdf721de55290",
+      "id": "a96def301e53afc1822577de",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "VTech Zoo Jamz hedgehog tambourine musical toy for $6",
+      "title": "LG 1.8-cubic-foot over-the-range microwave for $299",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1070,15 +1278,67 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/toys/vtech-zoo-jamz-hedgehog-tambourine-musical-toy/",
-      "source_url": "https://clarkdeals.com/toys/vtech-zoo-jamz-hedgehog-tambourine-musical-toy/",
+      "url": "https://clarkdeals.com/home-kitchen/lg-1-8-cubic-foot-over-the-range-microwave/",
+      "source_url": "https://clarkdeals.com/home-kitchen/lg-1-8-cubic-foot-over-the-range-microwave/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "aaa9e2c33afe8ed38ffcfe97",
+      "types": [
+        "new"
+      ],
+      "title": "Costway 4.5-foot pre-lit fir Christmas tree with LED lights for $36",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/costway-4-5-pre-lit-fir-christmas-tree-with-led-lights/",
+      "source_url": "https://clarkdeals.com/home-kitchen/costway-4-5-pre-lit-fir-christmas-tree-with-led-lights/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "aafc1358503e5f3edc7819c2",
+      "types": [
+        "new"
+      ],
+      "title": "KitchenAid Fresh Prep slicer/shredder attachment for $50",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/kitchenaid-fresh-prep-slicer-shredder-attachment/",
+      "source_url": "https://clarkdeals.com/home-kitchen/kitchenaid-fresh-prep-slicer-shredder-attachment/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "ab849f143cd4e30be6623fa8",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Pokémon Pikachu 24-inch plush with scarf and hat for $25",
       "retailer": null,
@@ -1102,11 +1362,11 @@
       "link_type": "source"
     },
     {
-      "id": "add7e7d15f66c1fc5b339735",
+      "id": "af0dc30aae34a63472f226a4",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Today only: Up to 45% off split systems, water filtration, tools and more",
+      "title": "Today only: $25 Subway gift card for $20",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1122,15 +1382,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/water-filters-softeners/",
-      "source_url": "https://clarkdeals.com/home-kitchen/water-filters-softeners/",
+      "url": "https://clarkdeals.com/food-drink/subway-gift-card/",
+      "source_url": "https://clarkdeals.com/food-drink/subway-gift-card/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "b2b9327be48c41257d1ca80d",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Adidas PHNM school backpack for $25",
       "retailer": null,
@@ -1154,35 +1414,9 @@
       "link_type": "source"
     },
     {
-      "id": "b2b94085b7be0c57150ce2db",
-      "types": [
-        "removed"
-      ],
-      "title": "Costco members: Ingersoll Rand 155-piece mechanic’s tool set for $60",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/tools-diy/ingersoll-rand-155-piece-mechanics-tool-set/",
-      "source_url": "https://clarkdeals.com/tools-diy/ingersoll-rand-155-piece-mechanics-tool-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "b78a42429474627bd22a9958",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Limited time: Marshall Tufton portable Bluetooth speaker for $280",
       "retailer": null,
@@ -1208,7 +1442,7 @@
     {
       "id": "b9720a910b8c3f9f5d7b2830",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Ninja UltraCrush Pro 72-ounce kitchen system for $130",
       "retailer": null,
@@ -1232,11 +1466,11 @@
       "link_type": "source"
     },
     {
-      "id": "cc910ead2fcdf6f4ecae9ca4",
+      "id": "bd151f4d138397484fac158c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Asus ROG Pelta wireless gaming headset for $80",
+      "title": "Logitech G305 Lightspeed wireless mouse for $27",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1252,17 +1486,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/electronics/headphones/asus-rog-pelta-wireless-gaming-headset/",
-      "source_url": "https://clarkdeals.com/electronics/headphones/asus-rog-pelta-wireless-gaming-headset/",
+      "url": "https://clarkdeals.com/electronics/logitech-g305-lightspeed-wireless-mouse/",
+      "source_url": "https://clarkdeals.com/electronics/logitech-g305-lightspeed-wireless-mouse/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "cce80bc4c40f4a3a1adfa0f7",
+      "id": "c4e9a54dd6d2243d62f90cf8",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Bose QuietComfort noise-canceling headphones for $125",
+      "title": "Lifewit 9L insulated lunch bag for $8",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1278,15 +1512,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/electronics/headphones/bose-quietcomfort-45-bluetooth-noise-canceling-headphones/",
-      "source_url": "https://clarkdeals.com/electronics/headphones/bose-quietcomfort-45-bluetooth-noise-canceling-headphones/",
+      "url": "https://clarkdeals.com/home-kitchen/lifewit-9l-insulated-lunch-bag/",
+      "source_url": "https://clarkdeals.com/home-kitchen/lifewit-9l-insulated-lunch-bag/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "c942f5ea0d619ad5fb0a04ec",
+      "types": [
+        "new"
+      ],
+      "title": "Today only: Men’s Apricoat EcoDown packable alt-down puffer jackets for $40 shipped",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/clothing/apricoat-ecodown-packable-alt-down-puffer-jackets/",
+      "source_url": "https://clarkdeals.com/clothing/apricoat-ecodown-packable-alt-down-puffer-jackets/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "ccf7125ceb6066ee27717789",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Ozark Trail 6-person mushroom glamping bell tent with ripstop fabric for $120",
       "retailer": null,
@@ -1310,61 +1570,9 @@
       "link_type": "source"
     },
     {
-      "id": "cdcdb9f649bad47e5cbabb61",
-      "types": [
-        "removed"
-      ],
-      "title": "Topdon TC004 mini thermal imaging camera with TISR resolution for $150",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/electronics/topdon-tc004-mini-thermal-imaging-camera-with-tisr-resolution/",
-      "source_url": "https://clarkdeals.com/electronics/topdon-tc004-mini-thermal-imaging-camera-with-tisr-resolution/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "cebfcb58341d7a6500852663",
-      "types": [
-        "removed"
-      ],
-      "title": "Save $100 on the Oura Ring 5",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/electronics/oura-ring-5/",
-      "source_url": "https://clarkdeals.com/electronics/oura-ring-5/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "d0b2239ccd8f7838fcb4a433",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Take 50% off Blackstone accessories",
       "retailer": null,
@@ -1388,9 +1596,61 @@
       "link_type": "source"
     },
     {
-      "id": "d66e58434f79d58fcdaab89f",
+      "id": "d43855e3ccf992af0bd8d165",
       "types": [
         "new"
+      ],
+      "title": "CeraVe 8-ounce hydrating facial cleanser for $8",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/health-beauty/cerave-hydrating-facial-cleanser/",
+      "source_url": "https://clarkdeals.com/health-beauty/cerave-hydrating-facial-cleanser/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d607343cb4491008fed1a67f",
+      "types": [
+        "new"
+      ],
+      "title": "Post-it super sticky 24-count note pads for $17",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/office-education/post-it-super-sticky-24-count-note-pads/",
+      "source_url": "https://clarkdeals.com/office-education/post-it-super-sticky-24-count-note-pads/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d66e58434f79d58fcdaab89f",
+      "types": [
+        "removed"
       ],
       "title": "Under Armour men’s Velocity hoodie for $12",
       "retailer": null,
@@ -1416,7 +1676,7 @@
     {
       "id": "d80a8da20429ed83473e2a17",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Bose QuietComfort wireless noise-canceling headphones for $199",
       "retailer": null,
@@ -1440,9 +1700,35 @@
       "link_type": "source"
     },
     {
+      "id": "dc42bbd7d6c5d047775f2a23",
+      "types": [
+        "removed"
+      ],
+      "title": "4-night Pacific coastal cruise from $289",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/travel/cruise/4-night-pacific-coastal-cruise/",
+      "source_url": "https://clarkdeals.com/travel/cruise/4-night-pacific-coastal-cruise/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "de7109f616fb3d13dcab72d3",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: 2-pack Spectrum Optics EasyMicro 60X-120X LED zoom microscope for $20 shipped",
       "retailer": null,
@@ -1466,9 +1752,35 @@
       "link_type": "source"
     },
     {
-      "id": "e7f3588aed9e677fdef56467",
+      "id": "e437ee27184012c2c6d4c3e8",
       "types": [
         "new"
+      ],
+      "title": "7-night Peru Machu Picchu tour with air from $1,299",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/travel/peru-machu-picchu-tour-with-air/",
+      "source_url": "https://clarkdeals.com/travel/peru-machu-picchu-tour-with-air/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e7f3588aed9e677fdef56467",
+      "types": [
+        "removed"
       ],
       "title": "9-night Argentina & Brazil escape with flights from $2,199",
       "retailer": null,
@@ -1494,7 +1806,7 @@
     {
       "id": "e8ba019ff29a2ad33bf08422",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Take 10% off Target gift cards on December 5 and 6",
       "retailer": null,
@@ -1518,11 +1830,11 @@
       "link_type": "source"
     },
     {
-      "id": "eccabdc0473f5dc8f646f82a",
+      "id": "f33d64e4229d4b3ce8d9f68d",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Muk Luks women’s winter knit beanie hat and glove set for $7",
+      "title": "Today only: Cuisinart PuRXium H13 HEPA air purifier for $60 shipped",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1538,17 +1850,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/clothing/muk-luks-womens-winter-knit-beanie-hat-and-glove-set/",
-      "source_url": "https://clarkdeals.com/clothing/muk-luks-womens-winter-knit-beanie-hat-and-glove-set/",
+      "url": "https://clarkdeals.com/home-kitchen/cuisinart-purxium-h13-hepa-air-purifier/",
+      "source_url": "https://clarkdeals.com/home-kitchen/cuisinart-purxium-h13-hepa-air-purifier/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f4ab754f36200d30fbbba90a",
+      "id": "f492e3ffbb7a1ade54bbca4a",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "10 great deals on tires right now!",
+      "title": "The best Cyber Deals at Walmart right now!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1564,15 +1876,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/cars/parts/great-deals-on-tires-right-now/",
-      "source_url": "https://clarkdeals.com/cars/parts/great-deals-on-tires-right-now/",
+      "url": "https://clarkdeals.com/best-deals/great-deals-at-walmart-right-now/",
+      "source_url": "https://clarkdeals.com/best-deals/great-deals-at-walmart-right-now/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f71dd9fdf223ce6585c63a38",
+      "types": [
+        "removed"
+      ],
+      "title": "Open-box: Segway DLX 2 Plus 500W electric scooter for $191",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/sporting-goods/segway-dlx-2-plus-500w-electric-scooter/",
+      "source_url": "https://clarkdeals.com/sporting-goods/segway-dlx-2-plus-500w-electric-scooter/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "f91dc0ae76c84150fb9e179b",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "7-night Portugal tour with flights & hotels from $1,349",
       "retailer": null,
@@ -1598,7 +1936,7 @@
     {
       "id": "fc20be53f4119dff003dcb42",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Nomad Sport Band for Apple Watch for $20",
       "retailer": null,
@@ -1618,6 +1956,32 @@
       },
       "url": "https://clarkdeals.com/jewelry-watches/nomad-sport-band-for-apple-watch/",
       "source_url": "https://clarkdeals.com/jewelry-watches/nomad-sport-band-for-apple-watch/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fe651284085cfdfde3ef73fd",
+      "types": [
+        "new"
+      ],
+      "title": "Under Armour Hustle 5.0 backpack for $18",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/sporting-goods/under-armour-hustle-5-0-backpack/",
+      "source_url": "https://clarkdeals.com/sporting-goods/under-armour-hustle-5-0-backpack/",
       "retailer_url": null,
       "link_type": "source"
     }
