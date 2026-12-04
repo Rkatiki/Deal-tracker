@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-04T11:19:10.809661+00:00",
+  "retrieved_at": "2026-12-04T21:14:34.097447+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,58 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "3f67bc72fbd8fdf334499a1e",
-      "types": [
-        "new"
-      ],
-      "title": "Belkin Power Strip",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/belkin-power-strip-7",
-      "source_url": "https://forums.woot.com/t/belkin-power-strip/2726622",
-      "retailer_url": "https://www.woot.com/offers/belkin-power-strip-7",
-      "link_type": "retailer"
-    },
-    {
-      "id": "eccdde309aee5dc06cbd1d65",
-      "types": [
-        "removed"
-      ],
-      "title": "Barista Prima Italian Roast K-Cups, 96 Count",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/barista-prima-italian-roast-k-cups-96-count-1",
-      "source_url": "https://forums.woot.com/t/barista-prima-italian-roast-k-cups-96-count/2703768",
-      "retailer_url": "https://www.woot.com/offers/barista-prima-italian-roast-k-cups-96-count-1",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
