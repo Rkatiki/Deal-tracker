@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-03T21:52:19.131019+00:00",
+  "retrieved_at": "2026-12-04T11:19:10.809661+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -11,14 +11,66 @@
   "baseline": false,
   "events": [
     {
-      "id": "057a2379e80b64153eb30fcb",
+      "id": "016892bdff3ab0fa805eff52",
+      "types": [
+        "removed"
+      ],
+      "title": "Unity of Command II",
+      "retailer": "Steam",
+      "previous_price_cents": 299,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/809230/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=fwNwzWaH9FmEtHMgvo6sAC3Rh%2BYLdvHR2LPBx21jh9U%3D",
+      "retailer_url": "https://store.steampowered.com/app/809230/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "04d08bffadcb28f8f746afa1",
       "types": [
         "new"
       ],
-      "title": "Sherlock Holmes: Chapter One",
+      "title": "Tower of Time",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 449,
+      "current_price_cents": 174,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/617480/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=gguSIDvjtEBR2As2%2FU3Glxf0%2Fjy54H%2F1eY6OEMUsSy8%3D",
+      "retailer_url": "https://store.steampowered.com/app/617480/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "057a2379e80b64153eb30fcb",
+      "types": [
+        "removed"
+      ],
+      "title": "Sherlock Holmes: Chapter One",
+      "retailer": "Steam",
+      "previous_price_cents": 449,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -37,13 +89,13 @@
       "link_type": "retailer"
     },
     {
-      "id": "10989dc6db76f2931652784d",
+      "id": "2b7db05bd0fe7b4cba9d5ff8",
       "types": [
         "removed"
       ],
-      "title": "Soundfall",
+      "title": "Read Only Memories: NEURODIVER",
       "retailer": "Steam",
-      "previous_price_cents": 209,
+      "previous_price_cents": 149,
       "current_price_cents": null,
       "rank": {
         "category": "other",
@@ -57,72 +109,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/1608700/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=Y%2F%2BlVvBcayK0CCO9cxFywjLM%2BQet943kgCSE3wlO1ms%3D",
-      "retailer_url": "https://store.steampowered.com/app/1608700/",
+      "url": "https://store.steampowered.com/app/1293910/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=MZ4MKyle8sKdHWlFGcNYI8L8N44drnyLrrkhRblreWk%3D",
+      "retailer_url": "https://store.steampowered.com/app/1293910/",
       "link_type": "retailer"
     },
     {
-      "id": "11ad85cf542ec9156925149e",
-      "types": [
-        "removed"
-      ],
-      "title": "The Crazy Hyper-Dungeon Chronicles",
-      "retailer": "Steam",
-      "previous_price_cents": 249,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/2510490/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=QJe1djX22vmQM8gu6gyKLpZTi8hnJqBmokJsD6BLeO8%3D",
-      "retailer_url": "https://store.steampowered.com/app/2510490/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "17fc1094a3bc7194d0a463f1",
-      "types": [
-        "removed"
-      ],
-      "title": "Grotesque Tactics: Evil Heroes",
-      "retailer": "Steam",
-      "previous_price_cents": 99,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/46450/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=di8Rqg%2Fq9iuf3Sf0IUCgsL%2BIaQbFhTF4nQN%2Fzxr2JPc%3D",
-      "retailer_url": "https://store.steampowered.com/app/46450/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "183d8066a8b36c5318b825fe",
+      "id": "329c3cc44d5fee2881856fe3",
       "types": [
         "new"
       ],
-      "title": "Pumpkin Jack",
+      "title": "Little Inferno",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 209,
+      "current_price_cents": 149,
       "rank": {
         "category": "other",
         "variant": null,
@@ -135,43 +135,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/1186640/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=541etrrm0EjvykMP1tVHfk1xno%2FAAftiaKsLTSkMmXk%3D",
-      "retailer_url": "https://store.steampowered.com/app/1186640/",
+      "url": "https://store.steampowered.com/app/221260/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=X%2Fr7egwN9mLoQl3jGk4Szq7G4J7CGxvpoM4mUUWnLXI%3D",
+      "retailer_url": "https://store.steampowered.com/app/221260/",
       "link_type": "retailer"
     },
     {
-      "id": "1a9a9294ce2c641a4b384434",
+      "id": "5179db7367c46f11d93abf99",
       "types": [
         "new"
       ],
-      "title": "The Inner World - The Last Wind Monk",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 199,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/613470/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=Wa5qiz7qG5nJuDKq5uViAywtw8kcM95uODQ96RKRb3Q%3D",
-      "retailer_url": "https://store.steampowered.com/app/613470/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "243eec6ba1c9492f7af02f9f",
-      "types": [
-        "new"
-      ],
-      "title": "RAILGRADE",
+      "title": "The Darkness II",
       "retailer": "Steam",
       "previous_price_cents": null,
       "current_price_cents": 299,
@@ -187,124 +161,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/1355090/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=VulKM%2Br1T%2BB7T3BQ0el7lvaw%2F%2Fyl%2B495d0vbrZsMPyU%3D",
-      "retailer_url": "https://store.steampowered.com/app/1355090/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "2fdd5951b2d8f6b728d8e1c8",
-      "types": [
-        "new"
-      ],
-      "title": "The Coma 2: Vicious Sisters",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 149,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1045720/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=vApH4UmO%2B8DOllTIbdfb%2FJsU%2BEL198mVHGn0N6NOwGc%3D",
-      "retailer_url": "https://store.steampowered.com/app/1045720/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "3f39a45f0aebf79a6d0a7bd1",
-      "types": [
-        "removed"
-      ],
-      "title": "Shadow Tactics: Blades of the Shogun",
-      "retailer": "Steam",
-      "previous_price_cents": 399,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/418240/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=j2lexFQ%2Fx%2FOeqECYZgxWgBxj7YX3hcQs0N3Y8mn8kHk%3D",
-      "retailer_url": "https://store.steampowered.com/app/418240/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "43e0797cebc0de92dd9ceda9",
-      "types": [
-        "removed"
-      ],
-      "title": "Sherlock Holmes: The Silver Earring",
-      "retailer": "Steam",
-      "previous_price_cents": 99,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/11150/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=PDMOutrvUeRw0PlD%2BFKbvQPjT%2Bs5%2FOVXNtNR2kXrIuc%3D",
-      "retailer_url": "https://store.steampowered.com/app/11150/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "4c1ffd739d90e43f1ab872aa",
-      "types": [
-        "removed"
-      ],
-      "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
-      "retailer": "Steam",
-      "previous_price_cents": 299,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/20920/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=8JWQ51DVapSJnGVviMI0Hgu4YFqxme2sBdLD3vh6dZw%3D",
-      "retailer_url": "https://store.steampowered.com/app/20920/",
+      "url": "https://store.steampowered.com/app/67370/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=4VGW4ix4gorvRoqMdDrM%2FGPsr4Bfnb7Y7CsjdKijUFU%3D",
+      "retailer_url": "https://store.steampowered.com/app/67370/",
       "link_type": "retailer"
     },
     {
       "id": "53908dfb44d06197b29e4bca",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "The Inner World",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 149,
+      "previous_price_cents": 149,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -323,14 +193,40 @@
       "link_type": "retailer"
     },
     {
+      "id": "539d7a5744f27a2b6f938fd8",
+      "types": [
+        "removed"
+      ],
+      "title": "Galactic Glitch",
+      "retailer": "Steam",
+      "previous_price_cents": 129,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1536620/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=ct8sfRUSZiNKw0kcTdg8Is%2F4Kf7U5JeupUL33TmfjaA%3D",
+      "retailer_url": "https://store.steampowered.com/app/1536620/",
+      "link_type": "retailer"
+    },
+    {
       "id": "55971dde9f9527444961fa39",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Rebel Galaxy",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 199,
+      "previous_price_cents": 199,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -349,37 +245,11 @@
       "link_type": "retailer"
     },
     {
-      "id": "585fdd3c0d086f2a2e4f7940",
+      "id": "604467b0274ca09183244e73",
       "types": [
         "removed"
       ],
-      "title": "Shadowgrounds Survivor",
-      "retailer": "Steam",
-      "previous_price_cents": 129,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/11200/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=fWiWe66c%2BRD0iC3wIKwwX8yxZuxj4YaKKRyiA5AABxk%3D",
-      "retailer_url": "https://store.steampowered.com/app/11200/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "6198b1d3428e205140425da6",
-      "types": [
-        "removed"
-      ],
-      "title": "Momodora: Reverie Under the Moonlight",
+      "title": "Cruelty Squad",
       "retailer": "Steam",
       "previous_price_cents": 199,
       "current_price_cents": null,
@@ -395,20 +265,72 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/428550/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=SxeMRQ0iyocWdYN0Ltn4e0QhjV4kH04F5jPoK2N%2BDTE%3D",
-      "retailer_url": "https://store.steampowered.com/app/428550/",
+      "url": "https://store.steampowered.com/app/1388770/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D",
+      "retailer_url": "https://store.steampowered.com/app/1388770/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "61a2acd5e97607044de2b139",
+      "types": [
+        "new"
+      ],
+      "title": "Half-Life: Alyx",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 1500,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/546560/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=o8vfakRP1Fk4UFNZPw3f7xCLtxfF5HJB%2BkifJVmV%2Bwo%3D",
+      "retailer_url": "https://store.steampowered.com/app/546560/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7338de8a087b584fa7756f53",
+      "types": [
+        "new"
+      ],
+      "title": "Control Ultimate Edition",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 599,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/870780/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=feQSLZIzxKb6QDHbvEx8M35I%2BUwY5gZLIxaBgqHaC6s%3D",
+      "retailer_url": "https://store.steampowered.com/app/870780/",
       "link_type": "retailer"
     },
     {
       "id": "79a686cb726003f05d7c6198",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Scarlet Hood and the Wicked Wood",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 149,
+      "previous_price_cents": 149,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -427,14 +349,92 @@
       "link_type": "retailer"
     },
     {
-      "id": "8ce7efe2ce564897caa7d76c",
+      "id": "7cea7369c2cce39e1e47a9c7",
       "types": [
         "new"
       ],
-      "title": "Magrunner: Dark Pulse",
+      "title": "Space Haven",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 199,
+      "current_price_cents": 849,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/979110/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=mPk9sfMall3e%2B%2FJnobTB02%2BQfXA5T1b%2FwSEjONl4Yak%3D",
+      "retailer_url": "https://store.steampowered.com/app/979110/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7d56ede37cc3381b3c87060a",
+      "types": [
+        "removed"
+      ],
+      "title": "INSURGENCY",
+      "retailer": "Steam",
+      "previous_price_cents": 149,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/222880/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=nUzatvWg5lIacciF1bnlLOBZXCYpX0kecGfNlMiB6%2FQ%3D",
+      "retailer_url": "https://store.steampowered.com/app/222880/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "8a0f1995d586a7ee5b3ea0e0",
+      "types": [
+        "new"
+      ],
+      "title": "Wraith: The Oblivion - Afterlife",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 99,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1386870/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=IQnPneHZlKIz9yOuqSGWn2oZ7eiV211prAJ82KvGz4o%3D",
+      "retailer_url": "https://store.steampowered.com/app/1386870/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "8ce7efe2ce564897caa7d76c",
+      "types": [
+        "removed"
+      ],
+      "title": "Magrunner: Dark Pulse",
+      "retailer": "Steam",
+      "previous_price_cents": 199,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -453,40 +453,14 @@
       "link_type": "retailer"
     },
     {
-      "id": "8d698f9ab4d75a5358d496a1",
-      "types": [
-        "new"
-      ],
-      "title": "Sherlock Holmes: Crimes and Punishments",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 299,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/241260/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=OAQUg%2BEUSa12yQ4l1fQHIxcmFosoe4kMs56lo%2F8Ihgw%3D",
-      "retailer_url": "https://store.steampowered.com/app/241260/",
-      "link_type": "retailer"
-    },
-    {
       "id": "8f83c7bbc69d3465a38b0b5c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "The Beast Inside",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 249,
+      "previous_price_cents": 249,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -505,14 +479,14 @@
       "link_type": "retailer"
     },
     {
-      "id": "90b57f66c5e5abba6f432613",
+      "id": "90eac73e63151412f1f55b53",
       "types": [
         "new"
       ],
-      "title": "Sherlock Holmes - Nemesis",
+      "title": "Project Warlock",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 99,
+      "current_price_cents": 120,
       "rank": {
         "category": "other",
         "variant": null,
@@ -525,20 +499,46 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/11040/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=GTEuQqOINeaNfEELWK2Jl%2FL8Y7vUr1uI%2FoVMzO6waGE%3D",
-      "retailer_url": "https://store.steampowered.com/app/11040/",
+      "url": "https://store.steampowered.com/app/893680/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=kHGFjLRC8FsW%2BaP58C8YVg6vSyDpgYeDxzukpKqnBN4%3D",
+      "retailer_url": "https://store.steampowered.com/app/893680/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "9a3dd35ed573f516ddf8e6f8",
+      "types": [
+        "new"
+      ],
+      "title": "Alan Wake",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 224,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/108710/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D",
+      "retailer_url": "https://store.steampowered.com/app/108710/",
       "link_type": "retailer"
     },
     {
       "id": "9ba27056fcc7c6ec96117d6f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "The Testament of Sherlock Holmes",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 199,
+      "previous_price_cents": 199,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -557,14 +557,14 @@
       "link_type": "retailer"
     },
     {
-      "id": "9fc0d95474d754b9f3ebe351",
+      "id": "9e2ab73dbf61c87f38b41f2b",
       "types": [
         "new"
       ],
-      "title": "The Textorcist: The Story of Ray Bibbia",
+      "title": "Resident Evil 2",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 149,
+      "current_price_cents": 799,
       "rank": {
         "category": "other",
         "variant": null,
@@ -577,124 +577,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/940680/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=yHwHEUOSnAYu2oHH4egqsPEsay39S2LKabnrOT2v2JM%3D",
-      "retailer_url": "https://store.steampowered.com/app/940680/",
+      "url": "https://store.steampowered.com/app/883710/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=wfO%2F2i0XG%2FAvVi9EAI2k%2FBVnHsZMNGA%2FvrDGUw%2BZz7g%3D",
+      "retailer_url": "https://store.steampowered.com/app/883710/",
       "link_type": "retailer"
     },
     {
-      "id": "a090508c9ac96ec40e95b8db",
-      "types": [
-        "removed"
-      ],
-      "title": "The Witcher: Enhanced Edition Director's Cut",
-      "retailer": "Steam",
-      "previous_price_cents": 149,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/20900/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=XvdAVEU9b7gYQqsNjJB6TCQtxN8qpubzIpJWMLvEVsQ%3D",
-      "retailer_url": "https://store.steampowered.com/app/20900/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "aa8ca2aae36b94b90db28742",
-      "types": [
-        "removed"
-      ],
-      "title": "SteamWorld Dig",
-      "retailer": "Steam",
-      "previous_price_cents": 99,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/252410/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=BkvJBPs4PxevlFx2qM9kiis3JraICQXSMa1oWgMzOQ0%3D",
-      "retailer_url": "https://store.steampowered.com/app/252410/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ae19b13061fef85eecc4171a",
-      "types": [
-        "removed"
-      ],
-      "title": "Biped",
-      "retailer": "Steam",
-      "previous_price_cents": 149,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1071870/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=RpaI73PFb%2Bp3svQNV95XlcRwlwnAhkLjGrzp98fU8YM%3D",
-      "retailer_url": "https://store.steampowered.com/app/1071870/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "b9f88faee354b14abee44283",
-      "types": [
-        "removed"
-      ],
-      "title": "Warhammer: Vermintide 2",
-      "retailer": "Steam",
-      "previous_price_cents": 299,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/552500/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=WsGdr8u7VzKVcEhPy%2BuEqhvHQegMgCeyKlIthyE7rWI%3D",
-      "retailer_url": "https://store.steampowered.com/app/552500/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "c14831dd14141397d4005d25",
+      "id": "ab7e6dd92fc0cb83e7b1e0f8",
       "types": [
         "new"
       ],
-      "title": "Dr. Fetus Mean Meat Machine",
+      "title": "Resident Evil 4",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 99,
+      "current_price_cents": 999,
       "rank": {
         "category": "other",
         "variant": null,
@@ -707,20 +603,72 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/2228030/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=Rq7CilO8xwyqqHx0Wl9p%2F8G9YkP9NHgVXuMobgNNKP8%3D",
-      "retailer_url": "https://store.steampowered.com/app/2228030/",
+      "url": "https://store.steampowered.com/app/2050650/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=roh0QEP6cimHqAl5Z5AB1AEtfyDhGWTbhihZGYgZ3Pc%3D",
+      "retailer_url": "https://store.steampowered.com/app/2050650/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "b4a8197636dfa3757e1a2c35",
+      "types": [
+        "new"
+      ],
+      "title": "Dragons Dogma: Dark Arisen",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 479,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/367500/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=QL1VVhK4Jh1GQS0ASAxcwzrmhph6eAAxYAGaAn169TY%3D",
+      "retailer_url": "https://store.steampowered.com/app/367500/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "be2edd15374fe4de75e52c72",
+      "types": [
+        "new"
+      ],
+      "title": "Mega Man 11",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 449,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/742300/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=yJj4P7ddezkjM1y83E4z0Rhs7CewzhImC7inZDnDl2c%3D",
+      "retailer_url": "https://store.steampowered.com/app/742300/",
       "link_type": "retailer"
     },
     {
       "id": "c167b7942a7c94fa5dee1a09",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Mythic Ocean",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 299,
+      "previous_price_cents": 299,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -739,66 +687,14 @@
       "link_type": "retailer"
     },
     {
-      "id": "c86efe75b58cb6b18e934222",
-      "types": [
-        "removed"
-      ],
-      "title": "Mind Scanners",
-      "retailer": "Steam",
-      "previous_price_cents": 169,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1389550/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=OU5OtlcZVJfZZwoE6OyJqvOw2aA1i1XM9RB93sQW1tk%3D",
-      "retailer_url": "https://store.steampowered.com/app/1389550/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "db5beeb6822c7bf1bf256a94",
-      "types": [
-        "removed"
-      ],
-      "title": "BADLAND: Game of the Year Edition",
-      "retailer": "Steam",
-      "previous_price_cents": 179,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/269670/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=pP%2B23z60Cke6YjWGt3Ff3iYgb2a8uH4xgabCi3RdTUQ%3D",
-      "retailer_url": "https://store.steampowered.com/app/269670/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "dda6aeb611c2f6be3d5bf1e4",
+      "id": "d7369d62150a4b06e6cbb4a6",
       "types": [
         "new"
       ],
-      "title": "Hell Pie",
+      "title": "Undertale",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 249,
+      "current_price_cents": 199,
       "rank": {
         "category": "other",
         "variant": null,
@@ -811,19 +707,45 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/889910/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=EWCWRdJCZ%2BEF8cUCE32v1VCqy7BC7CJU0ujmEZJDizQ%3D",
-      "retailer_url": "https://store.steampowered.com/app/889910/",
+      "url": "https://store.steampowered.com/app/391540/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=59lFoDjVJRYLp30FBR2CTbVqDc1pLUVdcrVhcRfvDqw%3D",
+      "retailer_url": "https://store.steampowered.com/app/391540/",
       "link_type": "retailer"
     },
     {
-      "id": "e141af56bcd38f226502c0d5",
+      "id": "e2e9e43ca11f5532b93ddeff",
+      "types": [
+        "new"
+      ],
+      "title": "Crypt of the NecroDancer",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 149,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/247080/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=5Aiw0UGtePMGhVWUzvhkvd8VLBIn9OJEJ3%2BD4SSwr0k%3D",
+      "retailer_url": "https://store.steampowered.com/app/247080/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "e41e06e88eee77c22b985303",
       "types": [
         "removed"
       ],
-      "title": "Battlefield 3",
+      "title": "Disco Elysium - The Final Cut",
       "retailer": "Steam",
-      "previous_price_cents": 199,
+      "previous_price_cents": 999,
       "current_price_cents": null,
       "rank": {
         "category": "other",
@@ -837,98 +759,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/1238820/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D",
-      "retailer_url": "https://store.steampowered.com/app/1238820/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "e8ce6a1d893bdf9cef4dd0d5",
-      "types": [
-        "removed"
-      ],
-      "title": "The Red Lantern",
-      "retailer": "Steam",
-      "previous_price_cents": 249,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1053710/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=%2BdZojXDqzMBOd6iCgADwHRCjsNHlhkG9Ngo%2FT%2FWbDQE%3D",
-      "retailer_url": "https://store.steampowered.com/app/1053710/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "eb3f48828c24b43e9b3c5ffe",
-      "types": [
-        "removed"
-      ],
-      "title": "Unbound: Worlds Apart",
-      "retailer": "Steam",
-      "previous_price_cents": 299,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/814680/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=stOLKHKNBiAwZpSA8PgdLfO6udMxO4RWyDXxSIwRlXs%3D",
-      "retailer_url": "https://store.steampowered.com/app/814680/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "f301e99d62dd152ebe069daa",
-      "types": [
-        "removed"
-      ],
-      "title": "Trine 4: The Nightmare Prince",
-      "retailer": "Steam",
-      "previous_price_cents": 299,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/690640/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=mGKKM0YlaEPhCdpF9ggTLKXz4w4yqq57%2F%2BBOwAyLlzY%3D",
-      "retailer_url": "https://store.steampowered.com/app/690640/",
+      "url": "https://store.steampowered.com/app/632470/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D",
+      "retailer_url": "https://store.steampowered.com/app/632470/",
       "link_type": "retailer"
     },
     {
       "id": "f41894b63fb8183f69f06ab0",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Dracula Origin",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 99,
+      "previous_price_cents": 99,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -944,6 +788,58 @@
       "url": "https://store.steampowered.com/app/11050/",
       "source_url": "https://www.cheapshark.com/redirect?dealID=2zQTJ%2B2BNfvaV7OI8tu%2Fz%2FjcGIv6uM5Q49AOV4%2FXWhQ%3D",
       "retailer_url": "https://store.steampowered.com/app/11050/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "f88852cd2bbb86ce15241523",
+      "types": [
+        "new"
+      ],
+      "title": "Super Meat Boy",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 119,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/40800/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D",
+      "retailer_url": "https://store.steampowered.com/app/40800/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "fd4b151145e41925b3e6327c",
+      "types": [
+        "removed"
+      ],
+      "title": "Day of Infamy",
+      "retailer": "Steam",
+      "previous_price_cents": 149,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/447820/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=Xgi8%2BrCMexea6cp1MJj7fTkXqMlwrMUEnJLCX5qDeUA%3D",
+      "retailer_url": "https://store.steampowered.com/app/447820/",
       "link_type": "retailer"
     }
   ]
