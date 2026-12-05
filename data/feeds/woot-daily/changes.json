@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-04T21:14:34.097447+00:00",
+  "retrieved_at": "2026-12-05T03:52:27.149569+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,110 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "54c298abb0544cd6a634ffb5",
+      "types": [
+        "new"
+      ],
+      "title": "Govee 150ft Permanent Outdoor Lights Elite",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/govee-150ft-permanent-outdoor-lights-elite",
+      "source_url": "https://forums.woot.com/t/govee-150ft-permanent-outdoor-lights-elite/2727621",
+      "retailer_url": "https://www.woot.com/offers/govee-150ft-permanent-outdoor-lights-elite",
+      "link_type": "retailer"
+    },
+    {
+      "id": "aee8ef10ac87712dfae171e4",
+      "types": [
+        "new"
+      ],
+      "title": "BIC Pens, 300 Pack",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/bic-pens-300-pack",
+      "source_url": "https://forums.woot.com/t/bic-pens-300-pack/2727526",
+      "retailer_url": "https://www.woot.com/offers/bic-pens-300-pack",
+      "link_type": "retailer"
+    },
+    {
+      "id": "c46854375aac72bd04305e13",
+      "types": [
+        "removed"
+      ],
+      "title": "EPOS EXPAND Vision 1M Video Conferencing Camera",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/epos-expand-vision-1m-video-conferencing-camera-4",
+      "source_url": "https://forums.woot.com/t/epos-expand-vision-1m-video-conferencing-camera/2705056",
+      "retailer_url": "https://www.woot.com/offers/epos-expand-vision-1m-video-conferencing-camera-4",
+      "link_type": "retailer"
+    },
+    {
+      "id": "f5f4fc8d0c8d755292003917",
+      "types": [
+        "removed"
+      ],
+      "title": "Mr. Coffee Express Cold Brew Coffee Maker",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/mr-coffee-express-cold-brew-coffee-maker-17",
+      "source_url": "https://forums.woot.com/t/mr-coffee-express-cold-brew-coffee-maker/2707870",
+      "retailer_url": "https://www.woot.com/offers/mr-coffee-express-cold-brew-coffee-maker-17",
+      "link_type": "retailer"
+    }
+  ]
 }
