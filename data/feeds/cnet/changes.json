@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-05T03:52:27.149569+00:00",
+  "retrieved_at": "2026-12-05T13:51:14.076627+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,58 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "48d86a58aa7b9b4329ecf7fd",
-      "types": [
-        "removed"
-      ],
-      "title": "My Ride-or-Die Beats Earbuds Are Better Than AirPods and $80 Less for Cyber Monday",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/beats-powerbeats-pro-2-cyber-monday-deal-2/",
-      "source_url": "https://www.cnet.com/deals/beats-powerbeats-pro-2-cyber-monday-deal-2/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d544e73770934f944bc4ebf2",
-      "types": [
-        "new"
-      ],
-      "title": "Get Samsung’s Galaxy A57 for $6 a Month When You Take Out a New Line With AT&T",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/samsung-galaxy-a57-att-deal/",
-      "source_url": "https://www.cnet.com/deals/samsung-galaxy-a57-att-deal/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }

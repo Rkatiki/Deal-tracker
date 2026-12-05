@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-05T03:52:27.149569+00:00",
+  "retrieved_at": "2026-12-05T13:51:14.076627+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,110 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "0fd11e8d2f5e72410c501517",
+      "types": [
+        "new"
+      ],
+      "title": "Once Upon a Jester",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 299,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1668190/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=vC4lz%2Bsp3t6YpAZviUl2dwqCVg9GxCt6HNKIsB4rMPY%3D",
+      "retailer_url": "https://store.steampowered.com/app/1668190/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "1b819c6aeb61fb48cb722911",
+      "types": [
+        "new"
+      ],
+      "title": "GRIP: Combat Racing",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 298,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/396900/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=FYkc9rJX1dCWV3lNGrIJGadw3hNLLiEkZQwxmMCYzL8%3D",
+      "retailer_url": "https://store.steampowered.com/app/396900/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "90b57f66c5e5abba6f432613",
+      "types": [
+        "removed"
+      ],
+      "title": "Sherlock Holmes - Nemesis",
+      "retailer": "Steam",
+      "previous_price_cents": 99,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/11040/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=GTEuQqOINeaNfEELWK2Jl%2FL8Y7vUr1uI%2FoVMzO6waGE%3D",
+      "retailer_url": "https://store.steampowered.com/app/11040/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "be2edd15374fe4de75e52c72",
+      "types": [
+        "removed"
+      ],
+      "title": "Mega Man 11",
+      "retailer": "Steam",
+      "previous_price_cents": 449,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/742300/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=yJj4P7ddezkjM1y83E4z0Rhs7CewzhImC7inZDnDl2c%3D",
+      "retailer_url": "https://store.steampowered.com/app/742300/",
+      "link_type": "retailer"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-05T03:52:27.149569+00:00",
+  "retrieved_at": "2026-12-05T13:51:14.076627+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -9,5 +9,84 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "1bb223409d76e9530221acc3",
+      "types": [
+        "removed"
+      ],
+      "title": "Today’s best laptop deals: Save big on work, school, home use, and gaming",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "source_url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "2df3e1f09c0bd1b8ca7b3367",
+      "types": [
+        "new"
+      ],
+      "title": "These portable monitors are only $100",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3304110/these-portable-monitors-are-only-100.html",
+      "source_url": "https://www.pcworld.com/article/3304110/these-portable-monitors-are-only-100.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7d4c4b317e325a38807252c1",
+      "types": [
+        "new"
+      ],
+      "title": "Get 5 AI lifetime subscriptions for writing, dictation, prompt design, and more for $50",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3304950/get-5-ai-lifetime-subscriptions-for-writing-dictation-prompt-design-and-more-for-50.html",
+      "source_url": "https://www.pcworld.com/article/3304950/get-5-ai-lifetime-subscriptions-for-writing-dictation-prompt-design-and-more-for-50.html",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
