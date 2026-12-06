@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-06T03:32:15.412161+00:00",
+  "retrieved_at": "2026-12-06T13:59:10.020910+00:00",
   "source": {
     "id": "9to5mac",
     "name": "9to5Mac Deals",
@@ -8,5 +8,84 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "0849c3c3a037a3ab371d1cef",
+      "types": [
+        "removed"
+      ],
+      "title": "AirPods Pro 3 hit Black Friday pricing early at $179 (Reg. $249)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://9to5mac.com/2026/11/15/airpods-pro-3-hit-black-friday-pricing-early-at-179-reg-249/",
+      "source_url": "https://9to5mac.com/2026/11/15/airpods-pro-3-hit-black-friday-pricing-early-at-179-reg-249/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "6eafceb41f671fbfbd20d62c",
+      "types": [
+        "new"
+      ],
+      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+      "source_url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "8ba40f27ffa5b62092c1ca93",
+      "types": [
+        "removed"
+      ],
+      "title": "All Apple Watch Series 12 models just dropped to the lowest price ever",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://9to5mac.com/2026/11/15/apple-watch-series-12-black-friday-deals-lowest-price/",
+      "source_url": "https://9to5mac.com/2026/11/15/apple-watch-series-12-black-friday-deals-lowest-price/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
