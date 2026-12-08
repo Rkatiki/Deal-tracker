@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-08T05:28:02.486355+00:00",
+  "retrieved_at": "2026-12-08T19:07:55.581355+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,58 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "cbb0fe8c9fe9cbe90a117637",
-      "types": [
-        "removed"
-      ],
-      "title": "National Tree Company 4ft Pre-Lit Montclair Spruce",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/national-tree-company-4ft-pre-lit-montclair-spruce-1",
-      "source_url": "https://forums.woot.com/t/national-tree-company-4ft-pre-lit-montclair-spruce/2707954",
-      "retailer_url": "https://www.woot.com/offers/national-tree-company-4ft-pre-lit-montclair-spruce-1",
-      "link_type": "retailer"
-    },
-    {
-      "id": "f18d7bd011b821326e7407e8",
-      "types": [
-        "new"
-      ],
-      "title": "Brightever Mini Christmas Tree with Lights",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/brightever-mini-christmas-tree-with-lights-2",
-      "source_url": "https://forums.woot.com/t/brightever-mini-christmas-tree-with-lights/2731433",
-      "retailer_url": "https://www.woot.com/offers/brightever-mini-christmas-tree-with-lights-2",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
