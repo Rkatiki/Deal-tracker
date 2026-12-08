@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-07T16:25:22.393765+00:00",
+  "retrieved_at": "2026-12-08T05:28:02.486355+00:00",
   "source": {
     "id": "techradar",
     "name": "TechRadar",
@@ -9,5 +9,58 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "1c04ed062ea7cfb955b626ed",
+      "types": [
+        "removed"
+      ],
+      "title": "How to watch Sale vs Exeter: FREE live streams, TV channels and kick-off time for PREM Rugby 2026/27 fixture",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.techradar.com/entertainment/rugby/sale-vs-exeter-free-prem-rugby-2026-27",
+      "source_url": "https://www.techradar.com/entertainment/rugby/sale-vs-exeter-free-prem-rugby-2026-27",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "949f400ac6d706189e7d154d",
+      "types": [
+        "removed"
+      ],
+      "title": "Kogan isn’t waiting until Boxing Day — its pre-Xmas sale has up to 55% off TVs, soundbars, kitchen appliances and more",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "soundbar",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 100,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.techradar.com/seasonal-sales/kogan-isnt-waiting-until-boxing-day-its-pre-xmas-sale-has-up-to-55-percent-off-tvs-soundbars-kitchen-appliances-and-more",
+      "source_url": "https://www.techradar.com/seasonal-sales/kogan-isnt-waiting-until-boxing-day-its-pre-xmas-sale-has-up-to-55-percent-off-tvs-soundbars-kitchen-appliances-and-more",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

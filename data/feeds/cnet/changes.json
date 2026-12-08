@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-07T16:25:22.393765+00:00",
+  "retrieved_at": "2026-12-08T05:28:02.486355+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,32 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "99ff778f899e40b3809091c3",
-      "types": [
-        "new"
-      ],
-      "title": "Amazon Deals of the Day: Start the Day with the New Amazon Echo Time Alarm Clock for 50% Off",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-07/",
-      "source_url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-07/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
