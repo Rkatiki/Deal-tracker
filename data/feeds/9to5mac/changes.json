@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-09T05:08:21.967621+00:00",
+  "retrieved_at": "2026-12-09T21:47:19.449053+00:00",
   "source": {
     "id": "9to5mac",
     "name": "9to5Mac Deals",
@@ -10,11 +10,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "2a599afc63df90e0df094ccf",
+      "id": "8df1996d2bdf6a850e952d31",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "Apple 2026 holiday deals: The best prices still live on AirPods, MacBook Air, Apple Watch, much more",
+      "title": "Deals: All MacBook Neo models now on sale from $649, AirTag 2 $17.50 each, Apple Watch $199, Alpine Loop, more",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -30,8 +30,34 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://9to5mac.com/2026/12/08/apple-2026-holiday-deals-now-live/",
-      "source_url": "https://9to5mac.com/2026/12/08/apple-2026-holiday-deals-now-live/",
+      "url": "https://9to5mac.com/2026/11/18/deals-macbook-neo-airtag-2-apple-watch-alpine-loop/",
+      "source_url": "https://9to5mac.com/2026/11/18/deals-macbook-neo-airtag-2-apple-watch-alpine-loop/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b8a00f0a5a4aaea2c53f9535",
+      "types": [
+        "new"
+      ],
+      "title": "Deals: AirPods Pro 3 back at $100 off, MacBook Air $999, Pearl White Series 12 all-time low, more",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://9to5mac.com/2026/12/09/deals-airpods-pro-3-macbook-air-pearl-white-series-12/",
+      "source_url": "https://9to5mac.com/2026/12/09/deals-airpods-pro-3-macbook-air-pearl-white-series-12/",
       "retailer_url": null,
       "link_type": "source"
     }
