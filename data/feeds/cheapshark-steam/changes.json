@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-08T19:07:55.581355+00:00",
+  "retrieved_at": "2026-12-09T05:08:21.967621+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,266 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "009c81a633cd71d57bf47779",
+      "types": [
+        "new"
+      ],
+      "title": "Chained Echoes",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 499,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1229240/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=7%2Fysh7QYPn6FGpW8osHl0KTf49hL%2F%2FZHhjxTpzHghu0%3D",
+      "retailer_url": "https://store.steampowered.com/app/1229240/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "04744cf60f93d0aa5e9e3974",
+      "types": [
+        "removed"
+      ],
+      "title": "Dry Drowning",
+      "retailer": "Steam",
+      "previous_price_cents": 199,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1077970/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=h6KyMoilZgqxd8oektcvvcxSVrSx0iEPCFH3w7AE2fc%3D",
+      "retailer_url": "https://store.steampowered.com/app/1077970/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "26cedae11dd7a3cfec4b620b",
+      "types": [
+        "removed"
+      ],
+      "title": "Filament",
+      "retailer": "Steam",
+      "previous_price_cents": 399,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1137350/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=DKB6mXLbyamhJwySlafs0%2B6HUjeSLZuL7Uxj1BlflbY%3D",
+      "retailer_url": "https://store.steampowered.com/app/1137350/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "61ef79f8c598bf1edc02779a",
+      "types": [
+        "removed"
+      ],
+      "title": "City of Brass",
+      "retailer": "Steam",
+      "previous_price_cents": 199,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/301840/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=MoNj3AcjVQCtiW%2BvO0%2FVOQYYbtz32jvNUH%2FrYG8st1w%3D",
+      "retailer_url": "https://store.steampowered.com/app/301840/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "78a8650b68939923bbeeb3b0",
+      "types": [
+        "new"
+      ],
+      "title": "Synthwave Burnout",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 288,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1693040/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=3nwyTG1VY8bs%2FxtoAKQVIedrnGSGmBitDFtOgGUNjzs%3D",
+      "retailer_url": "https://store.steampowered.com/app/1693040/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7cd634d129d4981d95d91100",
+      "types": [
+        "removed"
+      ],
+      "title": "WrestleQuest",
+      "retailer": "Steam",
+      "previous_price_cents": 299,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1867510/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=73%2BT2ChMFKBu54tqrRXSOo7fbIDTUrDGsOYUwSj0X0Q%3D",
+      "retailer_url": "https://store.steampowered.com/app/1867510/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7cea7369c2cce39e1e47a9c7",
+      "types": [
+        "removed"
+      ],
+      "title": "Space Haven",
+      "retailer": "Steam",
+      "previous_price_cents": 849,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/979110/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=mPk9sfMall3e%2B%2FJnobTB02%2BQfXA5T1b%2FwSEjONl4Yak%3D",
+      "retailer_url": "https://store.steampowered.com/app/979110/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "9e2c290bfa49ad3122d3daff",
+      "types": [
+        "new"
+      ],
+      "title": "Wall World",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 104,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/2187290/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=g7TRs6nQK9L0Fpt23wr2gd9XyztN1r5S6uToQLT%2B7gI%3D",
+      "retailer_url": "https://store.steampowered.com/app/2187290/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "c35ce88203bac093ff97dc4f",
+      "types": [
+        "new"
+      ],
+      "title": "Encodya",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 149,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1137450/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=54kLpA9GrtPq0ZfOzrOZsE%2B6g5amRKBr1DLHCnuV%2Bcw%3D",
+      "retailer_url": "https://store.steampowered.com/app/1137450/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "f67c89aff6751b5171c06bec",
+      "types": [
+        "new"
+      ],
+      "title": "They Always Run",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 99,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1585440/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=FSgD%2B%2BagGO9sicGKM9OfJ%2B1%2FIdBw1dklVR3MUnFehRI%3D",
+      "retailer_url": "https://store.steampowered.com/app/1585440/",
+      "link_type": "retailer"
+    }
+  ]
 }
