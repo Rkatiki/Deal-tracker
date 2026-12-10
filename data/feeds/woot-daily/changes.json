@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-09T21:47:19.449053+00:00",
+  "retrieved_at": "2026-12-10T10:52:32.543253+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,58 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "58f911894aadaa64c6892e55",
+      "types": [
+        "removed"
+      ],
+      "title": "Hallmark Paper Party Plates and Napkins",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/hallmark-paper-party-plates-and-napkins-3",
+      "source_url": "https://forums.woot.com/t/hallmark-paper-party-plates-and-napkins/2711299",
+      "retailer_url": "https://www.woot.com/offers/hallmark-paper-party-plates-and-napkins-3",
+      "link_type": "retailer"
+    },
+    {
+      "id": "d1a5eba99ddfc034349b21d7",
+      "types": [
+        "new"
+      ],
+      "title": "Kobra LED Color Changing Light Bulb with Remote",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/kobra-led-color-changing-light-bulb-with-remote",
+      "source_url": "https://forums.woot.com/t/kobra-led-color-changing-light-bulb-with-remote/2735144",
+      "retailer_url": "https://www.woot.com/offers/kobra-led-color-changing-light-bulb-with-remote",
+      "link_type": "retailer"
+    }
+  ]
 }
