@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-11T06:13:13.538398+00:00",
+  "retrieved_at": "2026-12-11T23:57:25.073278+00:00",
   "source": {
     "id": "wired",
     "name": "WIRED Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "94d775e927cfad012afaf15b",
+      "types": [
+        "removed"
+      ],
+      "title": "Best Black Friday Google Pixel Deals (2026): Up to $400 Off",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/best-google-pixel-black-friday-deals-11-27-2026/",
+      "source_url": "https://www.wired.com/story/best-google-pixel-black-friday-deals-11-27-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d21d9d083f408fa96d81aa20",
+      "types": [
+        "new"
+      ],
+      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "source_url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
