@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-11T23:57:25.073278+00:00",
+  "retrieved_at": "2026-12-12T15:07:42.424751+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,58 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "39f973f13be6fc976513871e",
-      "types": [
-        "removed"
-      ],
-      "title": "GLORIOUS Gaming Model O 2 PRO Wireless Gaming Mouse",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/glorious-gaming-model-o-2-pro-wireless-gaming-mouse",
-      "source_url": "https://forums.woot.com/t/glorious-gaming-model-o-2-pro-wireless-gaming-mouse/2711324",
-      "retailer_url": "https://www.woot.com/offers/glorious-gaming-model-o-2-pro-wireless-gaming-mouse",
-      "link_type": "retailer"
-    },
-    {
-      "id": "be1debd8d26064945955441e",
-      "types": [
-        "new"
-      ],
-      "title": "Mens Flannel Sherpa Lined Shacket (S-2XL)",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/mens-flannel-sherpa-lined-shacket-s-2xl-2",
-      "source_url": "https://forums.woot.com/t/mens-flannel-sherpa-lined-shacket-s-2xl/2739431",
-      "retailer_url": "https://www.woot.com/offers/mens-flannel-sherpa-lined-shacket-s-2xl-2",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }

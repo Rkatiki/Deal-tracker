@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-11T23:57:25.073278+00:00",
+  "retrieved_at": "2026-12-12T15:07:42.424751+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,32 +9,5 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "52299bb22c403a17634e60c8",
-      "types": [
-        "price_available"
-      ],
-      "title": "Call of Juarez: Gunslinger",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 149,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/204450/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=OK4NFCD%2FLGh6MUuCKofG2cBFKomTav45pI%2F7b%2BmKwcQ%3D",
-      "retailer_url": "https://store.steampowered.com/app/204450/",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
