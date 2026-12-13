@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-13T06:39:22.135109+00:00",
+  "retrieved_at": "2026-12-13T22:21:02.328829+00:00",
   "source": {
     "id": "wired",
     "name": "WIRED Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "a9faf7dc6f2fe5440e1d8843",
+      "types": [
+        "removed"
+      ],
+      "title": "Our Favorite Merino Wool is 30% Off During the Unbound Merino Black Friday Sale (2026)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/unbound-merino-black-friday-sale-2026/",
+      "source_url": "https://www.wired.com/story/unbound-merino-black-friday-sale-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bbb83f358cc585c4be267a66",
+      "types": [
+        "new"
+      ],
+      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+      "source_url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

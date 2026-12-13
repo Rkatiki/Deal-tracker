@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-13T06:39:22.135109+00:00",
+  "retrieved_at": "2026-12-13T22:21:02.328829+00:00",
   "source": {
     "id": "toms-hardware",
     "name": "Tom's Hardware",
@@ -11,11 +11,37 @@
   "baseline": false,
   "events": [
     {
-      "id": "56340aa7d92c9aa5a846bf8b",
+      "id": "17bc3ff46d426212c1db48aa",
+      "types": [
+        "removed"
+      ],
+      "title": "Score a $396 discount on a 1440p gaming PC with RTX 5060 Ti 16GB and 32GB DDR5 right now",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd396-discount-on-a-1440p-gaming-pc-with-rtx-5060-ti-16gb-and-32gb-ddr5-right-now-20-core-intel-cpu-and-a-1tb-ssd-round-off-powerful-abs-machine-now-usd1-804",
+      "source_url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd396-discount-on-a-1440p-gaming-pc-with-rtx-5060-ti-16gb-and-32gb-ddr5-right-now-20-core-intel-cpu-and-a-1tb-ssd-round-off-powerful-abs-machine-now-usd1-804",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "2adef3874565236f8f634d6a",
       "types": [
         "new"
       ],
-      "title": "Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off",
+      "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -31,17 +57,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
-      "source_url": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
+      "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+      "source_url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "65d01f3811d8dc5e24a55f9b",
+      "id": "5b008fb5bf44184f0c44e211",
       "types": [
         "removed"
       ],
-      "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
+      "title": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -57,17 +83,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+      "url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes",
+      "source_url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "882d116f1707e30134a7137c",
+      "id": "a8e0c14a6844d907c788cfe8",
       "types": [
         "removed"
       ],
-      "title": "Save $340 on this Anycubic resin 3D printer, now at its lowest ever price",
+      "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -83,8 +109,60 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99",
-      "source_url": "https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+      "source_url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ba1507fd782d7f6aeb8706a6",
+      "types": [
+        "removed"
+      ],
+      "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bef4302b2c20aa887f84452b",
+      "types": [
+        "removed"
+      ],
+      "title": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games",
+      "source_url": "https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games",
       "retailer_url": null,
       "link_type": "source"
     }

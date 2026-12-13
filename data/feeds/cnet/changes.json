@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-13T06:39:22.135109+00:00",
+  "retrieved_at": "2026-12-13T22:21:02.328829+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,5 +8,32 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "92f2d598c14d6f2aa3d26de6",
+      "types": [
+        "removed"
+      ],
+      "title": "Amazon Deals of the Day: Get Theater Level Sound with $400 Off Our Favorite Bose Soundbar",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "soundbar",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 100,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-03/",
+      "source_url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-03/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

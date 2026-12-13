@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-13T06:39:22.135109+00:00",
+  "retrieved_at": "2026-12-13T22:21:02.328829+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -9,5 +9,84 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "1bb223409d76e9530221acc3",
+      "types": [
+        "removed"
+      ],
+      "title": "Today’s best laptop deals: Save big on work, school, home use, and gaming",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "source_url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "6b6a56e8d3e7feeebe25cc3b",
+      "types": [
+        "new"
+      ],
+      "title": "Ditch the Microsoft 365 renewal and own Office 2024 for $49.97",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3309209/ditch-the-microsoft-365-renewal-and-own-office-2024-for-49-97.html",
+      "source_url": "https://www.pcworld.com/article/3309209/ditch-the-microsoft-365-renewal-and-own-office-2024-for-49-97.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e656fd2160f9da5b80e6dc7f",
+      "types": [
+        "new"
+      ],
+      "title": "Let AI find the bug for once with Visual Studio 2026 at $25",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3309215/let-ai-find-the-bug-for-once-with-visual-studio-2026-at-25.html",
+      "source_url": "https://www.pcworld.com/article/3309215/let-ai-find-the-bug-for-once-with-visual-studio-2026-at-25.html",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

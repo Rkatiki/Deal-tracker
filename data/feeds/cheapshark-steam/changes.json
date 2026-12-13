@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-13T06:39:22.135109+00:00",
+  "retrieved_at": "2026-12-13T22:21:02.328829+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,58 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "0c316f480dc05505ed337715",
+      "types": [
+        "removed"
+      ],
+      "title": "Tales of Zestiria",
+      "retailer": "Steam",
+      "previous_price_cents": 499,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/351970/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=YeyA7UhpbNBhmFB0FGmZSBF%2F5GX%2BPh6SwFGWRlBY4Ao%3D",
+      "retailer_url": "https://store.steampowered.com/app/351970/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7f3b1f59949336d50cc7b2c0",
+      "types": [
+        "new"
+      ],
+      "title": "Ad Infinitum",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 249,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1234430/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=UOpuw3u1%2FomHITCq57PZQ2eBjiTO%2B76tUgUOwsWnjHQ%3D",
+      "retailer_url": "https://store.steampowered.com/app/1234430/",
+      "link_type": "retailer"
+    }
+  ]
 }
