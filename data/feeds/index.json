@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-13T22:21:02.328829+00:00",
+  "checked_at": "2026-12-14T10:16:24.302984+00:00",
   "sources": [
     {
       "id": "dealnews",
@@ -8,9 +8,9 @@
       "url": "https://www.dealnews.com/?rss=1&sort=time",
       "snapshot": "dealnews/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
-      "offer_count": 50,
-      "candidate_count": 0
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
+      "offer_count": 49,
+      "candidate_count": 2
     },
     {
       "id": "slickdeals",
@@ -18,7 +18,7 @@
       "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
       "snapshot": "slickdeals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 25,
       "candidate_count": 0
     },
@@ -28,7 +28,7 @@
       "url": "https://bensbargains.com/rss/",
       "snapshot": "bens-bargains/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 20,
       "candidate_count": 0
     },
@@ -38,7 +38,7 @@
       "url": "https://forums.woot.com/c/deal-chatter/daily-deal/10.rss",
       "snapshot": "woot-daily/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 25,
       "candidate_count": 0
     },
@@ -48,7 +48,7 @@
       "url": "https://9to5toys.com/feed/",
       "snapshot": "9to5toys/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 50,
       "candidate_count": 0
     },
@@ -58,7 +58,7 @@
       "url": "https://9to5mac.com/guides/deals/feed/",
       "snapshot": "9to5mac/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 38,
       "candidate_count": 0
     },
@@ -68,7 +68,7 @@
       "url": "https://www.androidauthority.com/deals/feed/",
       "snapshot": "android-authority/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 80,
       "candidate_count": 0
     },
@@ -78,7 +78,7 @@
       "url": "https://feeds.macrumors.com/MacRumors-Deals",
       "snapshot": "macrumors/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 20,
       "candidate_count": 0
     },
@@ -88,7 +88,7 @@
       "url": "https://www.cnet.com/rss/deals/",
       "snapshot": "cnet/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 15,
       "candidate_count": 0
     },
@@ -98,7 +98,7 @@
       "url": "https://www.wired.com/feed/tag/deals/latest/rss",
       "snapshot": "wired/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 50,
       "candidate_count": 0
     },
@@ -108,8 +108,8 @@
       "url": "https://www.tomsguide.com/feeds.xml",
       "snapshot": "toms-guide/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
-      "offer_count": 3,
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
+      "offer_count": 2,
       "candidate_count": 0
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://www.techradar.com/feeds.xml",
       "snapshot": "techradar/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 0,
       "candidate_count": 0
     },
@@ -128,7 +128,7 @@
       "url": "https://www.tomshardware.com/feeds.xml",
       "snapshot": "toms-hardware/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 7,
       "candidate_count": 0
     },
@@ -138,7 +138,7 @@
       "url": "https://www.windowscentral.com/feeds.xml",
       "snapshot": "windows-central/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 4,
       "candidate_count": 0
     },
@@ -148,8 +148,8 @@
       "url": "https://www.pcworld.com/feed",
       "snapshot": "pcworld/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
-      "offer_count": 7,
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
+      "offer_count": 8,
       "candidate_count": 0
     },
     {
@@ -157,7 +157,8 @@
       "name": "Clark Deals",
       "url": "https://clarkdeals.com/feed/",
       "snapshot": "clark-deals/latest.json",
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTP 202 (curl exit 0)",
       "last_success_at": "2026-12-13T22:21:02.328829+00:00",
       "offer_count": 40,
       "candidate_count": 0
@@ -168,7 +169,7 @@
       "url": "https://hip2save.com/feed/",
       "snapshot": "hip2save/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 89,
       "candidate_count": 0
     },
@@ -178,7 +179,7 @@
       "url": "https://www.dansdeals.com/feed/",
       "snapshot": "dans-deals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 69,
       "candidate_count": 0
     },
@@ -188,7 +189,7 @@
       "url": "https://www.southernsavers.com/feed/",
       "snapshot": "southern-savers/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 19,
       "candidate_count": 0
     },
@@ -198,8 +199,8 @@
       "url": "https://passionatepennypincher.com/feed/",
       "snapshot": "passionate-penny-pincher/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
-      "offer_count": 40,
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
+      "offer_count": 39,
       "candidate_count": 0
     },
     {
@@ -208,7 +209,7 @@
       "url": "https://www.freestufffinder.com/feed/",
       "snapshot": "free-stuff-finder/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 100,
       "candidate_count": 0
     },
@@ -218,7 +219,7 @@
       "url": "https://thefreebieguy.com/feed/",
       "snapshot": "freebie-guy/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 40,
       "candidate_count": 0
     },
@@ -227,7 +228,8 @@
       "name": "Living Rich With Coupons",
       "url": "https://www.livingrichwithcoupons.com/feed",
       "snapshot": "living-rich-with-coupons/latest.json",
-      "status": "ok",
+      "status": "failed",
+      "error": "XML declarations with a document type are unsupported",
       "last_success_at": "2026-12-13T22:21:02.328829+00:00",
       "offer_count": 39,
       "candidate_count": 0
@@ -238,8 +240,8 @@
       "url": "https://isthereanydeal.com/feeds/US/USD/deals.rss",
       "snapshot": "isthereanydeal/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
-      "offer_count": 150,
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
+      "offer_count": 149,
       "candidate_count": 0
     },
     {
@@ -248,7 +250,7 @@
       "url": "https://www.cheapshark.com/api/1.0/deals?storeID=1&upperPrice=15&pageSize=30",
       "snapshot": "cheapshark-steam/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-13T22:21:02.328829+00:00",
+      "last_success_at": "2026-12-14T10:16:24.302984+00:00",
       "offer_count": 30,
       "candidate_count": 0
     },
@@ -264,6 +266,152 @@
       "candidate_count": 8
     }
   ],
-  "candidates": [],
-  "headline_leads": []
+  "candidates": [
+    {
+      "id": "cb168adff456a8aee7ac539e",
+      "title": "Open-Box Philips 60PQL7456/F7 60\" 4K HDR UHD Google Smart TV for $107 + free shipping",
+      "url": "https://www.dealnews.com/Open-Box-Philips-60-PQL7456-F7-60-4-K-HDR-UHD-Google-Smart-TV-for-107-free-shipping/22500237.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Open-Box-Philips-60-PQL7456-F7-60-4-K-HDR-UHD-Google-Smart-TV-for-107-free-shipping/22500237.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source",
+      "retailer": "Walmart",
+      "price_cents": 10700,
+      "headline_price_cents": null,
+      "price_source": "publisher_structured_data",
+      "currency": "USD",
+      "source_id": "dealnews",
+      "publisher": "DealNews",
+      "published_at": "2026-12-14T08:11:59+00:00",
+      "expires_at": "2027-03-14T08:11:59+00:00",
+      "publication_category": "TVs",
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "candidate",
+        "score": 32.86,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "d1c19da4befc9b46e2681cf8",
+      "title": "Pioneer PN55-R851-26 55\" 4K HDR LED UHD Smart TV for $180 + free shipping",
+      "url": "https://www.dealnews.com/products/Pioneer/Pioneer-PN55-R851-26-55-4-K-HDR-LED-UHD-Smart-TV/572004.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Pioneer/Pioneer-PN55-R851-26-55-4-K-HDR-LED-UHD-Smart-TV/572004.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source",
+      "retailer": "Best Buy",
+      "price_cents": 18000,
+      "headline_price_cents": null,
+      "price_source": "publisher_structured_data",
+      "currency": "USD",
+      "source_id": "dealnews",
+      "publisher": "DealNews",
+      "published_at": "2026-12-14T09:19:24+00:00",
+      "expires_at": "2026-12-15T05:59:00+00:00",
+      "publication_category": "TVs",
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "candidate",
+        "score": 31.4,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    }
+  ],
+  "headline_leads": [
+    {
+      "id": "4e6414c466afc02a1146e982",
+      "title": "The Rockford Files: The Complete Series (1974) (Digital HD TV Show) $20",
+      "url": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source_url": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "retailer_url": null,
+      "link_type": "source",
+      "retailer": null,
+      "price_cents": null,
+      "headline_price_cents": 2000,
+      "price_source": null,
+      "currency": null,
+      "source_id": "slickdeals",
+      "publisher": "Slickdeals Frontpage",
+      "published_at": "2026-12-14T08:01:14+00:00",
+      "expires_at": null,
+      "publication_category": "Frontpage Deals",
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "headline_rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "candidate",
+        "score": 34.6,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "500a640bb7ad9fc656266f19",
+      "title": "10-Qt Blue Diamond 1700W Digital Touchscreen Ceramic Air Fryer (Graphite) $40 + Free S&H",
+      "url": "https://slickdeals.net/f/20521905-blue-diamond-10-quart-ceramic-nonstick-air-fryer-graphite-39-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source_url": "https://slickdeals.net/f/20521905-blue-diamond-10-quart-ceramic-nonstick-air-fryer-graphite-39-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "retailer_url": null,
+      "link_type": "source",
+      "retailer": null,
+      "price_cents": null,
+      "headline_price_cents": 4000,
+      "price_source": null,
+      "currency": null,
+      "source_id": "slickdeals",
+      "publisher": "Slickdeals Frontpage",
+      "published_at": "2026-12-14T08:45:50+00:00",
+      "expires_at": null,
+      "publication_category": "Frontpage Deals",
+      "rank": {
+        "category": "air_fryer",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 75,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "headline_rank": {
+        "category": "air_fryer",
+        "variant": null,
+        "status": "watch",
+        "score": 24.67,
+        "max_usd": 75,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    }
+  ]
 }
