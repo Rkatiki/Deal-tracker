@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-14T10:16:24.302984+00:00",
+  "retrieved_at": "2026-12-15T08:01:00.483126+00:00",
   "source": {
     "id": "wired",
     "name": "WIRED Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "2f30bf7b8f7cc9a00ffe5c53",
+      "types": [
+        "removed"
+      ],
+      "title": "Walking Pad Deals to Shop This Black Friday (2026)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/best-black-friday-walking-pad-treadmill-deals-11-27-26/",
+      "source_url": "https://www.wired.com/story/best-black-friday-walking-pad-treadmill-deals-11-27-26/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ab559ce6af6a8ee0a0259e54",
+      "types": [
+        "new"
+      ],
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "source_url": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

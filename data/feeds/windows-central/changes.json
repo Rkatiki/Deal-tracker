@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-14T10:16:24.302984+00:00",
+  "retrieved_at": "2026-12-15T08:01:00.483126+00:00",
   "source": {
     "id": "windows-central",
     "name": "Windows Central",
@@ -9,5 +9,58 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "7a5d0eef9fff2c9aaf8d0e3c",
+      "types": [
+        "removed"
+      ],
+      "title": "One of the best budget Xbox controllers drops below $36 as the perfect gamer gift",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/accessories/gamesir-g7-se-back-after-cyber-monday",
+      "source_url": "https://www.windowscentral.com/accessories/gamesir-g7-se-back-after-cyber-monday",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d7464834ebf35ccfaaa04e74",
+      "types": [
+        "new"
+      ],
+      "title": "Lenovo IdeaPad Slim 3x Snapdragon X laptop drops to $379 for a limited time",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/hardware/laptops/id-happily-recommend-this-lenovo-laptop-at-379",
+      "source_url": "https://www.windowscentral.com/hardware/laptops/id-happily-recommend-this-lenovo-laptop-at-379",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
