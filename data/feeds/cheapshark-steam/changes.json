@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-16T15:40:03.412059+00:00",
+  "retrieved_at": "2026-12-16T23:15:30.958533+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -11,14 +11,14 @@
   "baseline": false,
   "events": [
     {
-      "id": "388e2b2dfb79ffbe76fef365",
+      "id": "05c4af5f6a05f5c6e0cbfa93",
       "types": [
         "new"
       ],
-      "title": "BioShock (2007)",
+      "title": "SPACECOM",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 399,
+      "current_price_cents": 139,
       "rank": {
         "category": "other",
         "variant": null,
@@ -31,19 +31,45 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
-      "retailer_url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
-      "link_type": "retailer_redirect"
+      "url": "https://store.steampowered.com/app/263860/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=JXj0xg2Mx0BKscrMa9yJp3ceoBQNTZZ476Bo1PEf6m8%3D",
+      "retailer_url": "https://store.steampowered.com/app/263860/",
+      "link_type": "retailer"
     },
     {
-      "id": "6ff0d63676673da50080375a",
+      "id": "4d10e291d794ebfa303aead2",
+      "types": [
+        "new"
+      ],
+      "title": "Helheim Hassle",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 119,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1095120/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=QqBMs7m4CdK%2FAmfbqwtJguO%2FicxbAF4mU7N5i64VGlA%3D",
+      "retailer_url": "https://store.steampowered.com/app/1095120/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "521e0cdb67ba4931fbc98ed9",
       "types": [
         "removed"
       ],
-      "title": "The Gap",
+      "title": "Joe Danger 2: The Movie",
       "retailer": "Steam",
-      "previous_price_cents": 399,
+      "previous_price_cents": 149,
       "current_price_cents": null,
       "rank": {
         "category": "other",
@@ -57,9 +83,87 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/1458300/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
-      "retailer_url": "https://store.steampowered.com/app/1458300/",
+      "url": "https://store.steampowered.com/app/242110/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=iDT6jPYn7qH4gC%2FYq%2BLd8m5YqFiSnGBoN0o3uELzVnA%3D",
+      "retailer_url": "https://store.steampowered.com/app/242110/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "6074b1604aad4816b6b38a18",
+      "types": [
+        "new"
+      ],
+      "title": "Last Floor",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 860,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1251300/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=HmwIPg95NvLC2LG690VvCoyIxryZml%2FBlFOqiledU2k%3D",
+      "retailer_url": "https://store.steampowered.com/app/1251300/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7f3b1f59949336d50cc7b2c0",
+      "types": [
+        "removed"
+      ],
+      "title": "Ad Infinitum",
+      "retailer": "Steam",
+      "previous_price_cents": 249,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1234430/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=UOpuw3u1%2FomHITCq57PZQ2eBjiTO%2B76tUgUOwsWnjHQ%3D",
+      "retailer_url": "https://store.steampowered.com/app/1234430/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "ef8baf76eff39b8e5cdf35ea",
+      "types": [
+        "removed"
+      ],
+      "title": "The Last Campfire",
+      "retailer": "Steam",
+      "previous_price_cents": 149,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/990630/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=zuntj1DasObDdfuFNldS4TeW0RAR%2BpeRN94RorhGLdg%3D",
+      "retailer_url": "https://store.steampowered.com/app/990630/",
       "link_type": "retailer"
     }
   ]
