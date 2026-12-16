@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-16T03:57:50.447953+00:00",
+  "retrieved_at": "2026-12-16T15:40:03.412059+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,58 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "388e2b2dfb79ffbe76fef365",
+      "types": [
+        "new"
+      ],
+      "title": "BioShock (2007)",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 399,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
+      "retailer_url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
+      "link_type": "retailer_redirect"
+    },
+    {
+      "id": "6ff0d63676673da50080375a",
+      "types": [
+        "removed"
+      ],
+      "title": "The Gap",
+      "retailer": "Steam",
+      "previous_price_cents": 399,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1458300/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
+      "retailer_url": "https://store.steampowered.com/app/1458300/",
+      "link_type": "retailer"
+    }
+  ]
 }

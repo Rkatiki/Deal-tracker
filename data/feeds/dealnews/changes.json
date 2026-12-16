@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-16T03:57:50.447953+00:00",
+  "retrieved_at": "2026-12-16T15:40:03.412059+00:00",
   "source": {
     "id": "dealnews",
     "name": "DealNews",
@@ -10,14 +10,40 @@
   "baseline": false,
   "events": [
     {
-      "id": "03aada2b0fdb50a2c3fd6cf9",
+      "id": "015c863d97615e775e17fb56",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "World Tech Toys Spider-Man Electric Tabletop Air Hockey Table for $24 + free shipping w/ $39",
-      "retailer": "Macy's",
-      "previous_price_cents": 2400,
-      "current_price_cents": null,
+      "title": "Samsung 65\" QN70H Neo QLED Mini LED 4K Smart TV for $720 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 72000,
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "over_budget",
+        "score": 0,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": false,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Samsung-65-QN70-H-Neo-QLED-Mini-LED-4-K-Smart-TV-for-720-free-shipping/22508663.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Samsung-65-QN70-H-Neo-QLED-Mini-LED-4-K-Smart-TV-for-720-free-shipping/22508663.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "038750a1145209dcf6fd85fb",
+      "types": [
+        "new"
+      ],
+      "title": "Tineco Floor One S7 Smart Wet Dry Vacuum Mop for $524 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 52405,
       "rank": {
         "category": "other",
         "variant": null,
@@ -30,20 +56,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/World-Tech-Toys-Spider-Man-Electric-Tabletop-Air-Hockey-Table-for-24-free-shipping-w-39/22501486.html?iref=rss",
-      "source_url": "https://www.dealnews.com/World-Tech-Toys-Spider-Man-Electric-Tabletop-Air-Hockey-Table-for-24-free-shipping-w-39/22501486.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Tineco/Tineco-Floor-One-S7-Smart-Wet-Dry-Vacuum-Mop/557416.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Tineco/Tineco-Floor-One-S7-Smart-Wet-Dry-Vacuum-Mop/557416.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "04fee294a1a0a4877c8a384e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Chase Private Client Checking℠ for $3,000 bonus w/ new account",
       "retailer": "Chase Consumer Bank",
-      "previous_price_cents": null,
-      "current_price_cents": 300000,
+      "previous_price_cents": 300000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -62,14 +88,14 @@
       "link_type": "source"
     },
     {
-      "id": "0ab7b0d6da6c1f2885cbe452",
+      "id": "05fa8360806df3263557cc05",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "MSI Cyborg Ryzen 7 260 15.6\" Gaming Laptop w/ RTX 5070 for $1,199 + free shipping",
-      "retailer": "Walmart",
-      "previous_price_cents": 119900,
-      "current_price_cents": null,
+      "title": "Hot Wheels Sprint Race Circuit Track Set for $13 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 1300,
       "rank": {
         "category": "other",
         "variant": null,
@@ -82,72 +108,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/MSI/MSI-Cyborg-Ryzen-7-260-15-6-Gaming-Laptop-w-RTX-5070/572308.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/MSI/MSI-Cyborg-Ryzen-7-260-15-6-Gaming-Laptop-w-RTX-5070/572308.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0b8d085a620c6db98a497061",
-      "types": [
-        "removed"
-      ],
-      "title": "Joseph Abboud Men's Slim Fit Comfort Stretch Jeans for 2 for $20 + free shipping",
-      "retailer": "Men's Wearhouse",
-      "previous_price_cents": 2000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Joseph-Abboud-Mens-Slim-Fit-Comfort-Stretch-Jeans-for-2-for-20-free-shipping/22501433.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Joseph-Abboud-Mens-Slim-Fit-Comfort-Stretch-Jeans-for-2-for-20-free-shipping/22501433.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0c467b716571346831fe6279",
-      "types": [
-        "removed"
-      ],
-      "title": "Gap Women's CashSoft Crew Sweater for $34 + free shipping w/ $50",
-      "retailer": "Gap",
-      "previous_price_cents": 3400,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Gap-Womens-Cash-Soft-Crew-Sweater-for-34-free-shipping-w-50/22501361.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Gap-Womens-Cash-Soft-Crew-Sweater-for-34-free-shipping-w-50/22501361.html?iref=rss",
+      "url": "https://www.dealnews.com/Hot-Wheels-Sprint-Race-Circuit-Track-Set-for-13-free-shipping-w-Prime/22508628.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Hot-Wheels-Sprint-Race-Circuit-Track-Set-for-13-free-shipping-w-Prime/22508628.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "0ca2c71509548fcb441d83a7",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Hyper Tough 12V Cordless 50-Piece Project Kit for $40 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 4000,
+      "previous_price_cents": 4000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -168,12 +142,12 @@
     {
       "id": "0d737cee2aedcf8251228a2c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "WalkingPad H1 2-in-1 Foldable Walking Station for $250 + free shipping",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 25000,
+      "previous_price_cents": 25000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -194,12 +168,12 @@
     {
       "id": "0da185e9fd8df7adb459730f",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Costway 14-Position Adjustable Gaming Sofa for $40 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 4000,
+      "previous_price_cents": 4000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -218,40 +192,14 @@
       "link_type": "source"
     },
     {
-      "id": "0e61b971f752a9701317d4a9",
+      "id": "0eeb221c966f00dbce108643",
       "types": [
         "new"
       ],
-      "title": "Free Ollie the Octopus Dog Bed w/ Multi-Month BarkBox Subscription: Free + free shipping",
-      "retailer": "BarkBox",
+      "title": "Vamvo 1080p Mini Projector with WiFi and Bluetooth for $60 + free shipping",
+      "retailer": "Walmart",
       "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Free-Ollie-the-Octopus-Dog-Bed-w-Multi-Month-Bark-Box-Subscription-Free-free-shipping/22505440.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Free-Ollie-the-Octopus-Dog-Bed-w-Multi-Month-Bark-Box-Subscription-Free-free-shipping/22505440.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0e6db11c0e2dd43cbe8e74a1",
-      "types": [
-        "removed"
-      ],
-      "title": "WorkPro 322-Piece Mechanics Tool Set w/ Bag for $55 + free shipping",
-      "retailer": "eBay",
-      "previous_price_cents": 5500,
-      "current_price_cents": null,
+      "current_price_cents": 5999,
       "rank": {
         "category": "other",
         "variant": null,
@@ -264,46 +212,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Work-Pro/Work-Pro-322-Piece-Mechanics-Tool-Set-w-Bag/572307.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Work-Pro/Work-Pro-322-Piece-Mechanics-Tool-Set-w-Bag/572307.html?iref=rss",
+      "url": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "1027f249465e87976a3f1725",
+      "id": "15991ba83312cf2398be3743",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "New Year's Eve Women's Outfit Sale at Nordstrom Rack: Up to 89% off + free shipping w/ $89",
-      "retailer": "Nordstrom Rack",
+      "title": "18-Piece Vacuum Storage Bags w/ Portable Electric Pump for $10 + free shipping w/ Prime",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/New-Years-Eve-Womens-Outfit-Sale-at-Nordstrom-Rack-Up-to-89-off-free-shipping-w-89/22501413.html?iref=rss",
-      "source_url": "https://www.dealnews.com/New-Years-Eve-Womens-Outfit-Sale-at-Nordstrom-Rack-Up-to-89-off-free-shipping-w-89/22501413.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "11bb8add949b8ec925a3785e",
-      "types": [
-        "removed"
-      ],
-      "title": "Hershey's Sugar Cookie Flavored White Crème Christmas Candy Bar 6-Pack for $7 + free shipping w/ $49",
-      "retailer": "Candy In Bulk",
-      "previous_price_cents": 699,
-      "current_price_cents": null,
+      "current_price_cents": 999,
       "rank": {
         "category": "other",
         "variant": null,
@@ -316,20 +238,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Hersheys-Sugar-Cookie-Flavored-White-Cr-me-Christmas-Candy-Bar-6-Pack-for-7-free-shipping-w-49/22501397.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Hersheys-Sugar-Cookie-Flavored-White-Cr-me-Christmas-Candy-Bar-6-Pack-for-7-free-shipping-w-49/22501397.html?iref=rss",
+      "url": "https://www.dealnews.com/18-Piece-Vacuum-Storage-Bags-w-Portable-Electric-Pump-for-10-free-shipping-w-Prime/22508615.html?iref=rss",
+      "source_url": "https://www.dealnews.com/18-Piece-Vacuum-Storage-Bags-w-Portable-Electric-Pump-for-10-free-shipping-w-Prime/22508615.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "162fbd27c22b73c276bf7d14",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Yeti Silo Insulated Chug Cap Half-Gallon Water Jug for $39 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 3900,
+      "previous_price_cents": 3900,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -348,92 +270,14 @@
       "link_type": "source"
     },
     {
-      "id": "1685f845b24f06ba39ba22ad",
-      "types": [
-        "removed"
-      ],
-      "title": "HP Travel Plus 22L 16\" Laptop Bag for $29 + free shipping",
-      "retailer": "HP",
-      "previous_price_cents": 2900,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/products/HP/HP-Travel-Plus-22-L-16-Laptop-Bag/572297.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/HP/HP-Travel-Plus-22-L-16-Laptop-Bag/572297.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1afd7085192377a95446515c",
-      "types": [
-        "removed"
-      ],
-      "title": "WeShare Health Nonprofit Healthcare Sharing Membership: Up to 60% less + Apply Free ($149 Savings)",
-      "retailer": "WeShare Health",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-less-Apply-Free-149-Savings/22500806.html?iref=rss",
-      "source_url": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-less-Apply-Free-149-Savings/22500806.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1d735275f1d0f345f917c727",
-      "types": [
-        "removed"
-      ],
-      "title": "Mint Mobile 3-Month 6GB Plan for $10 per month + free digital delivery w/ eSIM",
-      "retailer": "Mint Mobile",
-      "previous_price_cents": 1000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-free-digital-delivery-w-eSIM/22500545.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-free-digital-delivery-w-eSIM/22500545.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "20e448256206fc98bf321b24",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "New Era BYU Cougars Cheer Knit Hat for $15 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 1500,
+      "previous_price_cents": 1500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -454,12 +298,12 @@
     {
       "id": "22cd3bbbfb1377a22e35a039",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Carhartt x '47 Tennessee Volunteers Adjustable Trucker Hat for $36 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 3600,
+      "previous_price_cents": 3600,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -478,12 +322,12 @@
       "link_type": "source"
     },
     {
-      "id": "26ba9443d57a97cf2e897016",
+      "id": "23cc762234fdb3ec14febf37",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Scheels Sales & Deals: Up to 50% off + free shipping w/ $25",
-      "retailer": "Scheels",
+      "title": "Woot Daily Deals Promo Code: Extra 20% to 30% off + free shipping w/ Prime",
+      "retailer": "Woot! An Amazon Company",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -498,20 +342,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Scheels-Sales-Deals-Up-to-50-off-free-shipping-w-25/22501434.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Scheels-Sales-Deals-Up-to-50-off-free-shipping-w-25/22501434.html?iref=rss",
+      "url": "https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "29a41f9fb7557f5b4e8abf5e",
+      "id": "2b27db40a0d57d0c32e3ab79",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Lenovo Legion 5i Ultra 7 255HX 15.1\" Laptop w/ RTX 5070 for $2,032 + free shipping",
-      "retailer": "Lenovo",
-      "previous_price_cents": 203200,
-      "current_price_cents": null,
+      "title": "adidas Men's Galaxy 7 Running Shoes for $21 + free shipping",
+      "retailer": "adidas",
+      "previous_price_cents": null,
+      "current_price_cents": 2100,
       "rank": {
         "category": "other",
         "variant": null,
@@ -524,20 +368,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Lenovo/Lenovo-Legion-5-i-Ultra-7-255-HX-15-1-Laptop-w-RTX-5070/572293.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Lenovo/Lenovo-Legion-5-i-Ultra-7-255-HX-15-1-Laptop-w-RTX-5070/572293.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-Mens-Galaxy-7-Running-Shoes-for-21-free-shipping/22508590.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Mens-Galaxy-7-Running-Shoes-for-21-free-shipping/22508590.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "2ab5f82f57e80013ea6872a6",
+      "id": "2e5641d19c24dd1241155eb7",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Thrive Open Glass 20-Gallon Reptile Terrarium for $67 + free same-day delivery",
-      "retailer": "PetSmart",
-      "previous_price_cents": 6700,
-      "current_price_cents": null,
+      "title": "Odoland Ski Helmet and Goggles Set for $30 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 2999,
       "rank": {
         "category": "other",
         "variant": null,
@@ -550,24 +394,24 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Thrive-Open-Glass-20-Gallon-Reptile-Terrarium-for-67-free-same-day-delivery/22501477.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Thrive-Open-Glass-20-Gallon-Reptile-Terrarium-for-67-free-same-day-delivery/22501477.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Odoland/Odoland-Ski-Helmet-and-Goggles-Set/573040.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Odoland/Odoland-Ski-Helmet-and-Goggles-Set/573040.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "2c906d99d34df19a3a7e6b42",
+      "id": "31e5a6c0c1951b2e4e309d52",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "1-800 Contacts Contact Lenses First Order Savings: 20% off first order + free shipping",
-      "retailer": "1-800 CONTACTS",
+      "title": "Novilla AiryFlow 14\" King Hybrid Mattress for $456 + free shipping",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 45600,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -576,24 +420,24 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/1-800-Contacts-Contact-Lenses-First-Order-Savings-20-off-first-order-free-shipping/22501429.html?iref=rss",
-      "source_url": "https://www.dealnews.com/1-800-Contacts-Contact-Lenses-First-Order-Savings-20-off-first-order-free-shipping/22501429.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Novilla/Novilla-Airy-Flow-14-Inch-King-Hybrid-Mattress/564286.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Novilla/Novilla-Airy-Flow-14-Inch-King-Hybrid-Mattress/564286.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "315579ad36a59b5577b8c355",
+      "id": "341c3b8596ecba10d044535b",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "J.P. Morgan Self-Directed Investing: Get up to $1,000 w/ new account",
-      "retailer": "J.P. Morgan",
+      "title": "Waveloop 8-in-1 Bluetooth Speaker and Wireless Charging Alarm Clock for $47 + free shipping",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 4699,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -602,20 +446,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/J-P-Morgan-Self-Directed-Investing-Get-up-to-1-000-w-new-account/22154912.html?iref=rss",
-      "source_url": "https://www.dealnews.com/J-P-Morgan-Self-Directed-Investing-Get-up-to-1-000-w-new-account/22154912.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Freeze2-Trim/Waveloop-Rechargeable-8-in-1-Wireless-Charger-Bluetooth-Speaker-Alarm-Clock/570994.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Freeze2-Trim/Waveloop-Rechargeable-8-in-1-Wireless-Charger-Bluetooth-Speaker-Alarm-Clock/570994.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "359970339e6df1c910cc9986",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Little Tikes Toy Shopping Cart for $25 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 2500,
+      "previous_price_cents": 2500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -636,12 +480,12 @@
     {
       "id": "3895313ac4db8520f2e6d875",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Easton Omen USA T-Ball Baseball Bat for $20 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 2000,
+      "previous_price_cents": 2000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -660,14 +504,14 @@
       "link_type": "source"
     },
     {
-      "id": "3a3b6a9477195106ee93d5a8",
+      "id": "3a0279342dad5e3d9daa8fdf",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Eddie Bauer Men's Renegade Jacket for $42 + free shipping w/ $99",
-      "retailer": "Eddie Bauer",
-      "previous_price_cents": 4200,
-      "current_price_cents": null,
+      "title": "adidas $100 Gift Card for $75 + email delivery",
+      "retailer": "adidas",
+      "previous_price_cents": null,
+      "current_price_cents": 7500,
       "rank": {
         "category": "other",
         "variant": null,
@@ -680,24 +524,24 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Eddie-Bauer-Mens-Renegade-Jacket-for-42-free-shipping-w-99/22501454.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Eddie-Bauer-Mens-Renegade-Jacket-for-42-free-shipping-w-99/22501454.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-100-Gift-Card-for-75-email-delivery/22508587.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-100-Gift-Card-for-75-email-delivery/22508587.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "3b9a370efb69bd958ca87053",
+      "id": "3b2edf56691c6ffcc8b0f7df",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "PetSmart December Reptile Terrarium Sale: Up to 50% off + free same-day delivery w/ $49",
-      "retailer": "PetSmart",
+      "title": "Zavinite 12\" Full Cooling Gel Hybrid Memory Foam Mattress w/ Pocketed Coils for $140 + free shipping",
+      "retailer": "Walmart",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 13999,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -706,20 +550,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Pet-Smart-December-Reptile-Terrarium-Sale-Up-to-50-off-free-same-day-delivery-w-49/22501473.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Pet-Smart-December-Reptile-Terrarium-Sale-Up-to-50-off-free-same-day-delivery-w-49/22501473.html?iref=rss",
+      "url": "https://www.dealnews.com/Zavinite-12-Full-Cooling-Gel-Hybrid-Memory-Foam-Mattress-w-Pocketed-Coils-for-140-free-shipping/22486127.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Zavinite-12-Full-Cooling-Gel-Hybrid-Memory-Foam-Mattress-w-Pocketed-Coils-for-140-free-shipping/22486127.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "3fa2cf0fb7f6c3ee107a59ed",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Taylor Guitar Deals at Guitar Center for $100 to $500 off + free shipping",
       "retailer": "Guitar Center",
-      "previous_price_cents": null,
-      "current_price_cents": 10000,
+      "previous_price_cents": 10000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -740,12 +584,12 @@
     {
       "id": "410379f99262bab267400141",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Hershey's Chocolate Syrup 7.5-lb. Bulk Jug for $8.57 via Sub & Save + free shipping w/ Prime",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 857,
+      "previous_price_cents": 857,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -764,40 +608,14 @@
       "link_type": "source"
     },
     {
-      "id": "44ff8872d1524cc42cb9343d",
+      "id": "417da0cfca959649e4e773e3",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Ray-Ban Sunglasses Deals at Ray-Ban: Up to 50% off + free shipping",
-      "retailer": "Ray-Ban",
+      "title": "adidas Men's or Women's Purechill Slides for $15 + free shipping",
+      "retailer": "adidas",
       "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Ray-Ban-Sunglasses-Deals-at-Ray-Ban-Up-to-50-off-free-shipping/22501465.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Ray-Ban-Sunglasses-Deals-at-Ray-Ban-Up-to-50-off-free-shipping/22501465.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "49d4bcbb48698a06f525cecd",
-      "types": [
-        "removed"
-      ],
-      "title": "Women's Cashmere & Cashmere Blend Deals at Macy's for From $23 + free shipping w/ $39",
-      "retailer": "Macy's",
-      "previous_price_cents": 2300,
-      "current_price_cents": null,
+      "current_price_cents": 1500,
       "rank": {
         "category": "other",
         "variant": null,
@@ -810,72 +628,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Womens-Cashmere-Cashmere-Blend-Deals-at-Macys-for-From-23-free-shipping-w-39/22501471.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Womens-Cashmere-Cashmere-Blend-Deals-at-Macys-for-From-23-free-shipping-w-39/22501471.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "49e84f21e284cd9cd9beb339",
-      "types": [
-        "removed"
-      ],
-      "title": "McAfee+ Ultimate Individual 1-Year Subscription for $140 + digital delivery",
-      "retailer": "McAfee",
-      "previous_price_cents": 14000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Mc-Afee-Ultimate-Individual-1-Year-Subscription-for-140-digital-delivery/22472466.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Mc-Afee-Ultimate-Individual-1-Year-Subscription-for-140-digital-delivery/22472466.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "4a5cea4906fca0b5568501d7",
-      "types": [
-        "removed"
-      ],
-      "title": "Gerber Suspension NXT 15-in-1 Multi-Tool for $30 + free shipping w/ $35",
-      "retailer": "Walmart",
-      "previous_price_cents": 3000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/products/Gerber/Gerber-Suspension-NXT-15-in-1-Multi-Tool/572288.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Gerber/Gerber-Suspension-NXT-15-in-1-Multi-Tool/572288.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-Mens-or-Womens-Purechill-Slides-for-15-free-shipping/22508609.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Mens-or-Womens-Purechill-Slides-for-15-free-shipping/22508609.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "4e3906b0c8111f708db6c730",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Disney Princess Rapunzel Archery Set for $13 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 1300,
+      "previous_price_cents": 1300,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -896,12 +662,12 @@
     {
       "id": "52f24d0dfb3d6a3781f849e7",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "MSI 34\" QD-OLED UWQHD Gaming Monitor for $399 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 39900,
+      "previous_price_cents": 39900,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -920,14 +686,40 @@
       "link_type": "source"
     },
     {
-      "id": "55f51e31fb61f5724a9e42c8",
+      "id": "53223333fbb635a6c1756996",
       "types": [
         "new"
       ],
+      "title": "15.6\" 1080p IPS Triple Portable Monitor for $190 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 19000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/15-6-1080-p-IPS-Triple-Portable-Monitor-for-190-free-shipping/22508565.html?iref=rss",
+      "source_url": "https://www.dealnews.com/15-6-1080-p-IPS-Triple-Portable-Monitor-for-190-free-shipping/22508565.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "55f51e31fb61f5724a9e42c8",
+      "types": [
+        "removed"
+      ],
       "title": "Milwaukee 150-lb. Fold-Up Hand Truck for $38 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 3800,
+      "previous_price_cents": 3800,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -946,14 +738,40 @@
       "link_type": "source"
     },
     {
-      "id": "59059c483e927a22c511dc55",
+      "id": "56635d2cd7dbc68edec54866",
       "types": [
         "new"
       ],
+      "title": "Novilla 3\" Dual Layer Cooling Gel Memory Foam Queen Mattress Topper for $60 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 5998,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Novilla/Novilla-3-Inch-Dual-Layer-Cooling-Gel-Memory-Foam-Queen-Mattress-Topper/572953.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Novilla/Novilla-3-Inch-Dual-Layer-Cooling-Gel-Memory-Foam-Queen-Mattress-Topper/572953.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "59059c483e927a22c511dc55",
+      "types": [
+        "removed"
+      ],
       "title": "Champion Men's Texas Longhorns 1/4 Zip Jacket for $25 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 2500,
+      "previous_price_cents": 2500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -972,18 +790,18 @@
       "link_type": "source"
     },
     {
-      "id": "5c8cd2d82d9783753de40692",
+      "id": "593b66263aa85e0cf5dbe97f",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "EcoFlow Holiday Flash Sale: Up to $2,069 off + free shipping",
-      "retailer": "EcoFlow",
+      "title": "Wavytalk Turblow Pro Hair Dryer w/ Diffuser for $55 + free shipping",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 5521,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -992,20 +810,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Eco-Flow-Holiday-Flash-Sale-Up-to-2-069-off-free-shipping/22501322.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Eco-Flow-Holiday-Flash-Sale-Up-to-2-069-off-free-shipping/22501322.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Wavytalk/Wavytalk-Turblow-Pro-Hair-Dryer-w-Diffuser/573007.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Wavytalk/Wavytalk-Turblow-Pro-Hair-Dryer-w-Diffuser/573007.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "60fd6291a7c2c58741df0554",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Meguiar's Complete Car Care Kit for $25 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 2500,
+      "previous_price_cents": 2500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1026,12 +844,12 @@
     {
       "id": "63880dc3acae29506de29ab4",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Realplay Magna-Snap 22-Piece Magnetic Strategy Game for $11 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 1100,
+      "previous_price_cents": 1100,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1050,14 +868,14 @@
       "link_type": "source"
     },
     {
-      "id": "673ba8aa3fedcf6c5dfdfa82",
+      "id": "63e006d9c9e53a355e8615e4",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "C2G USB-C 9-in-1 Dual Display Docking Station for $50 + free shipping",
-      "retailer": "Lenovo",
-      "previous_price_cents": 5000,
-      "current_price_cents": null,
+      "title": "SeekBox S3 Pro Android 4K Streaming Box for $159 + free shipping to the U.S.",
+      "retailer": "SEEKBOX",
+      "previous_price_cents": null,
+      "current_price_cents": 15900,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1070,20 +888,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/C2-G-USB-C-9-in-1-Dual-Display-Docking-Station-for-50-free-shipping/22501457.html?iref=rss",
-      "source_url": "https://www.dealnews.com/C2-G-USB-C-9-in-1-Dual-Display-Docking-Station-for-50-free-shipping/22501457.html?iref=rss",
+      "url": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "677097f34f8939a31139347e",
+      "id": "64ab88f02bce0ebd62b3b04d",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "PetSmart Christmas Same-Day Delivery & Store Pickup Sale for 15% off $49+ + free same-day delivery w/ $49",
-      "retailer": "PetSmart",
-      "previous_price_cents": 4900,
-      "current_price_cents": null,
+      "title": "Gifts at Amazon for Spend $100, get $20 Amazon Credit + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 10000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1096,18 +914,44 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Pet-Smart-Christmas-Same-Day-Delivery-Store-Pickup-Sale-for-15-off-49-free-same-day-delivery-w-49/22501472.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Pet-Smart-Christmas-Same-Day-Delivery-Store-Pickup-Sale-for-15-off-49-free-same-day-delivery-w-49/22501472.html?iref=rss",
+      "url": "https://www.dealnews.com/Gifts-at-Amazon-for-Spend-100-get-20-Amazon-Credit-free-shipping/22508629.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Gifts-at-Amazon-for-Spend-100-get-20-Amazon-Credit-free-shipping/22508629.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "6cc3daf6ee16a10b26b1bff1",
+      "id": "69484514c706dc91d998417c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Scheels Shoe Sale: Up to 56% off + free shipping w/ $25",
-      "retailer": "Scheels",
+      "title": "Convertible Corduroy Folding Floor Sofa Bed w/ Adjustable Backrest for From $54 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 5400,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Convertible-Corduroy-Folding-Floor-Sofa-Bed-w-Adjustable-Backrest-for-From-54-free-shipping/22489602.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Convertible-Corduroy-Folding-Floor-Sofa-Bed-w-Adjustable-Backrest-for-From-54-free-shipping/22489602.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "6ded89d6a98096433b36b7ac",
+      "types": [
+        "new"
+      ],
+      "title": "adidas Holiday Gifting Deals: Up to 70% off + extra 30% off + Free shipping",
+      "retailer": "adidas",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -1122,20 +966,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Scheels-Shoe-Sale-Up-to-56-off-free-shipping-w-25/22501437.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Scheels-Shoe-Sale-Up-to-56-off-free-shipping-w-25/22501437.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-Holiday-Gifting-Deals-Up-to-70-off-extra-30-off-Free-shipping/22508510.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Holiday-Gifting-Deals-Up-to-70-off-extra-30-off-Free-shipping/22508510.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "70cca77b85e9b9889b20b4c7",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Fitness Gear Utility Bench for $120 + free shipping",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 12000,
+      "previous_price_cents": 12000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1154,9 +998,61 @@
       "link_type": "source"
     },
     {
-      "id": "7576b1c88f8f949ea0a9bea2",
+      "id": "724cfb775f9a386f1a1821a6",
       "types": [
         "new"
+      ],
+      "title": "National Geographic Kids Junior Jumbo Marble Run for $18 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 1800,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/National-Geographic-Kids-Junior-Marble-Run/558308.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/National-Geographic-Kids-Junior-Marble-Run/558308.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7428ad53047fe7f832a77fed",
+      "types": [
+        "new"
+      ],
+      "title": "142\" Large U-Shaped Modular Sofa for $617 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 61749,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Vesgantti/Vesgantti-142-Inch-Large-U-Shaped-Modular-Sofa/573019.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Vesgantti/Vesgantti-142-Inch-Large-U-Shaped-Modular-Sofa/573019.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7576b1c88f8f949ea0a9bea2",
+      "types": [
+        "removed"
       ],
       "title": "Dick's Sporting Goods Cardio Equipment Sale: Up to 57% off + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
@@ -1182,12 +1078,12 @@
     {
       "id": "75d8ebb5851e2b72c0e724d2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Westcott 5\" Kids' Blunt Tip Scissors 12-Count for $6 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 644,
+      "previous_price_cents": 644,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1206,12 +1102,38 @@
       "link_type": "source"
     },
     {
-      "id": "76faf4e4191406c03f79eb18",
+      "id": "7aa10f7583ccf2382d39a792",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "X-SENSE Christmas Sale: Up to 50% off + free shipping w/ $49",
-      "retailer": "X-Sense Innovations Co.",
+      "title": "Kasa Smart Dimmer Switch HS220 for $15 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 1500,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/products/Kasa/Kasa-Smart-Dimmer-Switch-HS220-Single-Pole-Needs-Neutral-Wire-2-4-GHz-Wi-Fi-Light-Switch-Works/218912.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Kasa/Kasa-Smart-Dimmer-Switch-HS220-Single-Pole-Needs-Neutral-Wire-2-4-GHz-Wi-Fi-Light-Switch-Works/218912.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "7c39050b0ffb9a5a73eb4a13",
+      "types": [
+        "new"
+      ],
+      "title": "adidas Holiday Shoe Deals: Up to 70% off + extra 30% off + free shipping",
+      "retailer": "adidas",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -1226,20 +1148,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/X-SENSE-Christmas-Sale-Up-to-50-off-free-shipping-w-49/22501487.html?iref=rss",
-      "source_url": "https://www.dealnews.com/X-SENSE-Christmas-Sale-Up-to-50-off-free-shipping-w-49/22501487.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-Holiday-Shoe-Deals-Up-to-70-off-extra-30-off-free-shipping/22508543.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Holiday-Shoe-Deals-Up-to-70-off-extra-30-off-free-shipping/22508543.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "81919405c550a56302e71fa8",
+      "id": "7efa118d69004f108a7dfff7",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Club Room Men's 100% Cashmere Crewneck Sweater for $50 + free shipping",
-      "retailer": "Macy's",
-      "previous_price_cents": 5000,
-      "current_price_cents": null,
+      "title": "Lee Men's Spencer Sneaker Boots for $25 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 2500,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1252,20 +1174,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Club-Room-Mens-100-Cashmere-Crewneck-Sweater-for-50-free-shipping/22501466.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Club-Room-Mens-100-Cashmere-Crewneck-Sweater-for-50-free-shipping/22501466.html?iref=rss",
+      "url": "https://www.dealnews.com/Lee-Mens-Spencer-Sneaker-Boots-for-25-free-shipping-w-Prime/22508626.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Lee-Mens-Spencer-Sneaker-Boots-for-25-free-shipping-w-Prime/22508626.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "86405b71644aa59d7be4034e",
+      "id": "86511ce29a6dd773649e5858",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Gap Men's Straight Jeans for $39 + free shipping on $50",
-      "retailer": "Gap",
-      "previous_price_cents": 3900,
-      "current_price_cents": null,
+      "title": "Avalon Waterways 7-Night Rhine River Cruise for From $7,802 for 2",
+      "retailer": "Avalon Waterways",
+      "previous_price_cents": null,
+      "current_price_cents": 780200,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1278,20 +1200,46 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Gap-Mens-Straight-Jeans-for-39-free-shipping-on-50/22501360.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Gap-Mens-Straight-Jeans-for-39-free-shipping-on-50/22501360.html?iref=rss",
+      "url": "https://www.dealnews.com/Avalon-Waterways-7-Night-Rhine-River-Cruise-for-From-7-802-for-2/22508349.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Avalon-Waterways-7-Night-Rhine-River-Cruise-for-From-7-802-for-2/22508349.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "887d3d06d08e4a84fdd2752c",
+      "types": [
+        "new"
+      ],
+      "title": "Seesii 40V 16.5\" Brushless Cordless Electric Snow Shovel for $170 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 17000,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Seesii-40-V-16-5-Brushless-Cordless-Electric-Snow-Shovel-for-170-free-shipping/22508491.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Seesii-40-V-16-5-Brushless-Cordless-Electric-Snow-Shovel-for-170-free-shipping/22508491.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "8ca4a9c2d91f4df29435a5ac",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Topteng 3-in-1 Vertical Charcoal BBQ Smoker & Grill for $48 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 4800,
+      "previous_price_cents": 4800,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1312,12 +1260,12 @@
     {
       "id": "8f283ea7d799b6dc331b83c4",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Ecovacs WinBot Window Cleaning Robot w/ Portable Station for $379 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 37900,
+      "previous_price_cents": 37900,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1338,12 +1286,12 @@
     {
       "id": "8f3bfe89ceacbde816d03dbb",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "National Geographic Mega Magic Set for $22 + free shipping w/ Prime",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 2200,
+      "previous_price_cents": 2200,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1364,7 +1312,7 @@
     {
       "id": "8ffcc72cee3562853007cab2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Samsung Bespoke Refrigerator Sale: Up to $1,700 off + shipping varies",
       "retailer": "Samsung",
@@ -1388,12 +1336,38 @@
       "link_type": "source"
     },
     {
-      "id": "9497ff8e7389614b30f7aec3",
+      "id": "96a31b242aed4253d99ca5fc",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "PetSmart December Dog & Cat Toys Sale: Buy 3, Get 1 Free + free same-day delivery w/ $49",
-      "retailer": "PetSmart",
+      "title": "Microsoft Windows 11 Pro Lifetime License for $9 + instant digital delivery",
+      "retailer": "Digitalkeysbox",
+      "previous_price_cents": null,
+      "current_price_cents": 899,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "976501aa2fd458ab4f70f82a",
+      "types": [
+        "new"
+      ],
+      "title": "adidas Kids' Clothing & Shoes Holiday Gifting Sale: Up to 60% off + extra 30% off + Free shipping",
+      "retailer": "adidas",
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
@@ -1408,20 +1382,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Pet-Smart-December-Dog-Cat-Toys-Sale-Buy-3-Get-1-Free-free-same-day-delivery-w-49/22501478.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Pet-Smart-December-Dog-Cat-Toys-Sale-Buy-3-Get-1-Free-free-same-day-delivery-w-49/22501478.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-Kids-Clothing-Shoes-Holiday-Gifting-Sale-Up-to-60-off-extra-30-off-Free-shipping/22508566.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Kids-Clothing-Shoes-Holiday-Gifting-Sale-Up-to-60-off-extra-30-off-Free-shipping/22508566.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "96be60a1c60852bfa13c9950",
+      "id": "9db61853313b93a1b0fa3636",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Yamaha FX335C Dreadnought Acoustic-Electric Guitar for $260 + free shipping",
-      "retailer": "Guitar Center",
-      "previous_price_cents": 26000,
-      "current_price_cents": null,
+      "title": "Maywish 118\" Modular U-Shape Sectional Sofa for $663 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 66299,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1434,46 +1408,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/Yamaha/Yamaha-FX335-C-Dreadnought-Acoustic-Electric-Guitar/572277.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/Yamaha/Yamaha-FX335-C-Dreadnought-Acoustic-Electric-Guitar/572277.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "97ffadd9d09330bb13a65346",
-      "types": [
-        "removed"
-      ],
-      "title": "World Tech Toys FIFA World Cup Tabletop Foosball Game for $24 + free shipping w/ $39",
-      "retailer": "Macy's",
-      "previous_price_cents": 2400,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/World-Tech-Toys-FIFA-World-Cup-Tabletop-Foosball-Game-for-24-free-shipping-w-39/22501492.html?iref=rss",
-      "source_url": "https://www.dealnews.com/World-Tech-Toys-FIFA-World-Cup-Tabletop-Foosball-Game-for-24-free-shipping-w-39/22501492.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Maywish/Maywish-117-7-inch-Modular-U-Shape-Sectional-Sofa/572952.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Maywish/Maywish-117-7-inch-Modular-U-Shape-Sectional-Sofa/572952.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "9e90330905e07e10ef9007a0",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Disney Men's Graphic Button-Up Shirt for $7 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 651,
+      "previous_price_cents": 651,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1492,40 +1440,14 @@
       "link_type": "source"
     },
     {
-      "id": "a39a0cf775b5dbceb9208197",
+      "id": "a083b2571c278345a18f20cc",
       "types": [
         "new"
       ],
-      "title": "Stop Overpaying on Your Cellphone, Internet, & Cable Bills: Same provider. Same plan. Just pay less. + free shipping",
-      "retailer": "WisePal",
+      "title": "Avalon Waterways 7-Night Danube River Cruise for From $7,602 for 2",
+      "retailer": "Avalon Waterways",
       "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Stop-Overpaying-on-Your-Cellphone-Internet-Cable-Bills-Same-provider-Same-plan-Just-pay-less-free-shipping/22505462.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Stop-Overpaying-on-Your-Cellphone-Internet-Cable-Bills-Same-provider-Same-plan-Just-pay-less-free-shipping/22505462.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a7240936d1fd3d4703bf1a2d",
-      "types": [
-        "removed"
-      ],
-      "title": "Cigar Page Prime Time 10-Cigar Sampler for $23 + free shipping",
-      "retailer": "Cigar Page",
-      "previous_price_cents": 2300,
-      "current_price_cents": null,
+      "current_price_cents": 760200,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1538,72 +1460,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Cigar-Page-Prime-Time-10-Cigar-Sampler-for-23-free-shipping/22500825.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Cigar-Page-Prime-Time-10-Cigar-Sampler-for-23-free-shipping/22500825.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a9da43e01f794eea0606498a",
-      "types": [
-        "removed"
-      ],
-      "title": "Stocking Stuffers at Chewy for Under $10 + free shipping w/ $49",
-      "retailer": "Chewy",
-      "previous_price_cents": 1000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Stocking-Stuffers-at-Chewy-for-Under-10-free-shipping-w-49/22501338.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Stocking-Stuffers-at-Chewy-for-Under-10-free-shipping-w-49/22501338.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "ac6ce91281734da79e41b9ff",
-      "types": [
-        "removed"
-      ],
-      "title": "Amazon Essentials Men's Modern Oversized-Fit Cotton Button-Down Oxford Shirt for From $2.85 + free shipping w/ Prime",
-      "retailer": "Amazon",
-      "previous_price_cents": 285,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Amazon-Essentials-Mens-Modern-Oversized-Fit-Cotton-Button-Down-Oxford-Shirt-for-From-2-85-free-shipping-w-Prime/22501497.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Amazon-Essentials-Mens-Modern-Oversized-Fit-Cotton-Button-Down-Oxford-Shirt-for-From-2-85-free-shipping-w-Prime/22501497.html?iref=rss",
+      "url": "https://www.dealnews.com/Avalon-Waterways-7-Night-Danube-River-Cruise-for-From-7-602-for-2/22508374.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Avalon-Waterways-7-Night-Danube-River-Cruise-for-From-7-602-for-2/22508374.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "ae69b67ac7790bcbe218e04d",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Hyper Tough 6-Outlet Indoor Power Strip 2-Pack for $9 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 894,
+      "previous_price_cents": 894,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1622,14 +1492,14 @@
       "link_type": "source"
     },
     {
-      "id": "b5c946a4c09cbb00a6c9ffbb",
+      "id": "af709657966039492efd1f6a",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Brach's 5-oz. Soft Peppermint Sticks 2-Pack for $4 + free shipping w/ $49",
-      "retailer": "Candy In Bulk",
-      "previous_price_cents": 449,
-      "current_price_cents": null,
+      "title": "6-Foot Artificial Olive Tree for $56 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 5624,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1642,20 +1512,46 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Brachs-5-oz-Soft-Peppermint-Sticks-2-Pack-for-4-free-shipping-w-49/22501382.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Brachs-5-oz-Soft-Peppermint-Sticks-2-Pack-for-4-free-shipping-w-49/22501382.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Heyulin/Heyulin-Artificial-Olive-Tree/563687.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Heyulin/Heyulin-Artificial-Olive-Tree/563687.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b100542cfdc8230891463144",
+      "types": [
+        "new"
+      ],
+      "title": "adidas Holiday Gifting Deals: Up to 70% off + extra 30% off + Free shipping",
+      "retailer": "adidas",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/adidas-Holiday-Gifting-Deals-Up-to-70-off-extra-30-off-Free-shipping/22508625.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Holiday-Gifting-Deals-Up-to-70-off-extra-30-off-Free-shipping/22508625.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "b8a5d3de0057c6218f6c6fc5",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Pyle Portable Electric Guitar Amplifier w/ 5\" Speaker for $29 + free shipping",
       "retailer": "Amazon",
-      "previous_price_cents": null,
-      "current_price_cents": 2900,
+      "previous_price_cents": 2900,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1676,12 +1572,12 @@
     {
       "id": "b8c14f59e7c4bbd618547124",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Champion Men's Texas Tech Red Raiders T-Shirt for $22 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 2200,
+      "previous_price_cents": 2200,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1700,14 +1596,14 @@
       "link_type": "source"
     },
     {
-      "id": "b925a07d0a27eff990e396aa",
+      "id": "b8dfa900c2a0111c5d10a129",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Joseph Abboud Men's Modern Fit Luxe Cotton Polo for 2 for $20 + free shipping",
-      "retailer": "Men's Wearhouse",
-      "previous_price_cents": 2000,
-      "current_price_cents": null,
+      "title": "Baseus BC2s Clip-On Wireless Earbuds for $29 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 2899,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1720,20 +1616,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Joseph-Abboud-Mens-Modern-Fit-Luxe-Cotton-Polo-for-2-for-20-free-shipping/22501446.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Joseph-Abboud-Mens-Modern-Fit-Luxe-Cotton-Polo-for-2-for-20-free-shipping/22501446.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Baseus/Baseus-BC2-s-Clip-On-Wireless-Earbuds/573020.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Baseus/Baseus-BC2-s-Clip-On-Wireless-Earbuds/573020.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "bbf3eb109a2677c0f1c7096e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Callaway 2026 Supersoft 12-Day Advent Calendar Golf Balls for $33 in cart + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 3300,
+      "previous_price_cents": 3300,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1752,40 +1648,14 @@
       "link_type": "source"
     },
     {
-      "id": "bc1dde6aed492356eebf386d",
+      "id": "be59ad28a313ec9419160a5c",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "NordVPN VPN Service Subscription: 78% off + digital delivery",
-      "retailer": "NordVPN",
+      "title": "Mini 1/64 Scale Remote Controlled Engineering Vehicle for $23 + free shipping",
+      "retailer": "Banggood",
       "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Nord-VPN-VPN-Service-Subscription-78-off-digital-delivery/22501430.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Nord-VPN-VPN-Service-Subscription-78-off-digital-delivery/22501430.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "bd1b0bee3c991655078c9bc6",
-      "types": [
-        "removed"
-      ],
-      "title": "HP OmniBook 3 Core 5 16\" Laptop for $430 + free shipping",
-      "retailer": "HP",
-      "previous_price_cents": 43000,
-      "current_price_cents": null,
+      "current_price_cents": 2339,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1798,20 +1668,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/products/HP/HP-Omni-Book-3-Core-5-16-Laptop/538548.html?iref=rss",
-      "source_url": "https://www.dealnews.com/products/HP/HP-Omni-Book-3-Core-5-16-Laptop/538548.html?iref=rss",
+      "url": "https://www.dealnews.com/Mini-1-64-Scale-Remote-Controlled-Engineering-Vehicle-for-23-free-shipping/22508584.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Mini-1-64-Scale-Remote-Controlled-Engineering-Vehicle-for-23-free-shipping/22508584.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "bea8e405cbe52ead041a66c0",
+      "id": "bec52fa3e65df1428aab6956",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Capital One Spark Cash Plus for Earn $2,000 cash back",
-      "retailer": "MileValue",
-      "previous_price_cents": 200000,
-      "current_price_cents": null,
+      "title": "Ritz Fresh Stacks Crackers 3-Flavor Variety Pack for $2.39 via Sub. & Save + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 239,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1824,20 +1694,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Capital-One-Spark-Cash-Plus-for-Earn-2-000-cash-back/22154909.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Capital-One-Spark-Cash-Plus-for-Earn-2-000-cash-back/22154909.html?iref=rss",
+      "url": "https://www.dealnews.com/Ritz-Fresh-Stacks-Crackers-3-Flavor-Variety-Pack-for-2-39-via-Sub-Save-free-shipping-w-Prime/22508665.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Ritz-Fresh-Stacks-Crackers-3-Flavor-Variety-Pack-for-2-39-via-Sub-Save-free-shipping-w-Prime/22508665.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "bef738c354072f11b5e73914",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "PowerXL Grind & Go Plus for $35 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 3500,
+      "previous_price_cents": 3500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1856,40 +1726,14 @@
       "link_type": "source"
     },
     {
-      "id": "befb89760999660c124cb50e",
+      "id": "bfd0ef8b446b055dec2239b7",
       "types": [
         "removed"
       ],
-      "title": "Scheels Fan Shop Sale: Up to 50% off + free shipping w/ $25",
-      "retailer": "Scheels",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Scheels-Fan-Shop-Sale-Up-to-50-off-free-shipping-w-25/22501436.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Scheels-Fan-Shop-Sale-Up-to-50-off-free-shipping-w-25/22501436.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "bfd0ef8b446b055dec2239b7",
-      "types": [
-        "new"
-      ],
       "title": "Vecukty 1:10 Giant Wheel RC Monster Truck for $30 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 3000,
+      "previous_price_cents": 3000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1910,12 +1754,12 @@
     {
       "id": "c0fcefeecc0448aff9e51198",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Evans EC2S 3-Piece Tom Pack Drumheads for $52 + free shipping",
       "retailer": "Sweetwater",
-      "previous_price_cents": null,
-      "current_price_cents": 5200,
+      "previous_price_cents": 5200,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1934,14 +1778,40 @@
       "link_type": "source"
     },
     {
+      "id": "c12ff044d90e64353d0c9195",
+      "types": [
+        "removed"
+      ],
+      "title": "Vortex Optics Crossfire HD 1400 Laser Rangefinder for $170 + free shipping",
+      "retailer": "Sportsman's Warehouse",
+      "previous_price_cents": 17000,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Vortex-Optics-Crossfire-HD-1400-Laser-Rangefinder-for-170-free-shipping/22489074.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Vortex-Optics-Crossfire-HD-1400-Laser-Rangefinder-for-170-free-shipping/22489074.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "c4bf8dcc4ae2b38055615607",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Solo Stove Mesa XL Tabletop Fire Pit for $85 + free shipping",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 8500,
+      "previous_price_cents": 8500,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1962,12 +1832,12 @@
     {
       "id": "c5b723a51c107dc927671634",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "onn 49\" Dual FHD Curved Gaming Monitor for $349 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 34900,
+      "previous_price_cents": 34900,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -1988,12 +1858,12 @@
     {
       "id": "c65658a579da4bb0318156c1",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Antigua Men's Boise State Broncos Tribute 1/4-Zip Pullover for $67 + free shipping",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 6700,
+      "previous_price_cents": 6700,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2014,7 +1884,7 @@
     {
       "id": "c6a8203e66bcb113560d8e3b",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "WeShare Health Nonprofit Healthcare Sharing Membership: Up to 60% less + Apply Free ($149 Savings)",
       "retailer": "WeShare Health",
@@ -2038,40 +1908,14 @@
       "link_type": "source"
     },
     {
-      "id": "c7165943767d1796cec3a383",
+      "id": "c7fe5344b42be272d672cb54",
       "types": [
         "removed"
       ],
-      "title": "Fanatics Men's Milwaukee Brewers 2026 World Series Champions Locker Room Authentic T-Shirt for $28 + free shipping",
-      "retailer": "Scheels",
-      "previous_price_cents": 2800,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Fanatics-Mens-Milwaukee-Brewers-2026-World-Series-Champions-Locker-Room-Authentic-T-Shirt-for-28-free-shipping/22501445.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Fanatics-Mens-Milwaukee-Brewers-2026-World-Series-Champions-Locker-Room-Authentic-T-Shirt-for-28-free-shipping/22501445.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c7fe5344b42be272d672cb54",
-      "types": [
-        "new"
-      ],
       "title": "FitVille Men's HiberCore V1 Water-Resistant Winter Boots for $30 + free shipping",
       "retailer": "FitVille",
-      "previous_price_cents": null,
-      "current_price_cents": 3000,
+      "previous_price_cents": 3000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2092,12 +1936,12 @@
     {
       "id": "c9e6ed655ab4b1087ef13e99",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Samsung Galaxy Watch Ultra2 LTE Smartwatch for $430 + shipping varies",
       "retailer": "Samsung",
-      "previous_price_cents": null,
-      "current_price_cents": 43000,
+      "previous_price_cents": 43000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2116,14 +1960,14 @@
       "link_type": "source"
     },
     {
-      "id": "cf0c2e0a9edfa7102fe26c4d",
+      "id": "ca0461a651ee058dcdb5a9fc",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Awearness Kenneth Cole Men's Slim Fit Plaid Dress Shirt for 2 for $20 + free shipping",
-      "retailer": "Men's Wearhouse",
-      "previous_price_cents": 2000,
-      "current_price_cents": null,
+      "title": "Garvee Heated Throw Blanket w/ Foot Pockets for $46 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 4600,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2136,20 +1980,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Awearness-Kenneth-Cole-Mens-Slim-Fit-Plaid-Dress-Shirt-for-2-for-20-free-shipping/22501435.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Awearness-Kenneth-Cole-Mens-Slim-Fit-Plaid-Dress-Shirt-for-2-for-20-free-shipping/22501435.html?iref=rss",
+      "url": "https://www.dealnews.com/Garvee-Heated-Throw-Blanket-w-Foot-Pockets-for-46-free-shipping/22508542.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Garvee-Heated-Throw-Blanket-w-Foot-Pockets-for-46-free-shipping/22508542.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "d023228729728716a6397f44",
+      "id": "d26ba1cd08ccc05f3c6eb3f6",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Frisco Christmas Fragile Box Hide & Seek Puzzle Plush Squeaky Dog Toy for $7.50 + free shipping w/ $49",
-      "retailer": "Chewy",
-      "previous_price_cents": 750,
-      "current_price_cents": null,
+      "title": "Athletic Works Men's Crew Socks 12-Pack for $10 + pickup",
+      "retailer": "Walmart",
+      "previous_price_cents": null,
+      "current_price_cents": 1000,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2162,46 +2006,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Frisco-Christmas-Fragile-Box-Hide-Seek-Puzzle-Plush-Squeaky-Dog-Toy-for-7-50-free-shipping-w-49/22501359.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Frisco-Christmas-Fragile-Box-Hide-Seek-Puzzle-Plush-Squeaky-Dog-Toy-for-7-50-free-shipping-w-49/22501359.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d657a65fc295d6aaa44adf1d",
-      "types": [
-        "removed"
-      ],
-      "title": "Lenovo Legion M410 Wireless RGB Gaming Mouse for $30 + free shipping",
-      "retailer": "Lenovo",
-      "previous_price_cents": 3000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Lenovo-Legion-M410-Wireless-RGB-Gaming-Mouse-for-30-free-shipping/22501459.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Lenovo-Legion-M410-Wireless-RGB-Gaming-Mouse-for-30-free-shipping/22501459.html?iref=rss",
+      "url": "https://www.dealnews.com/Athletic-Works-Mens-Crew-Socks-12-Pack-for-10-pickup/22508585.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Athletic-Works-Mens-Crew-Socks-12-Pack-for-10-pickup/22508585.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "d9ea5dee39a56647bed55f6c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Lifetime 44\" Portable Steel-Framed Shatterproof Basketball Hoop for $280 + free shipping",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 28000,
+      "previous_price_cents": 28000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2220,18 +2038,18 @@
       "link_type": "source"
     },
     {
-      "id": "db31d45589b6b210728326b9",
+      "id": "de655eb9d1ecdac37620e878",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "New Year's Eve Men's Outfit Sale at Nordstrom Rack: Up to 87% off + free shipping w/ $89",
-      "retailer": "Nordstrom Rack",
+      "title": "Kitsch Castor Oil Shampoo Bar for $8 w/ Sub & Save + free shipping w/ Prime",
+      "retailer": "Amazon",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 800,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -2240,24 +2058,24 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/New-Years-Eve-Mens-Outfit-Sale-at-Nordstrom-Rack-Up-to-87-off-free-shipping-w-89/22501399.html?iref=rss",
-      "source_url": "https://www.dealnews.com/New-Years-Eve-Mens-Outfit-Sale-at-Nordstrom-Rack-Up-to-87-off-free-shipping-w-89/22501399.html?iref=rss",
+      "url": "https://www.dealnews.com/Kitsch-Castor-Oil-Shampoo-Bar-for-8-w-Sub-Save-free-shipping-w-Prime/22508528.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Kitsch-Castor-Oil-Shampoo-Bar-for-8-w-Sub-Save-free-shipping-w-Prime/22508528.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "e05fa0d9d33a57ac620b4667",
+      "id": "df67fac1b0cbf2c6d23c0c60",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Gap Big Gift Event Sale: 50% off + free shipping w/ $50",
-      "retailer": "Gap",
+      "title": "adidas Men's Shoes Holiday Gifting Deals for From $13, sneakers from $21 + free shipping",
+      "retailer": "adidas",
       "previous_price_cents": null,
-      "current_price_cents": null,
+      "current_price_cents": 1300,
       "rank": {
         "category": "other",
         "variant": null,
-        "status": "price_unavailable",
+        "status": "watch",
         "score": 0,
         "max_usd": null,
         "preferred_usd": null,
@@ -2266,20 +2084,20 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Gap-Big-Gift-Event-Sale-50-off-free-shipping-w-50/22501339.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Gap-Big-Gift-Event-Sale-50-off-free-shipping-w-50/22501339.html?iref=rss",
+      "url": "https://www.dealnews.com/adidas-Mens-Shoes-Holiday-Gifting-Deals-for-From-13-sneakers-from-21-free-shipping/22508544.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Mens-Shoes-Holiday-Gifting-Deals-for-From-13-sneakers-from-21-free-shipping/22508544.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "e097937909fca5bb7a0c1a47",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Domino's Mix & Match Pizza Deals for Any Two for $6.99 each",
       "retailer": "Domino's",
-      "previous_price_cents": null,
-      "current_price_cents": 699,
+      "previous_price_cents": 699,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2300,12 +2118,12 @@
     {
       "id": "e1da3ef6e800de48023cacef",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Colosseum Men's Indiana Hoosiers Hoodie for $30 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 3000,
+      "previous_price_cents": 3000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2324,9 +2142,35 @@
       "link_type": "source"
     },
     {
-      "id": "e533df6e47625032fa837d9a",
+      "id": "e30dde02408b8dbef037e45e",
       "types": [
         "new"
+      ],
+      "title": "Amazon Haul-iday Gifts Sale for Deals from $1.28 + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 128,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Amazon-Haul-iday-Gifts-Sale-for-Deals-from-1-28-free-shipping-w-Prime/22508489.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Amazon-Haul-iday-Gifts-Sale-for-Deals-from-1-28-free-shipping-w-Prime/22508489.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "e533df6e47625032fa837d9a",
+      "types": [
+        "removed"
       ],
       "title": "Fan Shop Flash Sale at Dick's Sporting Goods: Up to 84% off + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
@@ -2350,40 +2194,14 @@
       "link_type": "source"
     },
     {
-      "id": "e72215417faba11379b74a4a",
+      "id": "e7e6dac25af0ffb9161c1174",
       "types": [
         "removed"
       ],
-      "title": "Warm Audio Foxy Tone Box Octave Fuzz Pedal for $99 + free shipping",
-      "retailer": "Sweetwater",
-      "previous_price_cents": 9900,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Warm-Audio-Foxy-Tone-Box-Octave-Fuzz-Pedal-for-99-free-shipping/22501414.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Warm-Audio-Foxy-Tone-Box-Octave-Fuzz-Pedal-for-99-free-shipping/22501414.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e7e6dac25af0ffb9161c1174",
-      "types": [
-        "new"
-      ],
       "title": "Lenovo LOQ Ryzen 7 250 15.3\" Laptop w/ RTX 5060 for $1,150 + free shipping",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 115000,
+      "previous_price_cents": 115000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2402,40 +2220,14 @@
       "link_type": "source"
     },
     {
-      "id": "e7f864b8612b0cc1c466fe94",
+      "id": "e7fd91a9281ff14142d41c2f",
       "types": [
         "removed"
       ],
-      "title": "Sterling by Music Man SUB Series Cutlass CT30 HSS Electric Guitar for $250 + free shipping",
-      "retailer": "Musician's Friend",
-      "previous_price_cents": 25000,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.dealnews.com/Sterling-by-Music-Man-SUB-Series-Cutlass-CT30-HSS-Electric-Guitar-for-250-free-shipping/22501398.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Sterling-by-Music-Man-SUB-Series-Cutlass-CT30-HSS-Electric-Guitar-for-250-free-shipping/22501398.html?iref=rss",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e7fd91a9281ff14142d41c2f",
-      "types": [
-        "new"
-      ],
       "title": "Champion Men's Georgia Bulldogs Pullover Hoodie for $30 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 3000,
+      "previous_price_cents": 3000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2456,12 +2248,12 @@
     {
       "id": "ee0cbe65e9a251f9cc08222a",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Adventure Force EZ Crossbow Foam Dart Blaster for $9 + free shipping w/ $35",
       "retailer": "Walmart",
-      "previous_price_cents": null,
-      "current_price_cents": 894,
+      "previous_price_cents": 894,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2480,14 +2272,40 @@
       "link_type": "source"
     },
     {
-      "id": "f460c1a0c3d836cf6b6cf704",
+      "id": "ee2f8d59c82dd15d2be0756f",
       "types": [
         "new"
       ],
-      "title": "Microsoft Office Standard 2024 Lifetime License for Mac for $13 + instant email delivery",
-      "retailer": "Digitalkeysbox",
+      "title": "adidas Women's Clothes & Shoes Holiday Gifting Sale: Up to 70% off + extra 30% off + Free shipping",
+      "retailer": "adidas",
       "previous_price_cents": null,
-      "current_price_cents": 1300,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/adidas-Womens-Clothes-Shoes-Holiday-Gifting-Sale-Up-to-70-off-extra-30-off-Free-shipping/22508563.html?iref=rss",
+      "source_url": "https://www.dealnews.com/adidas-Womens-Clothes-Shoes-Holiday-Gifting-Sale-Up-to-70-off-extra-30-off-Free-shipping/22508563.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f140200be2692a964fb4ba3a",
+      "types": [
+        "new"
+      ],
+      "title": "Jaszdot 32\" Touch Screen Kiosk for $769 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 76945,
       "rank": {
         "category": "other",
         "variant": null,
@@ -2500,20 +2318,72 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss",
-      "source_url": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss",
+      "url": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f21ca3d94433693b0705bb34",
+      "types": [
+        "new"
+      ],
+      "title": "Cordless Brushless Leaf Blower w/ 2 Batteries & Charger for $72 + free shipping",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": 7200,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Cordless-Brushless-Leaf-Blower-w-2-Batteries-Charger-for-72-free-shipping/22508627.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Cordless-Brushless-Leaf-Blower-w-2-Batteries-Charger-for-72-free-shipping/22508627.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f2c2183c45d4cfa46723334b",
+      "types": [
+        "new"
+      ],
+      "title": "Amazon Lightning Daily Deals: Up to 90% off + free shipping w/ Prime",
+      "retailer": "Amazon",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dealnews.com/Amazon-Lightning-Daily-Deals-Up-to-90-off-free-shipping-w-Prime/22508511.html?iref=rss",
+      "source_url": "https://www.dealnews.com/Amazon-Lightning-Daily-Deals-Up-to-90-off-free-shipping-w-Prime/22508511.html?iref=rss",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "fa549a852146302383dbaaee",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Colosseum Men's Iowa Hawkeyes Hoodie for $30 + free shipping w/ $49",
       "retailer": "Dick's Sporting Goods",
-      "previous_price_cents": null,
-      "current_price_cents": 3000,
+      "previous_price_cents": 3000,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
