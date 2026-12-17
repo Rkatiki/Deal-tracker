@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-17T06:41:10.104762+00:00",
+  "retrieved_at": "2026-12-17T13:50:03.770616+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -9,5 +9,58 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "0d9aa29b7ca1cea614639a72",
+      "types": [
+        "new"
+      ],
+      "title": "Get GPT, Claude, Gemini, and Grok in one place for $27.99 for life",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3313899/get-gpt-claude-gemini-and-grok-in-one-place-for-27-99-for-life.html",
+      "source_url": "https://www.pcworld.com/article/3313899/get-gpt-claude-gemini-and-grok-in-one-place-for-27-99-for-life.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1a5fcf463c8408f3efa209db",
+      "types": [
+        "removed"
+      ],
+      "title": "Hostinger Coupons and Discounts: How to Save on Your Hosting Plan",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3314189/hostinger-coupons-and-discounts-how-to-save-on-your-hosting-plan.html",
+      "source_url": "https://www.pcworld.com/article/3314189/hostinger-coupons-and-discounts-how-to-save-on-your-hosting-plan.html",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
