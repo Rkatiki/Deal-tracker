@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-17T13:50:03.770616+00:00",
+  "retrieved_at": "2026-12-17T19:24:11.735879+00:00",
   "source": {
     "id": "windows-central",
     "name": "Windows Central",
@@ -9,5 +9,84 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "09d8f67e94860c24f5a241ce",
+      "types": [
+        "removed"
+      ],
+      "title": "It's an Xmas miracle this 16GB RAM laptop for work is now under $900, just for day",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/hardware/laptops/its-a-christmas-miracle-that-this-dell-laptop-with-the-latest-amd-apu-is-now-under-usd900-but-its-here-for-one-day-only",
+      "source_url": "https://www.windowscentral.com/hardware/laptops/its-a-christmas-miracle-that-this-dell-laptop-with-the-latest-amd-apu-is-now-under-usd900-but-its-here-for-one-day-only",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "5b5fcf667f538e2d7b7b8a86",
+      "types": [
+        "new"
+      ],
+      "title": "Gift your friends $100 Xbox Store credit and Game Pass Essential with this gift card",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/gaming/xbox/take-advantage-of-the-xbox-countdown-sale-while-netting-with-this-usd100-xbox-gift-card-thatll-save-you-usd15",
+      "source_url": "https://www.windowscentral.com/gaming/xbox/take-advantage-of-the-xbox-countdown-sale-while-netting-with-this-usd100-xbox-gift-card-thatll-save-you-usd15",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "cf8668f01f5ef5a7e7a49ac8",
+      "types": [
+        "new"
+      ],
+      "title": "Dell's Holiday deals are live: Save up to 49% on a range of Windows 11 laptops",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/hardware/dell/dell-us-holiday-sale-2026",
+      "source_url": "https://www.windowscentral.com/hardware/dell/dell-us-holiday-sale-2026",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
