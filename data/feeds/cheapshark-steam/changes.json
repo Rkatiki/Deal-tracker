@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-16T23:15:30.958533+00:00",
+  "retrieved_at": "2026-12-17T06:41:10.104762+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -11,14 +11,40 @@
   "baseline": false,
   "events": [
     {
-      "id": "05c4af5f6a05f5c6e0cbfa93",
+      "id": "02b4c6deb2f323ddb41e9a93",
       "types": [
         "new"
       ],
-      "title": "SPACECOM",
+      "title": "IL-2 Sturmovik: Battle of Stalingrad",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 139,
+      "current_price_cents": 749,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/307960/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=GXIok7l%2Ff0tOa%2B5%2B1yuXW8wu5Gd%2FJfzfgAc3fCjBSm4%3D",
+      "retailer_url": "https://store.steampowered.com/app/307960/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "05c4af5f6a05f5c6e0cbfa93",
+      "types": [
+        "removed"
+      ],
+      "title": "SPACECOM",
+      "retailer": "Steam",
+      "previous_price_cents": 139,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -39,12 +65,12 @@
     {
       "id": "4d10e291d794ebfa303aead2",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Helheim Hassle",
       "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 119,
+      "previous_price_cents": 119,
+      "current_price_cents": null,
       "rank": {
         "category": "other",
         "variant": null,
@@ -63,40 +89,14 @@
       "link_type": "retailer"
     },
     {
-      "id": "521e0cdb67ba4931fbc98ed9",
-      "types": [
-        "removed"
-      ],
-      "title": "Joe Danger 2: The Movie",
-      "retailer": "Steam",
-      "previous_price_cents": 149,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/242110/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=iDT6jPYn7qH4gC%2FYq%2BLd8m5YqFiSnGBoN0o3uELzVnA%3D",
-      "retailer_url": "https://store.steampowered.com/app/242110/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "6074b1604aad4816b6b38a18",
+      "id": "7e85a796aa56bf47c894808e",
       "types": [
         "new"
       ],
-      "title": "Last Floor",
+      "title": "Hoodies Squad: Alcoholypse",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 860,
+      "current_price_cents": 1274,
       "rank": {
         "category": "other",
         "variant": null,
@@ -109,61 +109,9 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/1251300/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=HmwIPg95NvLC2LG690VvCoyIxryZml%2FBlFOqiledU2k%3D",
-      "retailer_url": "https://store.steampowered.com/app/1251300/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "7f3b1f59949336d50cc7b2c0",
-      "types": [
-        "removed"
-      ],
-      "title": "Ad Infinitum",
-      "retailer": "Steam",
-      "previous_price_cents": 249,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1234430/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=UOpuw3u1%2FomHITCq57PZQ2eBjiTO%2B76tUgUOwsWnjHQ%3D",
-      "retailer_url": "https://store.steampowered.com/app/1234430/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ef8baf76eff39b8e5cdf35ea",
-      "types": [
-        "removed"
-      ],
-      "title": "The Last Campfire",
-      "retailer": "Steam",
-      "previous_price_cents": 149,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/990630/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=zuntj1DasObDdfuFNldS4TeW0RAR%2BpeRN94RorhGLdg%3D",
-      "retailer_url": "https://store.steampowered.com/app/990630/",
+      "url": "https://store.steampowered.com/app/2845310/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D",
+      "retailer_url": "https://store.steampowered.com/app/2845310/",
       "link_type": "retailer"
     }
   ]
