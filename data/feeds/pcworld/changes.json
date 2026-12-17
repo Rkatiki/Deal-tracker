@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-17T19:24:11.735879+00:00",
+  "retrieved_at": "2026-12-17T23:56:15.713579+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -9,58 +9,5 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "4b6267ad17596fb582148c85",
-      "types": [
-        "removed"
-      ],
-      "title": "Buy the tax software you’ll need anyway, and pay $39.99 for H&R Block",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3309224/buy-the-tax-software-youll-need-anyway-and-pay-39-99-for-hr-block.html",
-      "source_url": "https://www.pcworld.com/article/3309224/buy-the-tax-software-youll-need-anyway-and-pay-39-99-for-hr-block.html",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "aeff0bc4b00b22b450b2e0ee",
-      "types": [
-        "new"
-      ],
-      "title": "Last-minute Xmas splurge: Lenovo’s OLED RTX 5060 laptop is $500 off",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.pcworld.com/article/3316203/last-minute-xmas-splurge-lenovos-oled-rtx-5060-laptop-is-500-off.html",
-      "source_url": "https://www.pcworld.com/article/3316203/last-minute-xmas-splurge-lenovos-oled-rtx-5060-laptop-is-500-off.html",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }

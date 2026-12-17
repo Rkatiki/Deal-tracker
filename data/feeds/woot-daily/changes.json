@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-17T19:24:11.735879+00:00",
+  "retrieved_at": "2026-12-17T23:56:15.713579+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,58 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "3fca98e6bc9727228c49e618",
+      "types": [
+        "removed"
+      ],
+      "title": "The North Face Recon Backpack, Gardenia",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/the-north-face-recon-backpack-gardenia",
+      "source_url": "https://forums.woot.com/t/the-north-face-recon-backpack-gardenia/2714662",
+      "retailer_url": "https://www.woot.com/offers/the-north-face-recon-backpack-gardenia",
+      "link_type": "retailer"
+    },
+    {
+      "id": "eeda06a5017637b27b6e2d93",
+      "types": [
+        "new"
+      ],
+      "title": "SNOCOD 15-Pack Vacuum Storage Bags w/ Electric Pump",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/snocod-15-pack-vacuum-storage-bags-w-electric-pump",
+      "source_url": "https://forums.woot.com/t/snocod-15-pack-vacuum-storage-bags-w-electric-pump/2751193",
+      "retailer_url": "https://www.woot.com/offers/snocod-15-pack-vacuum-storage-bags-w-electric-pump",
+      "link_type": "retailer"
+    }
+  ]
 }
