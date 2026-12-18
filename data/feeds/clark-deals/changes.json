@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T19:18:51.857925+00:00",
+  "retrieved_at": "2026-12-18T23:55:58.971826+00:00",
   "source": {
     "id": "clark-deals",
     "name": "Clark Deals",
@@ -10,35 +10,35 @@
   "baseline": false,
   "events": [
     {
-      "id": "01e90e34378f59cd7f646c64",
+      "id": "036873692f66d8260f56cfcd",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "The best deals at Amazon available now",
+      "title": "The best deals on TVs available now!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
-        "category": "other",
+        "category": "tv",
         "variant": null,
         "status": "price_unavailable",
         "score": 0,
-        "max_usd": null,
+        "max_usd": 500,
         "preferred_usd": null,
         "within_budget": null,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/great-deals-at-amazon/",
-      "source_url": "https://clarkdeals.com/home-kitchen/great-deals-at-amazon/",
+      "url": "https://clarkdeals.com/best-deals/great-deals-on-tvs/",
+      "source_url": "https://clarkdeals.com/best-deals/great-deals-on-tvs/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "03ace328900cb44d2a7d9426",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Take up to 30% off air circulation, water filtration and mini splits",
       "retailer": null,
@@ -62,11 +62,11 @@
       "link_type": "source"
     },
     {
-      "id": "06c176af0d940caaea6ddf13",
+      "id": "06cb595af4dae0b94a22b674",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Stanley 40-ounce Quencher ProTour tumblers for $25",
+      "title": "Etenwolf T300 digital tire pressure gauge for $8",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -82,41 +82,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/sporting-goods/stanley-40-ounce-quencher-protour-tumbler/",
-      "source_url": "https://clarkdeals.com/sporting-goods/stanley-40-ounce-quencher-protour-tumbler/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "06de57e7d085bdf04b09744d",
-      "types": [
-        "removed"
-      ],
-      "title": "8-night Vietnam, Cambodia & Thailand escape with flights from $1,479",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/thailand-cambodia-vietnam-escape-with-flights/",
-      "source_url": "https://clarkdeals.com/travel/thailand-cambodia-vietnam-escape-with-flights/",
+      "url": "https://clarkdeals.com/cars/repair/etenwolf-t300-digital-tire-pressure-gauge-with-led-screen-in-vivid-orange/",
+      "source_url": "https://clarkdeals.com/cars/repair/etenwolf-t300-digital-tire-pressure-gauge-with-led-screen-in-vivid-orange/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "085ff326ed3193247a1693d9",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Lowe’s Home Improvement: The best deals available now!",
       "retailer": null,
@@ -140,37 +114,11 @@
       "link_type": "source"
     },
     {
-      "id": "0a9e057233a6a9913aeb0f8b",
-      "types": [
-        "removed"
-      ],
-      "title": "4-pack 2nd Generation Apple AirTags for $80",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/electronics/apple-airtags/",
-      "source_url": "https://clarkdeals.com/electronics/apple-airtags/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0cf9ce098b0e3ef3fd01cd5f",
+      "id": "0c94ffd324a6becbe98f3ff0",
       "types": [
         "new"
       ],
-      "title": "Flights to Istanbul from the $700s round-trip",
+      "title": "Lego Minecraft The Creeper building set for $32",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -186,43 +134,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/flights/flights-to-istanbul/",
-      "source_url": "https://clarkdeals.com/travel/flights/flights-to-istanbul/",
+      "url": "https://clarkdeals.com/toys/lego-minecraft-the-creeper-building-set/",
+      "source_url": "https://clarkdeals.com/toys/lego-minecraft-the-creeper-building-set/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "0e05bfa4dc7518cbd80ecda9",
-      "types": [
-        "removed"
-      ],
-      "title": "2-pack Scotchgard Outdoor Water Shield spray for $12",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/sporting-goods/2-pack-scotchgard-outdoor-water-shield-spray/",
-      "source_url": "https://clarkdeals.com/sporting-goods/2-pack-scotchgard-outdoor-water-shield-spray/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0e3cf2a5ba48fa1c7a166e93",
+      "id": "2ce5f35cd31f9bc03d0cc665",
       "types": [
         "new"
       ],
-      "title": "Workpro X 20V cordless impact screwdriver and drill combo with accessories for $85",
+      "title": "Room Essentials wood and metal round end table for $22",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -238,379 +160,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/tools-diy/workpro-x-20v-cordless-impact-screwdriver-and-drill-combo-with-accessories/",
-      "source_url": "https://clarkdeals.com/tools-diy/workpro-x-20v-cordless-impact-screwdriver-and-drill-combo-with-accessories/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "10603a7a47888a1b40714f43",
-      "types": [
-        "new"
-      ],
-      "title": "177-count Workpro 12V cordless drill kit with battery and charger for $35",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/tools-diy/177-count-workpro-12v-cordless-drill-kit-with-battery-and-charger/",
-      "source_url": "https://clarkdeals.com/tools-diy/177-count-workpro-12v-cordless-drill-kit-with-battery-and-charger/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "108dac718cd577a496451a54",
-      "types": [
-        "new"
-      ],
-      "title": "Best Choice Products 8′ pre-lit inflatable Christmas train and animated Santa for $65",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/best-choice-products-8-pre-lit-inflatable-christmas-train-and-animated-santa/",
-      "source_url": "https://clarkdeals.com/home-kitchen/best-choice-products-8-pre-lit-inflatable-christmas-train-and-animated-santa/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "17b01b156303c875d73eb77a",
-      "types": [
-        "removed"
-      ],
-      "title": "Princess Caribbean cruises from $78/night + FREE guests",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/cruise/princess-caribbean-cruises/",
-      "source_url": "https://clarkdeals.com/travel/cruise/princess-caribbean-cruises/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "198981a963304010bb5861af",
-      "types": [
-        "new"
-      ],
-      "title": "Tahiti escapes with flights from $4,350",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/tahiti-sale/",
-      "source_url": "https://clarkdeals.com/travel/tahiti-sale/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1b60ce57c3e08dc8013ce4ce",
-      "types": [
-        "removed"
-      ],
-      "title": "Lego Star Wars Smart Play: Throne Room Duel & A-Wing set for $96",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/toys/lego-star-wars-smart-play-throne-room-duel-a-wing-set/",
-      "source_url": "https://clarkdeals.com/toys/lego-star-wars-smart-play-throne-room-duel-a-wing-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1e8dc586a205bdff682d9dbc",
-      "types": [
-        "new"
-      ],
-      "title": "Warm plaid 100% cashmere scarf made in Scotland for $9, free shipping",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/clothing/warm-100-plaid-cashmere-wool-scarf-made-in-scotland/",
-      "source_url": "https://clarkdeals.com/clothing/warm-100-plaid-cashmere-wool-scarf-made-in-scotland/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "253c225ed6bf803423c0d8e4",
-      "types": [
-        "removed"
-      ],
-      "title": "Yeti Rambler 18-ounce leakproof bottle with flip chug cap for $21",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/sporting-goods/yeti-rambler-18-oz-leakproof-bottle-with-flip-chug-cap/",
-      "source_url": "https://clarkdeals.com/sporting-goods/yeti-rambler-18-oz-leakproof-bottle-with-flip-chug-cap/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "25c6e2abcad130b01e2cd788",
-      "types": [
-        "new"
-      ],
-      "title": "Cheap gifts for men: Inexpensive & thoughtful gift ideas under $20",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/gifts/cheap-gifts-for-men/",
-      "source_url": "https://clarkdeals.com/gifts/cheap-gifts-for-men/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "269dc834126aa3492fae125f",
-      "types": [
-        "removed"
-      ],
-      "title": "7-night, 3-city Italy escape with air & rail from $1,099",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/travel-package-to-italy-rail/",
-      "source_url": "https://clarkdeals.com/travel/travel-package-to-italy-rail/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "27d4c052cb4fc03f69dacd02",
-      "types": [
-        "new"
-      ],
-      "title": "Quince cashmere sweaters for $50",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/clothing/quince-cashmere-sweaters/",
-      "source_url": "https://clarkdeals.com/clothing/quince-cashmere-sweaters/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "311f6458078448310eebfee7",
-      "types": [
-        "new"
-      ],
-      "title": "Godinger mugs and glassware from $8 at Belk",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/godinger-mugs-and-glassware/",
-      "source_url": "https://clarkdeals.com/home-kitchen/godinger-mugs-and-glassware/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "39dff2344e715852077ad19a",
-      "types": [
-        "removed"
-      ],
-      "title": "Vornado Velocity 3R whole-room space heater for $53",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/vornado-velocity-3r-whole-room-space-heater/",
-      "source_url": "https://clarkdeals.com/home-kitchen/vornado-velocity-3r-whole-room-space-heater/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "3b1979356e94cc24c960037c",
-      "types": [
-        "new"
-      ],
-      "title": "Rubbermaid EasyStore 18-piece food storage set for $14",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/rubbermaid-easystore-18-piece-food-storage-set/",
-      "source_url": "https://clarkdeals.com/home-kitchen/rubbermaid-easystore-18-piece-food-storage-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "3c110c43b490ce2ec9795ca8",
-      "types": [
-        "removed"
-      ],
-      "title": "Alaska cruises from $649 + FREE guests",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/cruise/princess-alaska-cruise/",
-      "source_url": "https://clarkdeals.com/travel/cruise/princess-alaska-cruise/",
+      "url": "https://clarkdeals.com/home-kitchen/furniture/room-essentials-wood-and-metal-round-end-table/",
+      "source_url": "https://clarkdeals.com/home-kitchen/furniture/room-essentials-wood-and-metal-round-end-table/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "3fc9a4a2757298cdf2169714",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "The best deals at Sam’s Club right now",
       "retailer": null,
@@ -634,11 +192,11 @@
       "link_type": "source"
     },
     {
-      "id": "401b5b104500089fd1b3a0fa",
+      "id": "42ba5269ec8fc0fdbeadd48f",
       "types": [
         "new"
       ],
-      "title": "6-night Costa Rica escape with flights & hotels from $1,419",
+      "title": "Get 4.55% APY with a Western Alliance Savings account",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -654,17 +212,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/costa-rica-escape-with-flights-and-hotels/",
-      "source_url": "https://clarkdeals.com/travel/costa-rica-escape-with-flights-and-hotels/",
+      "url": "https://clarkdeals.com/banking/western-alliance-savings-account/",
+      "source_url": "https://clarkdeals.com/banking/western-alliance-savings-account/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "4122d93848536e6221262770",
+      "id": "495baa37fbaf74cca8e2a8d4",
       "types": [
         "new"
       ],
-      "title": "Today only: Take 40% off men’s clothing at Target",
+      "title": "Get a year’s worth of Wendy’s Frostys for $3 for a great cause",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -680,41 +238,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/clothing/mens-clothing-at-target/",
-      "source_url": "https://clarkdeals.com/clothing/mens-clothing-at-target/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "4c1cf60f4dd7cec40f5130a6",
-      "types": [
-        "removed"
-      ],
-      "title": "Kate Spade Juliette mini crossbody bag for $59",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/gifts/kate-spade-juliette-mini-crossbody-bag/",
-      "source_url": "https://clarkdeals.com/gifts/kate-spade-juliette-mini-crossbody-bag/",
+      "url": "https://clarkdeals.com/food-drink/get-years-worth-wendys-frostys/",
+      "source_url": "https://clarkdeals.com/food-drink/get-years-worth-wendys-frostys/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "4d89f7cdb0a48a52800a5811",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: 32 Degrees pullovers from $10",
       "retailer": null,
@@ -740,7 +272,7 @@
     {
       "id": "4db2b739de3f9569d1072319",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Flights to Dublin in the $400s round-trip",
       "retailer": null,
@@ -764,63 +296,11 @@
       "link_type": "source"
     },
     {
-      "id": "4f0ddacaef8d71f896d5d4f3",
-      "types": [
-        "removed"
-      ],
-      "title": "Ecotech Veer 20-inch chocolate hardside carry-on spinner luggage for $30",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/luggage/ecotech-veer-20-in-chocolate-hardside-carry-on-spinner-luggage/",
-      "source_url": "https://clarkdeals.com/home-kitchen/luggage/ecotech-veer-20-in-chocolate-hardside-carry-on-spinner-luggage/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5f08d536fbc2dfd9b8dec1ce",
-      "types": [
-        "removed"
-      ],
-      "title": "HeroQuest First Light board game for $22",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/gaming/heroquest-first-light-board-game/",
-      "source_url": "https://clarkdeals.com/gaming/heroquest-first-light-board-game/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "63609c42e0d13121f06bcbfe",
+      "id": "57165598f6065aa57c71c01b",
       "types": [
         "new"
       ],
-      "title": "Today only: LiveTrends Snow Days ceramic air plant figurines for $25",
+      "title": "Highlights Hardest Hidden Pictures 144-page puzzle book for $5",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -836,223 +316,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/livetrends-snow-days-ceramic-air-plant-figurines/",
-      "source_url": "https://clarkdeals.com/home-kitchen/livetrends-snow-days-ceramic-air-plant-figurines/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "64388321198538b938f1e716",
-      "types": [
-        "new"
-      ],
-      "title": "Save $5 on $25 of select grocery items at Amazon or $10 off $35",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/grocery/grocery-items-on-amazon/",
-      "source_url": "https://clarkdeals.com/grocery/grocery-items-on-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "6489638ab28981c0a581e1f7",
-      "types": [
-        "removed"
-      ],
-      "title": "Art & Cook 8-piece rectangle bowl set with lids for $12",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/art-cook-8-piece-rectangle-bowl-set-with-lids/",
-      "source_url": "https://clarkdeals.com/home-kitchen/art-cook-8-piece-rectangle-bowl-set-with-lids/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "652b0d6daf7935b626b314bd",
-      "types": [
-        "removed"
-      ],
-      "title": "10-night Turkey tour with flights and activities from $1,949",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/turkey-10-night-tour-with-air-and-activities/",
-      "source_url": "https://clarkdeals.com/travel/turkey-10-night-tour-with-air-and-activities/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "6b83d2cf17279d9ffa561a59",
-      "types": [
-        "removed"
-      ],
-      "title": "15-night Morocco & Canary Islands cruise from $75/night",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/cruise/morocco-canary-islands-cruise/",
-      "source_url": "https://clarkdeals.com/travel/cruise/morocco-canary-islands-cruise/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "6d81cbb9339700151e0f8194",
-      "types": [
-        "removed"
-      ],
-      "title": "Workpro 35-in. extra-wide 3-tier rolling utility cart with wheels for $76",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/workpro-35-in-extra-wide-3-tier-rolling-utility-cart-with-wheels/",
-      "source_url": "https://clarkdeals.com/home-kitchen/workpro-35-in-extra-wide-3-tier-rolling-utility-cart-with-wheels/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "72ab5ebdcca1a078a56cec28",
-      "types": [
-        "removed"
-      ],
-      "title": "Yeti Tundra 45 26-can hard cooler for $211",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/sporting-goods/yeti-tundra-45-26-can-hard-cooler/",
-      "source_url": "https://clarkdeals.com/sporting-goods/yeti-tundra-45-26-can-hard-cooler/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7404be0de597575a09f9931a",
-      "types": [
-        "removed"
-      ],
-      "title": "G.I. Joe Classified Series #196 Professor Rottclaw & Cobra Deinonychus action figure for $26",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/toys/g-i-joe-classified-series-196-professor-rottclaw-cobra-deinonychus-action-figure/",
-      "source_url": "https://clarkdeals.com/toys/g-i-joe-classified-series-196-professor-rottclaw-cobra-deinonychus-action-figure/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7452d98dedd16ef1e4d347b2",
-      "types": [
-        "removed"
-      ],
-      "title": "Shark BreatheClear Compact Pro air purifier with NeverChange for $160",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/shark-breatheclear-compact-pro-air-purifier-with-neverchange/",
-      "source_url": "https://clarkdeals.com/home-kitchen/shark-breatheclear-compact-pro-air-purifier-with-neverchange/",
+      "url": "https://clarkdeals.com/books/highlights-hardest-hidden-pictures-144-page-puzzle-book/",
+      "source_url": "https://clarkdeals.com/books/highlights-hardest-hidden-pictures-144-page-puzzle-book/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "7628a2a7a3315507fe3d65b8",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Today only: Adidas men’s 3-stripes full-zip puffer jacket for $30 shipped",
       "retailer": null,
@@ -1078,7 +350,7 @@
     {
       "id": "76c8fc8e309014136e11a0d7",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Starz: Get an annual plan for $2/month",
       "retailer": null,
@@ -1102,11 +374,11 @@
       "link_type": "source"
     },
     {
-      "id": "77617de7475eda11e78080c9",
+      "id": "7cf9d17bd9154c07aac51552",
       "types": [
         "new"
       ],
-      "title": "3-piece Best Choice Products lighted ceramic gingerbread house for $60",
+      "title": "Sony WH-1000XM4C (M4 2nd Gen) wireless noise-canceling headphones for $178",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1122,17 +394,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/3-piece-best-choice-products-lighted-ceramic-gingerbread-house/",
-      "source_url": "https://clarkdeals.com/home-kitchen/3-piece-best-choice-products-lighted-ceramic-gingerbread-house/",
+      "url": "https://clarkdeals.com/electronics/headphones/sony-wh-1000xm4c-m4-2nd-gen-wireless-noise-canceling-headphones/",
+      "source_url": "https://clarkdeals.com/electronics/headphones/sony-wh-1000xm4c-m4-2nd-gen-wireless-noise-canceling-headphones/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "7a77315aa728401d8cff072a",
+      "id": "87b1272aaf227973f80d691f",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Insignia 25W Bluetooth bookshelf speakers for $60",
+      "title": "Save $70 on the Ninja Artisan pizza oven",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1148,41 +420,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/electronics/insignia-25w-bluetooth-bookshelf-speakers/",
-      "source_url": "https://clarkdeals.com/electronics/insignia-25w-bluetooth-bookshelf-speakers/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "83cdc0460a2b1959b8877462",
-      "types": [
-        "removed"
-      ],
-      "title": "Amazon Renewed: Save on open-box & refurbished items",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/deals/amazon-renewed/",
-      "source_url": "https://clarkdeals.com/deals/amazon-renewed/",
+      "url": "https://clarkdeals.com/home-kitchen/ninja-artisan-pizza-oven/",
+      "source_url": "https://clarkdeals.com/home-kitchen/ninja-artisan-pizza-oven/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "8979fb930d4d788060335ae6",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Flights to Vancouver, Canada from the $200s round-trip",
       "retailer": null,
@@ -1206,11 +452,11 @@
       "link_type": "source"
     },
     {
-      "id": "8bef5991a133305d946a421e",
+      "id": "9eec0262a970e1dffaa14174",
       "types": [
         "removed"
       ],
-      "title": "FoodVille MF06 rechargeable milk frother for $13",
+      "title": "Prime members: Save 20 cents per gallon on gas every Friday",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1226,43 +472,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/foodville-mf06-rechargeable-milk-frother/",
-      "source_url": "https://clarkdeals.com/home-kitchen/foodville-mf06-rechargeable-milk-frother/",
+      "url": "https://clarkdeals.com/cars/prime-members-save-on-gas/",
+      "source_url": "https://clarkdeals.com/cars/prime-members-save-on-gas/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "998d8aae1663526366fc84bf",
-      "types": [
-        "removed"
-      ],
-      "title": "Pic LED insect killer light bulb for $3",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/lawn-garden/pic-led-insect-killer-light-bulb/",
-      "source_url": "https://clarkdeals.com/lawn-garden/pic-led-insect-killer-light-bulb/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "99e464dacd68b2cf8fe1fb93",
+      "id": "aa3255ef760687f9781c7fdb",
       "types": [
         "new"
       ],
-      "title": "Today only: Buy a $25 Fandango gift card for $20",
+      "title": "Keymaster Games Parks Roll & Hike board game for $13",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1278,17 +498,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/entertainment/fandango-movie-ticket/",
-      "source_url": "https://clarkdeals.com/entertainment/fandango-movie-ticket/",
+      "url": "https://clarkdeals.com/entertainment/keymaster-games-parks-roll-hike-board-game/",
+      "source_url": "https://clarkdeals.com/entertainment/keymaster-games-parks-roll-hike-board-game/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "a0406587bbf3998d4c4b1451",
+      "id": "c990fe669540f9f082ac8a9d",
       "types": [
         "new"
       ],
-      "title": "12 days of socks crew and ankle variety pack for $10",
+      "title": "Nestl Bedding memory foam cooling pillow from $27",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1304,121 +524,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/clothing/12-days-of-socks-crew-and-ankle-variety-pack/",
-      "source_url": "https://clarkdeals.com/clothing/12-days-of-socks-crew-and-ankle-variety-pack/",
+      "url": "https://clarkdeals.com/home-kitchen/nestl-bedding-memory-foam-cooling-pillow/",
+      "source_url": "https://clarkdeals.com/home-kitchen/nestl-bedding-memory-foam-cooling-pillow/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "a2642a6952c16c196e87b434",
-      "types": [
-        "removed"
-      ],
-      "title": "Select locations: 2-pack Milwaukee Fastback 6-in-1 folding utility knives for $20",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/tools-diy/2-pack-milaukee-fastback-6-in-1-folding-utility-knifes/",
-      "source_url": "https://clarkdeals.com/tools-diy/2-pack-milaukee-fastback-6-in-1-folding-utility-knifes/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "aa4fd6d4c5f42377f462f457",
-      "types": [
-        "removed"
-      ],
-      "title": "Realplay Putt Shots mini golf drinking game for $11",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/entertainment/realplay-putt-shots-mini-golf-drinking-game/",
-      "source_url": "https://clarkdeals.com/entertainment/realplay-putt-shots-mini-golf-drinking-game/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "ae572e76e29557567e4897a3",
-      "types": [
-        "removed"
-      ],
-      "title": "The best instant gifts & experiences you can send by email",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/gifts/digital-gifts-you-can-send-by-email/",
-      "source_url": "https://clarkdeals.com/gifts/digital-gifts-you-can-send-by-email/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "ae84ce1d4c39c701fd4e89df",
-      "types": [
-        "removed"
-      ],
-      "title": "Thyme & Table 12-cup programmable drip coffee maker for $35",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/thyme-table-12-cup-programmable-drip-coffee-maker/",
-      "source_url": "https://clarkdeals.com/home-kitchen/thyme-table-12-cup-programmable-drip-coffee-maker/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "bed8bbe2ded365e2abd13685",
+      "id": "ce7c996356a3c041d4e51da1",
       "types": [
         "new"
       ],
-      "title": "KiwiCo Rainbow Row & Stack wooden activity blocks for $17, free shipping",
+      "title": "Keurig K-Express coffee maker for $70",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1434,17 +550,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/toys/kiwico-rainbow-row-stack-wooden-activity-blocks/",
-      "source_url": "https://clarkdeals.com/toys/kiwico-rainbow-row-stack-wooden-activity-blocks/",
+      "url": "https://clarkdeals.com/home-kitchen/keurig-k-express-coffee-maker/",
+      "source_url": "https://clarkdeals.com/home-kitchen/keurig-k-express-coffee-maker/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "c345174eeea880b31f7f165d",
+      "id": "d0d6b5d804a4bdb41b9bfee8",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Astercook 4-piece cutting board set for $19",
+      "title": "Mikolo 26.5-lb adjustable dumbbell set for $55",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1460,145 +576,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/astercook-4-piece-cutting-board-set/",
-      "source_url": "https://clarkdeals.com/home-kitchen/astercook-4-piece-cutting-board-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c384ea9f784c4050c0506586",
-      "types": [
-        "removed"
-      ],
-      "title": "8-night Costa Rica tour with air and hotel from $1,699",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/costa-rica-tour/",
-      "source_url": "https://clarkdeals.com/travel/costa-rica-tour/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c46d84a54afa339f0bbc6bc2",
-      "types": [
-        "removed"
-      ],
-      "title": "Mossy Oak 3-inch folding pocket knife for $9",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/sporting-goods/mossy-oak-3-in-folding-pocket-knife/",
-      "source_url": "https://clarkdeals.com/sporting-goods/mossy-oak-3-in-folding-pocket-knife/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c96bdca95618657da588dfb4",
-      "types": [
-        "removed"
-      ],
-      "title": "Little Tikes Cook’n Play 12-piece BBQ playset with oven for $49",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/kids-baby/little-tikes-cookn-play-12-piece-bbq-playset-with-oven/",
-      "source_url": "https://clarkdeals.com/kids-baby/little-tikes-cookn-play-12-piece-bbq-playset-with-oven/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c9c96d7aded02c701c21efa4",
-      "types": [
-        "removed"
-      ],
-      "title": "Raisin: Earn up to $1,000 with a minimum deposit + up to 5.10% APY",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/banking/raisin/",
-      "source_url": "https://clarkdeals.com/banking/raisin/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "cdcc7913d73462afb61c782b",
-      "types": [
-        "removed"
-      ],
-      "title": "Ninja Creami Deluxe 11-in-1 ice cream and frozen treat maker for $180",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/ninja-creami-deluxe-11-in-1-ice-cream-and-frozen-treat-maker/",
-      "source_url": "https://clarkdeals.com/home-kitchen/ninja-creami-deluxe-11-in-1-ice-cream-and-frozen-treat-maker/",
+      "url": "https://clarkdeals.com/sporting-goods/mikolo-26-5-lb-adjustable-dumbbell-set/",
+      "source_url": "https://clarkdeals.com/sporting-goods/mikolo-26-5-lb-adjustable-dumbbell-set/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "d3341cf7fce63bcc961e1c78",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Flights to Norway from the $400s round-trip",
       "retailer": null,
@@ -1622,87 +608,9 @@
       "link_type": "source"
     },
     {
-      "id": "d6c91901227242dca985ff13",
-      "types": [
-        "new"
-      ],
-      "title": "Oxo bristle-free coiled grill brush replacement head for $9",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/grills/oxo-bristle-free-coiled-grill-brush-replacement-head/",
-      "source_url": "https://clarkdeals.com/home-kitchen/grills/oxo-bristle-free-coiled-grill-brush-replacement-head/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d70d84352465bdbede6c8d5d",
-      "types": [
-        "new"
-      ],
-      "title": "Today only: Craftsman 262-piece mechanic tool set for $129",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/tools-diy/craftsman-262-piece-mechanic-tool-set/",
-      "source_url": "https://clarkdeals.com/tools-diy/craftsman-262-piece-mechanic-tool-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d8969d853c11f82235421c78",
-      "types": [
-        "new"
-      ],
-      "title": "Camelbak Arete Sling 8 hiking pack for $24",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/sporting-goods/camelbak-arete-sling-8-hiking-pack-in-deep-teal/",
-      "source_url": "https://clarkdeals.com/sporting-goods/camelbak-arete-sling-8-hiking-pack-in-deep-teal/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "d958bc13c49e918d46ad1b10",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Flights to Auckland, New Zealand from the $800s round-trip",
       "retailer": null,
@@ -1726,37 +634,11 @@
       "link_type": "source"
     },
     {
-      "id": "e1f0eea865b77121dbcc1e81",
-      "types": [
-        "removed"
-      ],
-      "title": "Ktaxon 17-inch 1500W space heater with quiet oscillation and remote for $33",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/ktaxon-17-in-1500w-space-heater-with-quiet-oscillation-and-remote/",
-      "source_url": "https://clarkdeals.com/home-kitchen/ktaxon-17-in-1500w-space-heater-with-quiet-oscillation-and-remote/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e6d175a9dbd62d515689a08e",
+      "id": "eb39dfc313fc3e466662aabf",
       "types": [
         "new"
       ],
-      "title": "Abib mild foam cleanser for $8",
+      "title": "Medicube Booster Pro X2 7-in-1 glow beauty device for $159",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1772,41 +654,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/health-beauty/abib-mild-foam-cleanser/",
-      "source_url": "https://clarkdeals.com/health-beauty/abib-mild-foam-cleanser/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "f65bca51dc5cf38d881971cc",
-      "types": [
-        "new"
-      ],
-      "title": "Gemmy Disney 7.5′ Christmas airblown inflatable Olaf and Sven for $78",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/gemmy-disney-7-5-christmas-airblown-inflatable-olaf-and-sven/",
-      "source_url": "https://clarkdeals.com/home-kitchen/gemmy-disney-7-5-christmas-airblown-inflatable-olaf-and-sven/",
+      "url": "https://clarkdeals.com/health-beauty/medicube-booster-pro-x2-7-in-1-glow-beauty-device/",
+      "source_url": "https://clarkdeals.com/health-beauty/medicube-booster-pro-x2-7-in-1-glow-beauty-device/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "f91dc0ae76c84150fb9e179b",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "7-night Portugal tour with flights & hotels from $1,449",
       "retailer": null,
@@ -1826,58 +682,6 @@
       },
       "url": "https://clarkdeals.com/travel/portugal-tour-with-flights-hotels/",
       "source_url": "https://clarkdeals.com/travel/portugal-tour-with-flights-hotels/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "fb37cda9af78fead6fa09dba",
-      "types": [
-        "removed"
-      ],
-      "title": "Lovevery The Looker Play Kit for $67",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/kids-baby/lovevery-the-looker-play-kit/",
-      "source_url": "https://clarkdeals.com/kids-baby/lovevery-the-looker-play-kit/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "fc88a6f9a3b0d3ad6d32f3dd",
-      "types": [
-        "new"
-      ],
-      "title": "Workpro 400lbs 4-tier plastic storage shelf for $30",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/workpro-400lbs-4-tier-plastic-storage-shelf/",
-      "source_url": "https://clarkdeals.com/home-kitchen/workpro-400lbs-4-tier-plastic-storage-shelf/",
       "retailer_url": null,
       "link_type": "source"
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T19:18:51.857925+00:00",
+  "retrieved_at": "2026-12-18T23:55:58.971826+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -11,14 +11,14 @@
   "baseline": false,
   "events": [
     {
-      "id": "b1ff4da35ef18e4c794cb15d",
+      "id": "7e85a796aa56bf47c894808e",
       "types": [
         "new"
       ],
-      "title": "The Serena Villa Files",
+      "title": "Hoodies Squad: Alcoholypse",
       "retailer": "Steam",
       "previous_price_cents": null,
-      "current_price_cents": 1448,
+      "current_price_cents": 1256,
       "rank": {
         "category": "other",
         "variant": null,
@@ -31,17 +31,43 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/4893850/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=FSU%2FQCeRl9oHGssyhSon5TD8FnLNOvL86BLM6LpLN00%3D",
-      "retailer_url": "https://store.steampowered.com/app/4893850/",
+      "url": "https://store.steampowered.com/app/2845310/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D",
+      "retailer_url": "https://store.steampowered.com/app/2845310/",
       "link_type": "retailer"
     },
     {
-      "id": "f572a773d38afadf075f6ec6",
+      "id": "c97c11a48464557d4cc55212",
+      "types": [
+        "new"
+      ],
+      "title": "Rhell: Warped Worlds and Troubled Times",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 736,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/3247030/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D",
+      "retailer_url": "https://store.steampowered.com/app/3247030/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "ed12c32ae666cab87943eadf",
       "types": [
         "removed"
       ],
-      "title": "Frostpunk",
+      "title": "Company of Heroes",
       "retailer": "Steam",
       "previous_price_cents": 299,
       "current_price_cents": null,
@@ -57,9 +83,35 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://store.steampowered.com/app/323190/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=yiJ%2B%2BQm1oghJrTjJJ7BUKdpTlOrbBKCkOYw67UHarPE%3D",
-      "retailer_url": "https://store.steampowered.com/app/323190/",
+      "url": "https://store.steampowered.com/app/4560/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D",
+      "retailer_url": "https://store.steampowered.com/app/4560/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "f7dba7b2e270ecac499f3401",
+      "types": [
+        "removed"
+      ],
+      "title": "Rogue Legacy",
+      "retailer": "Steam",
+      "previous_price_cents": 149,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/241600/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=79CFBAHVgXha%2FtaddqiaHhxlXvoGRcROj%2BVhgH1E%2FoI%3D",
+      "retailer_url": "https://store.steampowered.com/app/241600/",
       "link_type": "retailer"
     }
   ]
