@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-17T23:56:15.713579+00:00",
+  "retrieved_at": "2026-12-18T05:57:47.226822+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -9,5 +9,58 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "2ee220fce2aeea1fb3bcf209",
+      "types": [
+        "new"
+      ],
+      "title": "Best VPN deals: Protect your privacy for the lowest prices",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/2548950/best-vpn-deals.html",
+      "source_url": "https://www.pcworld.com/article/2548950/best-vpn-deals.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "42bcb37fede8966a755c0092",
+      "types": [
+        "removed"
+      ],
+      "title": "Save $200 on Eufy’s permanent house lights and never climb a ladder again",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3315089/save-200-on-eufys-permanent-house-lights-and-never-climb-a-ladder-again.html",
+      "source_url": "https://www.pcworld.com/article/3315089/save-200-on-eufys-permanent-house-lights-and-never-climb-a-ladder-again.html",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
