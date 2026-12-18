@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T05:57:47.226822+00:00",
+  "retrieved_at": "2026-12-18T13:26:57.623271+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -11,11 +11,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "2ee220fce2aeea1fb3bcf209",
+      "id": "2169e4659e8df6df3efdfe02",
       "types": [
         "new"
       ],
-      "title": "Best VPN deals: Protect your privacy for the lowest prices",
+      "title": "New PC or Mac? Office 2024 is just $115",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -31,17 +31,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/2548950/best-vpn-deals.html",
-      "source_url": "https://www.pcworld.com/article/2548950/best-vpn-deals.html",
+      "url": "https://www.pcworld.com/article/3313991/new-pc-or-mac-office-2024-is-just-115.html",
+      "source_url": "https://www.pcworld.com/article/3313991/new-pc-or-mac-office-2024-is-just-115.html",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "42bcb37fede8966a755c0092",
+      "id": "84c7f2ff8a1b9e2f8b7d47ec",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Save $200 on Eufy’s permanent house lights and never climb a ladder again",
+      "title": "Get your Friday afternoons back with Microsoft Project 2024, now $40 for life",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -57,8 +57,34 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.pcworld.com/article/3315089/save-200-on-eufys-permanent-house-lights-and-never-climb-a-ladder-again.html",
-      "source_url": "https://www.pcworld.com/article/3315089/save-200-on-eufys-permanent-house-lights-and-never-climb-a-ladder-again.html",
+      "url": "https://www.pcworld.com/article/3311765/get-your-friday-afternoons-back-with-microsoft-project-2024-now-40-for-life.html",
+      "source_url": "https://www.pcworld.com/article/3311765/get-your-friday-afternoons-back-with-microsoft-project-2024-now-40-for-life.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b51c444a75442223bcb7eddd",
+      "types": [
+        "new"
+      ],
+      "title": "A $3,200 RTX Spark laptop can’t replace my Claude Code subscription",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3315075/a-3200-rtx-spark-laptop-cant-replace-my-claude-code-subscription.html",
+      "source_url": "https://www.pcworld.com/article/3315075/a-3200-rtx-spark-laptop-cant-replace-my-claude-code-subscription.html",
       "retailer_url": null,
       "link_type": "source"
     }

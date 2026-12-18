@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T05:57:47.226822+00:00",
+  "retrieved_at": "2026-12-18T13:26:57.623271+00:00",
   "source": {
     "id": "9to5mac",
     "name": "9to5Mac Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "2c5f16829ac09045374bb32a",
+      "types": [
+        "new"
+      ],
+      "title": "These amazing MacBook deals still arrive in time for Christmas",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/",
+      "source_url": "https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "89e78c84f19b8c6a8e091822",
+      "types": [
+        "removed"
+      ],
+      "title": "Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://9to5mac.com/2026/11/27/best-apple-black-friday-thanksgiving-deals/",
+      "source_url": "https://9to5mac.com/2026/11/27/best-apple-black-friday-thanksgiving-deals/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
