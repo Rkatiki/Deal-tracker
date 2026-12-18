@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T13:26:57.623271+00:00",
+  "retrieved_at": "2026-12-18T19:18:51.857925+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,58 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "b1ff4da35ef18e4c794cb15d",
+      "types": [
+        "new"
+      ],
+      "title": "The Serena Villa Files",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 1448,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/4893850/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=FSU%2FQCeRl9oHGssyhSon5TD8FnLNOvL86BLM6LpLN00%3D",
+      "retailer_url": "https://store.steampowered.com/app/4893850/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "f572a773d38afadf075f6ec6",
+      "types": [
+        "removed"
+      ],
+      "title": "Frostpunk",
+      "retailer": "Steam",
+      "previous_price_cents": 299,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/323190/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=yiJ%2B%2BQm1oghJrTjJJ7BUKdpTlOrbBKCkOYw67UHarPE%3D",
+      "retailer_url": "https://store.steampowered.com/app/323190/",
+      "link_type": "retailer"
+    }
+  ]
 }

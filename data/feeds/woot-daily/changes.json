@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T13:26:57.623271+00:00",
+  "retrieved_at": "2026-12-18T19:18:51.857925+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,32 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "6a005c2959be86d9757c8a28",
+      "types": [
+        "new"
+      ],
+      "title": "XL Cat Litter Box: High-Sided Anti-Urine Leakage for Big Cats",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/xl-cat-litter-box-high-sided-anti-urine-leakage-for-big-cats",
+      "source_url": "https://forums.woot.com/t/xl-cat-litter-box-high-sided-anti-urine-leakage-for-big-cats/2754773",
+      "retailer_url": "https://www.woot.com/offers/xl-cat-litter-box-high-sided-anti-urine-leakage-for-big-cats",
+      "link_type": "retailer"
+    }
+  ]
 }
