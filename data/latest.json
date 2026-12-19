@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-19T05:11:31+00:00",
+  "retrieved_at": "2026-12-19T12:06:03+00:00",
   "sheet_id": "18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4",
   "tabs": [
     {
@@ -13,31 +13,31 @@
       "gid": "0",
       "name": "Master List",
       "method": "gviz_csv",
-      "count": 5552
+      "count": 5558
     },
     {
       "gid": "447244790",
       "name": "Electronics",
       "method": "gviz_csv",
-      "count": 1861
+      "count": 1864
     },
     {
       "gid": "2126119671",
       "name": "Household",
       "method": "gviz_csv",
-      "count": 941
+      "count": 942
     },
     {
       "gid": "1760337101",
       "name": "Gift Cards",
       "method": "gviz_csv",
-      "count": 26
+      "count": 27
     },
     {
       "gid": "1154128692",
       "name": "Sports & Outdoors",
       "method": "gviz_csv",
-      "count": 144
+      "count": 146
     },
     {
       "gid": "1131968003",
@@ -55,7 +55,7 @@
       "gid": "1423386812",
       "name": "Personal Care",
       "method": "gviz_csv",
-      "count": 429
+      "count": 431
     },
     {
       "gid": "1655275521",
@@ -79,13 +79,13 @@
       "gid": "47040948",
       "name": "Fashion",
       "method": "gviz_csv",
-      "count": 1029
+      "count": 1031
     },
     {
       "gid": "618994169",
       "name": "Other",
       "method": "gviz_csv",
-      "count": 375
+      "count": 376
     }
   ],
   "deals": [
@@ -16664,13 +16664,18 @@
       "price_cents": 599,
       "currency": "USD",
       "coupon": null,
-      "notes": "Was $13.79 (57% off); Price can change; check before posting",
+      "notes": "Was $13.79 (57% off); Posted Dec 18; Price can change; check before posting",
       "url": "https://mavely.app.link/vvvKDwXkZ8b",
-      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
       "retailer_url": "https://mavely.app.link/vvvKDwXkZ8b",
       "link_type": "retailer_redirect",
-      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
       "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
+          "price_text": "$5.99"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -39363,6 +39368,40 @@
       }
     },
     {
+      "id": "49703129ac126c61d25790bf",
+      "title": "Soap & Glory Bath Gift Set, 1.0 set",
+      "retailer": null,
+      "price_cents": 1250,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/YuwVr55kZ8b",
+      "url": "https://mavely.app.link/YuwVr55kZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/YuwVr55kZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$12.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "4f6ff7a194139e68d730c39e",
       "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Cream 2.0",
       "retailer": "https://mavely.app.link/DY7yZjzDX8b",
@@ -39381,6 +39420,40 @@
           "tab": "Household",
           "price_text": "$12.50"
         },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$12.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "981e1ac9a9244cf30cdbbe36",
+      "title": "Soap & Glory Bath Gift Set, 1.0 set",
+      "retailer": "https://mavely.app.link/YuwVr55kZ8b",
+      "price_cents": 1250,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $25.00 (50% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/YuwVr55kZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/YuwVr55kZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
         {
           "gid": "0",
           "tab": "Master List",
@@ -42388,13 +42461,18 @@
       "price_cents": 1349,
       "currency": "USD",
       "coupon": null,
-      "notes": "Was $70.00 (81% off); Price can change; check before posting",
+      "notes": "Was $70.00 (81% off); Posted Dec 18; Price can change; check before posting",
       "url": "https://mavely.app.link/pJZDWYhiZ8b",
-      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "retailer_url": "https://mavely.app.link/pJZDWYhiZ8b",
       "link_type": "retailer_redirect",
-      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$13.49"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -49646,6 +49724,45 @@
         {
           "gid": "2126119671",
           "tab": "Household",
+          "price_text": "$15.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$15.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "545d59856f9859e6dcb0f46e",
+      "title": "dbsono G901 Hybrid Active Noise Cancelling Headphones",
+      "retailer": "https://mavely.app.link/kEjet5BlZ8b",
+      "price_cents": 1599,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $99.00 (84% off); Posted Dec 18; Price can change; check before posting",
+      "url": "https://mavely.app.link/kEjet5BlZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/kEjet5BlZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
           "price_text": "$15.99"
         },
         {
@@ -84358,13 +84475,18 @@
       "price_cents": 2999,
       "currency": "USD",
       "coupon": null,
-      "notes": "Was $169.50 (82% off); Price can change; check before posting",
+      "notes": "Was $169.50 (82% off); Posted Dec 18; Price can change; check before posting",
       "url": "https://mavely.app.link/lsRiHfUiZ8b",
-      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/lsRiHfUiZ8b",
       "link_type": "retailer_redirect",
-      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$29.99"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -103604,13 +103726,18 @@
       "price_cents": 4250,
       "currency": "USD",
       "coupon": null,
-      "notes": "Was $50.00 (15% off); Price can change; check before posting",
+      "notes": "Was $50.00 (15% off); Posted Dec 18; Price can change; check before posting",
       "url": "https://mavely.app.link/BdJ9KHVjZ8b",
-      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
       "retailer_url": "https://mavely.app.link/BdJ9KHVjZ8b",
       "link_type": "retailer_redirect",
-      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
       "sources": [
+        {
+          "gid": "1760337101",
+          "tab": "Gift Cards",
+          "price_text": "$42.50"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -123612,13 +123739,18 @@
       "price_cents": 5999,
       "currency": "USD",
       "coupon": null,
-      "notes": "Was $278.00 (78% off); Price can change; check before posting",
+      "notes": "Was $278.00 (78% off); Posted Dec 18; Price can change; check before posting",
       "url": "https://mavely.app.link/ezr7Tbw7Y8b",
-      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/ezr7Tbw7Y8b",
       "link_type": "retailer_redirect",
-      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$59.99"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -125482,6 +125614,40 @@
         {
           "gid": "0",
           "tab": "Master List",
+          "price_text": "$62.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "caf253c8144e4af921d3066c",
+      "title": "Immune+ Formula - 2 Months Supply (One-Time Purchase)",
+      "retailer": null,
+      "price_cents": 6299,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/231NjCTjZ8b",
+      "url": "https://mavely.app.link/231NjCTjZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/231NjCTjZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
           "price_text": "$62.99"
         }
       ],
@@ -149665,6 +149831,45 @@
       }
     },
     {
+      "id": "4543aecdc37329938c538f12",
+      "title": "Ozark Trail 9-Person Instant Cabin Tent with Screen Room, 2 Rooms, 14 ft x 13.5 ft, 40.8 lb",
+      "retailer": "https://mavely.app.link/UITWvKcoZ8b",
+      "price_cents": 9988,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $175.20 (43% off); Posted Dec 18; Price can change; check before posting",
+      "url": "https://mavely.app.link/UITWvKcoZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1154128692",
+      "retailer_url": "https://mavely.app.link/UITWvKcoZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1154128692",
+      "sources": [
+        {
+          "gid": "1154128692",
+          "tab": "Sports & Outdoors",
+          "price_text": "$99.88"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$99.88"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "3ed91fa869f52e21c615dd0f",
       "title": "Henckels Silvercap 15-Piece Knife Block Set",
       "retailer": "https://mavely.app.link/cB6Ggh5mX7b",
@@ -151864,6 +152069,45 @@
         {
           "gid": "2126119671",
           "tab": "Household",
+          "price_text": "$99.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$99.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "93aad4b48683494584a3fb06",
+      "title": "Vantrue N4 3 Channel 4K Dash Cam, 4K+1080P Front and Rear, 1440P+1440P Front and Inside, 1440P+1440P+1080P Three Way Triple Car Camera, IR Night Vision, 24 Hours Parking Mode, Support 512GB Max",
+      "retailer": "https://mavely.app.link/iFoLI8ynZ8b",
+      "price_cents": 9999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $259.99 (62% off); Posted Dec 18; Price can change; check before posting",
+      "url": "https://mavely.app.link/iFoLI8ynZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/iFoLI8ynZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
           "price_text": "$99.99"
         },
         {
@@ -158129,6 +158373,45 @@
       "url": "https://mavely.app.link/y9xcFHNbA8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
       "retailer_url": "https://mavely.app.link/y9xcFHNbA8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$119.93"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$119.93"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "44fb4dcc5756aa05700a2857",
+      "title": "Charter Club Silhouette Floral 3-Pc. Comforter Set, King/California King",
+      "retailer": "https://mavely.app.link/n5umKUjpZ8b",
+      "price_cents": 11993,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $400.00 (70% off); Posted Dec 18; Price can change; check before posting",
+      "url": "https://mavely.app.link/n5umKUjpZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/n5umKUjpZ8b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
       "sources": [
@@ -179997,6 +180280,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$199.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$199.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "276265bd0de57baba2e6372f",
+      "title": "Ozark Trail Hazel Creek 20-Person Star Tent with Screen Room",
+      "retailer": "https://mavely.app.link/bVGWUHqoZ8b",
+      "price_cents": 19900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $349.00 (43% off); Posted Dec 18; Price can change; check before posting",
+      "url": "https://mavely.app.link/bVGWUHqoZ8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1154128692",
+      "retailer_url": "https://mavely.app.link/bVGWUHqoZ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1154128692",
+      "sources": [
+        {
+          "gid": "1154128692",
+          "tab": "Sports & Outdoors",
           "price_text": "$199.00"
         },
         {
