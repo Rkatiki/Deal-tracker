@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-18T23:55:58.971826+00:00",
+  "retrieved_at": "2026-12-19T05:46:11.117289+00:00",
   "source": {
     "id": "clark-deals",
     "name": "Clark Deals",
@@ -10,37 +10,37 @@
   "baseline": false,
   "events": [
     {
-      "id": "036873692f66d8260f56cfcd",
+      "id": "01e90e34378f59cd7f646c64",
       "types": [
         "removed"
       ],
-      "title": "The best deals on TVs available now!",
+      "title": "The best deals at Amazon available now",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
       "rank": {
-        "category": "tv",
+        "category": "other",
         "variant": null,
         "status": "price_unavailable",
         "score": 0,
-        "max_usd": 500,
+        "max_usd": null,
         "preferred_usd": null,
         "within_budget": null,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/best-deals/great-deals-on-tvs/",
-      "source_url": "https://clarkdeals.com/best-deals/great-deals-on-tvs/",
+      "url": "https://clarkdeals.com/home-kitchen/great-deals-at-amazon/",
+      "source_url": "https://clarkdeals.com/home-kitchen/great-deals-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "03ace328900cb44d2a7d9426",
+      "id": "0cf9ce098b0e3ef3fd01cd5f",
       "types": [
         "removed"
       ],
-      "title": "Today only: Take up to 30% off air circulation, water filtration and mini splits",
+      "title": "Flights to Istanbul from the $700s round-trip",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -56,43 +56,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/home-kitchen/water-filtration-and-bath-fans/",
-      "source_url": "https://clarkdeals.com/home-kitchen/water-filtration-and-bath-fans/",
+      "url": "https://clarkdeals.com/travel/flights/flights-to-istanbul/",
+      "source_url": "https://clarkdeals.com/travel/flights/flights-to-istanbul/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "06cb595af4dae0b94a22b674",
-      "types": [
-        "new"
-      ],
-      "title": "Etenwolf T300 digital tire pressure gauge for $8",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/cars/repair/etenwolf-t300-digital-tire-pressure-gauge-with-led-screen-in-vivid-orange/",
-      "source_url": "https://clarkdeals.com/cars/repair/etenwolf-t300-digital-tire-pressure-gauge-with-led-screen-in-vivid-orange/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "085ff326ed3193247a1693d9",
+      "id": "198981a963304010bb5861af",
       "types": [
         "removed"
       ],
-      "title": "Lowe’s Home Improvement: The best deals available now!",
+      "title": "Tahiti escapes with flights from $4,350",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -108,69 +82,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/best-deals/lowes-home-improvement-ad-best-deals/",
-      "source_url": "https://clarkdeals.com/best-deals/lowes-home-improvement-ad-best-deals/",
+      "url": "https://clarkdeals.com/travel/tahiti-sale/",
+      "source_url": "https://clarkdeals.com/travel/tahiti-sale/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "0c94ffd324a6becbe98f3ff0",
-      "types": [
-        "new"
-      ],
-      "title": "Lego Minecraft The Creeper building set for $32",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/toys/lego-minecraft-the-creeper-building-set/",
-      "source_url": "https://clarkdeals.com/toys/lego-minecraft-the-creeper-building-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "2ce5f35cd31f9bc03d0cc665",
-      "types": [
-        "new"
-      ],
-      "title": "Room Essentials wood and metal round end table for $22",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/furniture/room-essentials-wood-and-metal-round-end-table/",
-      "source_url": "https://clarkdeals.com/home-kitchen/furniture/room-essentials-wood-and-metal-round-end-table/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "3fc9a4a2757298cdf2169714",
+      "id": "25c6e2abcad130b01e2cd788",
       "types": [
         "removed"
       ],
-      "title": "The best deals at Sam’s Club right now",
+      "title": "Cheap gifts for men: Inexpensive & thoughtful gift ideas under $20",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -186,17 +108,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/best-deals/great-deals-at-sams-club-right-now/",
-      "source_url": "https://clarkdeals.com/best-deals/great-deals-at-sams-club-right-now/",
+      "url": "https://clarkdeals.com/gifts/cheap-gifts-for-men/",
+      "source_url": "https://clarkdeals.com/gifts/cheap-gifts-for-men/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "42ba5269ec8fc0fdbeadd48f",
+      "id": "2fc4d9eb67fe102bd0ee8e46",
       "types": [
         "new"
       ],
-      "title": "Get 4.55% APY with a Western Alliance Savings account",
+      "title": "50+ personalized or customizable items that make great gifts",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -212,43 +134,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/banking/western-alliance-savings-account/",
-      "source_url": "https://clarkdeals.com/banking/western-alliance-savings-account/",
+      "url": "https://clarkdeals.com/gifts/customized-gifts/",
+      "source_url": "https://clarkdeals.com/gifts/customized-gifts/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "495baa37fbaf74cca8e2a8d4",
-      "types": [
-        "new"
-      ],
-      "title": "Get a year’s worth of Wendy’s Frostys for $3 for a great cause",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/food-drink/get-years-worth-wendys-frostys/",
-      "source_url": "https://clarkdeals.com/food-drink/get-years-worth-wendys-frostys/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "4d89f7cdb0a48a52800a5811",
+      "id": "3b1979356e94cc24c960037c",
       "types": [
         "removed"
       ],
-      "title": "Today only: 32 Degrees pullovers from $10",
+      "title": "Rubbermaid EasyStore 18-piece food storage set for $14",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -264,17 +160,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/clothing/basics-at-32-degrees/",
-      "source_url": "https://clarkdeals.com/clothing/basics-at-32-degrees/",
+      "url": "https://clarkdeals.com/home-kitchen/rubbermaid-easystore-18-piece-food-storage-set/",
+      "source_url": "https://clarkdeals.com/home-kitchen/rubbermaid-easystore-18-piece-food-storage-set/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "4db2b739de3f9569d1072319",
+      "id": "63609c42e0d13121f06bcbfe",
       "types": [
         "removed"
       ],
-      "title": "Flights to Dublin in the $400s round-trip",
+      "title": "Today only: LiveTrends Snow Days ceramic air plant figurines for $25",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -290,17 +186,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/travel/flights/dublin-ireland-fare-sale/",
-      "source_url": "https://clarkdeals.com/travel/flights/dublin-ireland-fare-sale/",
+      "url": "https://clarkdeals.com/home-kitchen/livetrends-snow-days-ceramic-air-plant-figurines/",
+      "source_url": "https://clarkdeals.com/home-kitchen/livetrends-snow-days-ceramic-air-plant-figurines/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "57165598f6065aa57c71c01b",
+      "id": "66eee122d413812593d07d23",
       "types": [
         "new"
       ],
-      "title": "Highlights Hardest Hidden Pictures 144-page puzzle book for $5",
+      "title": "JLab JBuds Lux ANC headphones for $45",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -316,17 +212,43 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/books/highlights-hardest-hidden-pictures-144-page-puzzle-book/",
-      "source_url": "https://clarkdeals.com/books/highlights-hardest-hidden-pictures-144-page-puzzle-book/",
+      "url": "https://clarkdeals.com/electronics/headphones/jlab-jbuds-lux-anc-headphones/",
+      "source_url": "https://clarkdeals.com/electronics/headphones/jlab-jbuds-lux-anc-headphones/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "7628a2a7a3315507fe3d65b8",
+      "id": "8346266b97958a70eb14841c",
+      "types": [
+        "new"
+      ],
+      "title": "Medicube Zero Exosome Shot 2000 facial serum for $13",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/health-beauty/medicube-zero-exosome-shot-2000-facial-serum/",
+      "source_url": "https://clarkdeals.com/health-beauty/medicube-zero-exosome-shot-2000-facial-serum/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "99e464dacd68b2cf8fe1fb93",
       "types": [
         "removed"
       ],
-      "title": "Today only: Adidas men’s 3-stripes full-zip puffer jacket for $30 shipped",
+      "title": "Today only: Buy a $25 Fandango gift card for $20",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -342,17 +264,121 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/clothing/adidas-mens-3-stripes-full-zip-puffer-jacket/",
-      "source_url": "https://clarkdeals.com/clothing/adidas-mens-3-stripes-full-zip-puffer-jacket/",
+      "url": "https://clarkdeals.com/entertainment/fandango-movie-ticket/",
+      "source_url": "https://clarkdeals.com/entertainment/fandango-movie-ticket/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "76c8fc8e309014136e11a0d7",
+      "id": "a35530d8594bea27941b9a4d",
+      "types": [
+        "new"
+      ],
+      "title": "These Chromebooks are on sale from $179",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/laptops/chromebooks/",
+      "source_url": "https://clarkdeals.com/laptops/chromebooks/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ac7bb29725069a425dd1af84",
+      "types": [
+        "new"
+      ],
+      "title": "eBay: Take an extra 20% off select items",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/coupons/ebay-coupon-promo-code/",
+      "source_url": "https://clarkdeals.com/coupons/ebay-coupon-promo-code/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ca2538cb0359f116690e72a6",
+      "types": [
+        "new"
+      ],
+      "title": "The best gifts for book lovers",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/gifts/the-best-gifts-for-book-lovers/",
+      "source_url": "https://clarkdeals.com/gifts/the-best-gifts-for-book-lovers/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "daca8a1e302db35742241cd2",
+      "types": [
+        "new"
+      ],
+      "title": "Zenni Optical: Save up to 50% on frames",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/coupons/zenni-optical-promo-code/",
+      "source_url": "https://clarkdeals.com/coupons/zenni-optical-promo-code/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fed9635c0a184c82d449544a",
       "types": [
         "removed"
       ],
-      "title": "Starz: Get an annual plan for $2/month",
+      "title": "Earn 3 free nights with this Hotel Card",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -368,17 +394,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/streaming-tv/starz-deal/",
-      "source_url": "https://clarkdeals.com/streaming-tv/starz-deal/",
+      "url": "https://clarkdeals.com/credit-cards/marriott-bonvoy-boundless-card/",
+      "source_url": "https://clarkdeals.com/credit-cards/marriott-bonvoy-boundless-card/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "7cf9d17bd9154c07aac51552",
+      "id": "fff7d91fb81a2b36f2dad334",
       "types": [
         "new"
       ],
-      "title": "Sony WH-1000XM4C (M4 2nd Gen) wireless noise-canceling headphones for $178",
+      "title": "18 gifts that don’t create clutter",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -394,294 +420,8 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://clarkdeals.com/electronics/headphones/sony-wh-1000xm4c-m4-2nd-gen-wireless-noise-canceling-headphones/",
-      "source_url": "https://clarkdeals.com/electronics/headphones/sony-wh-1000xm4c-m4-2nd-gen-wireless-noise-canceling-headphones/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "87b1272aaf227973f80d691f",
-      "types": [
-        "new"
-      ],
-      "title": "Save $70 on the Ninja Artisan pizza oven",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/ninja-artisan-pizza-oven/",
-      "source_url": "https://clarkdeals.com/home-kitchen/ninja-artisan-pizza-oven/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "8979fb930d4d788060335ae6",
-      "types": [
-        "removed"
-      ],
-      "title": "Flights to Vancouver, Canada from the $200s round-trip",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/flights/flights-to-vancouver-canada/",
-      "source_url": "https://clarkdeals.com/travel/flights/flights-to-vancouver-canada/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9eec0262a970e1dffaa14174",
-      "types": [
-        "removed"
-      ],
-      "title": "Prime members: Save 20 cents per gallon on gas every Friday",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/cars/prime-members-save-on-gas/",
-      "source_url": "https://clarkdeals.com/cars/prime-members-save-on-gas/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "aa3255ef760687f9781c7fdb",
-      "types": [
-        "new"
-      ],
-      "title": "Keymaster Games Parks Roll & Hike board game for $13",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/entertainment/keymaster-games-parks-roll-hike-board-game/",
-      "source_url": "https://clarkdeals.com/entertainment/keymaster-games-parks-roll-hike-board-game/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c990fe669540f9f082ac8a9d",
-      "types": [
-        "new"
-      ],
-      "title": "Nestl Bedding memory foam cooling pillow from $27",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/nestl-bedding-memory-foam-cooling-pillow/",
-      "source_url": "https://clarkdeals.com/home-kitchen/nestl-bedding-memory-foam-cooling-pillow/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "ce7c996356a3c041d4e51da1",
-      "types": [
-        "new"
-      ],
-      "title": "Keurig K-Express coffee maker for $70",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/home-kitchen/keurig-k-express-coffee-maker/",
-      "source_url": "https://clarkdeals.com/home-kitchen/keurig-k-express-coffee-maker/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d0d6b5d804a4bdb41b9bfee8",
-      "types": [
-        "new"
-      ],
-      "title": "Mikolo 26.5-lb adjustable dumbbell set for $55",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/sporting-goods/mikolo-26-5-lb-adjustable-dumbbell-set/",
-      "source_url": "https://clarkdeals.com/sporting-goods/mikolo-26-5-lb-adjustable-dumbbell-set/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d3341cf7fce63bcc961e1c78",
-      "types": [
-        "removed"
-      ],
-      "title": "Flights to Norway from the $400s round-trip",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/flights/norway/",
-      "source_url": "https://clarkdeals.com/travel/flights/norway/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d958bc13c49e918d46ad1b10",
-      "types": [
-        "removed"
-      ],
-      "title": "Flights to Auckland, New Zealand from the $800s round-trip",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/flights/flights-to-auckland/",
-      "source_url": "https://clarkdeals.com/travel/flights/flights-to-auckland/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "eb39dfc313fc3e466662aabf",
-      "types": [
-        "new"
-      ],
-      "title": "Medicube Booster Pro X2 7-in-1 glow beauty device for $159",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/health-beauty/medicube-booster-pro-x2-7-in-1-glow-beauty-device/",
-      "source_url": "https://clarkdeals.com/health-beauty/medicube-booster-pro-x2-7-in-1-glow-beauty-device/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "f91dc0ae76c84150fb9e179b",
-      "types": [
-        "removed"
-      ],
-      "title": "7-night Portugal tour with flights & hotels from $1,449",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://clarkdeals.com/travel/portugal-tour-with-flights-hotels/",
-      "source_url": "https://clarkdeals.com/travel/portugal-tour-with-flights-hotels/",
+      "url": "https://clarkdeals.com/gifts/gifts-that-dont-create-clutter/",
+      "source_url": "https://clarkdeals.com/gifts/gifts-that-dont-create-clutter/",
       "retailer_url": null,
       "link_type": "source"
     }
