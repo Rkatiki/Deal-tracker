@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T14:32:28+00:00",
+  "retrieved_at": "2026-12-20T20:04:40+00:00",
   "sheet_id": "18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4",
   "tabs": [
     {
@@ -13,37 +13,37 @@
       "gid": "0",
       "name": "Master List",
       "method": "gviz_csv",
-      "count": 5704
+      "count": 5738
     },
     {
       "gid": "447244790",
       "name": "Electronics",
       "method": "gviz_csv",
-      "count": 1910
+      "count": 1919
     },
     {
       "gid": "2126119671",
       "name": "Household",
       "method": "gviz_csv",
-      "count": 962
+      "count": 967
     },
     {
       "gid": "1760337101",
       "name": "Gift Cards",
       "method": "gviz_csv",
-      "count": 29
+      "count": 31
     },
     {
       "gid": "1154128692",
       "name": "Sports & Outdoors",
       "method": "gviz_csv",
-      "count": 156
+      "count": 157
     },
     {
       "gid": "1131968003",
       "name": "Holiday",
       "method": "gviz_csv",
-      "count": 132
+      "count": 136
     },
     {
       "gid": "1033372714",
@@ -67,25 +67,25 @@
       "gid": "666531270",
       "name": "Toys",
       "method": "gviz_csv",
-      "count": 267
+      "count": 268
     },
     {
       "gid": "1904736644",
       "name": "Hardware-Tools",
       "method": "gviz_csv",
-      "count": 238
+      "count": 240
     },
     {
       "gid": "47040948",
       "name": "Fashion",
       "method": "gviz_csv",
-      "count": 1060
+      "count": 1067
     },
     {
       "gid": "618994169",
       "name": "Other",
       "method": "gviz_csv",
-      "count": 377
+      "count": 380
     }
   ],
   "deals": [
@@ -13400,6 +13400,45 @@
       }
     },
     {
+      "id": "4f2f044305903f1d853519a6",
+      "title": "Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3)",
+      "retailer": "https://mavely.app.link/CljTuZjD18b",
+      "price_cents": 500,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $12.00 (58% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/CljTuZjD18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "retailer_url": "https://mavely.app.link/CljTuZjD18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
+          "price_text": "$5.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$5.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "4f93ddd23bd23d364b5662ba",
       "title": "DohKins Fire Truck & Firefighter - Dough Never Dries",
       "retailer": "https://mavely.app.link/MhKgw2jvN8b",
@@ -18231,6 +18270,40 @@
       }
     },
     {
+      "id": "08c6689c9e114c9eade91021",
+      "title": "Holiday Living 100-Count 24.75-ft Warm White LED Christmas String Lights",
+      "retailer": null,
+      "price_cents": 649,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/ZPCwoBqU18b",
+      "url": "https://mavely.app.link/ZPCwoBqU18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/ZPCwoBqU18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
+          "price_text": "$6.49"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "37a13d7b96647bb64d1b4123",
       "title": "L'Oreal Paris Infallible Pro-Last Waterproof Pencil Eyeliner, 930 Black, 0.42 oz",
       "retailer": "https://mavely.app.link/PXpoejM557b",
@@ -18281,6 +18354,40 @@
         {
           "gid": "1131968003",
           "tab": "Holiday",
+          "price_text": "$6.49"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "690024caa78b44297bdebb3a",
+      "title": "Holiday Living 100-Count 24.75-ft Warm White LED Christmas String Lights",
+      "retailer": "https://mavely.app.link/ZPCwoBqU18b",
+      "price_cents": 649,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $12.98 (50% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/ZPCwoBqU18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/ZPCwoBqU18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
           "price_text": "$6.49"
         }
       ],
@@ -21902,6 +22009,40 @@
       }
     },
     {
+      "id": "8a11d049cb44da250ae1558e",
+      "title": "Holiday Living 100-Count Twinkling Glitter Sparkle Warm White LED Christmas String Lights",
+      "retailer": null,
+      "price_cents": 749,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/zwuBmzdT18b",
+      "url": "https://mavely.app.link/zwuBmzdT18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/zwuBmzdT18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
+          "price_text": "$7.49"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "9a2c07a62c0f213025daa61e",
       "title": "Plantar Fasciitis Insoles for Men & Women",
       "retailer": "QNRTRHTI",
@@ -21980,6 +22121,40 @@
       "url": "https://mavely.app.link/VXj2LAkxI8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
       "retailer_url": "https://mavely.app.link/VXj2LAkxI8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$7.49"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "add69128730a7ac7e2050b6e",
+      "title": "Holiday Living 100-Count Twinkling Glitter Sparkle Warm White LED Christmas String Lights",
+      "retailer": "https://mavely.app.link/zwuBmzdT18b",
+      "price_cents": 749,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $14.98 (50% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/zwuBmzdT18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/zwuBmzdT18b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
       "sources": [
@@ -22985,6 +23160,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$7.96"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "0ec98061b2e7c0213219e75b",
+      "title": "Twenty One Pilots \"Breach\" (CD + MP3 Album)",
+      "retailer": "https://mavely.app.link/umVNnleJ18b",
+      "price_cents": 797,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $11.00 (28% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/umVNnleJ18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "retailer_url": "https://mavely.app.link/umVNnleJ18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
+          "price_text": "$7.97"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$7.97"
         }
       ],
       "price_conflict": false,
@@ -36037,6 +36251,45 @@
       }
     },
     {
+      "id": "0b04cd2504b5d5ebc302cab9",
+      "title": "American Pie 4-Movie Collection (Unrated, Blu-ray)",
+      "retailer": "https://mavely.app.link/0fV3EfNI18b",
+      "price_cents": 1100,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $23.00 (52% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/0fV3EfNI18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/0fV3EfNI18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$11.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$11.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "1fbeb6b3dbb921a448a2fe9d",
       "title": "Colgate Optic White Overnight Whitening Kit with Hydrogen Peroxide | Includes 21 Treatment Teeth Whitening Pen and Pro Series High Impact White Toothpaste, Designed for No Tooth Sensitivity",
       "retailer": "https://mavely.app.link/V8TCWgp0B8b",
@@ -44342,6 +44595,45 @@
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "retailer_url": "https://mavely.app.link/j9ihjJTs08b",
       "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$13.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$13.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "3b3ca4fed44d16a9d214931c",
+      "title": "Glorious - GPBT Mecha Keycaps - Charged Blue",
+      "retailer": "https://bestbuycreators.7tiv.net/4abeZZ",
+      "price_cents": 1399,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $69.99 (80% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/4abeZZ",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "sources": [
         {
@@ -55481,6 +55773,45 @@
       }
     },
     {
+      "id": "74de628394669db45e5b66e1",
+      "title": "The North Face Jester Crossbody Bag, Lemon Mist-Pear, One Size",
+      "retailer": "https://mavely.app.link/HF0fePqS18b",
+      "price_cents": 1768,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $35.00 (49% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/HF0fePqS18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/HF0fePqS18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$17.68"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$17.68"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "f87898731d18bd0a7c35858a",
       "title": "Michael Kors Plain Classic Pants, Grey, 33W x 34L",
       "retailer": "https://mavely.app.link/iYZTva6Ct8b",
@@ -56881,6 +57212,45 @@
         {
           "gid": "47040948",
           "tab": "Fashion",
+          "price_text": "$18.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$18.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "35060ecf8f57d5d4c88bf731",
+      "title": "Stanley Next x Nature 25-Oz Stainless Steel Canteen (Ash)",
+      "retailer": "https://mavely.app.link/mhSI4pLQ18b",
+      "price_cents": 1800,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $45.00 (60% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/mhSI4pLQ18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/mhSI4pLQ18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
           "price_text": "$18.00"
         },
         {
@@ -60168,6 +60538,45 @@
       }
     },
     {
+      "id": "417f65fcee0dc6e791a25dcd",
+      "title": "Borderlands 4, PlayStation 5",
+      "retailer": "https://mavely.app.link/goGCQvMH18b",
+      "price_cents": 1997,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $62.67 (68% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/goGCQvMH18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/goGCQvMH18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$19.97"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$19.97"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "5ce9bc864fad9b5e84071e59",
       "title": "Marvel's Spider-Man: Miles Morales - PlayStation 5",
       "retailer": "https://mavely.app.link/x1qUaO3qR3b",
@@ -61402,6 +61811,45 @@
         {
           "gid": "666531270",
           "tab": "Toys",
+          "price_text": "$19.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$19.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "2f25a54cf38bf63ca8b31507",
+      "title": "Gemini DJX-500 Closed-Back Wired Studio Headphones w/ 57mm Drivers",
+      "retailer": "https://mavely.app.link/Qgmu9rPD18b",
+      "price_cents": 1999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $35.00 (43% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/Qgmu9rPD18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/Qgmu9rPD18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
           "price_text": "$19.99"
         },
         {
@@ -66698,6 +67146,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$21.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "0f61a4ad97621355a6d0d86f",
+      "title": "Eagles \"Their Greatest Hits 1971-1975\" (Vinyl)",
+      "retailer": "https://mavely.app.link/CT00VXyR18b",
+      "price_cents": 2124,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $28.00 (24% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/CT00VXyR18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "retailer_url": "https://mavely.app.link/CT00VXyR18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
+          "price_text": "$21.24"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$21.24"
         }
       ],
       "price_conflict": false,
@@ -76204,6 +76691,45 @@
       }
     },
     {
+      "id": "5d1b60473d665c52e163ebf2",
+      "title": "HOTO 4V Cordless 5-Speed Variable Rotary Tool Kit w/ 35 Accessories",
+      "retailer": "https://mavely.app.link/sRMHMmuiV8b",
+      "price_cents": 2599,
+      "currency": "USD",
+      "coupon": "QYP0LB2R",
+      "notes": "Was $50.00 (48% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/sRMHMmuiV8b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/sRMHMmuiV8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
+          "price_text": "$25.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$25.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "678ebc40ab8934ae0e84b4e3",
       "title": "NewHome Three-Piece Pre-Seasoned Non-Stick Cast Iron Skillet Set (6\", 8\", 10\")",
       "retailer": "https://mavely.app.link/uaEFHrqjH7b",
@@ -85152,6 +85678,40 @@
       }
     },
     {
+      "id": "74c2fcab1c2c6134e7806d31",
+      "title": "30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath",
+      "retailer": null,
+      "price_cents": 2999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/YHrPSbYH18b",
+      "url": "https://mavely.app.link/YHrPSbYH18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/YHrPSbYH18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
+          "price_text": "$29.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "770d43f10fec5de6a04ec517",
       "title": "Turtle Beach - Atlas 200 Wired Over-Ear Gaming Headset for PlayStation 5 & PlayStation 4 - White",
       "retailer": "https://bestbuycreators.7tiv.net/5koLE2",
@@ -86899,6 +87459,40 @@
           "tab": "Sports & Outdoors",
           "price_text": "$29.99"
         },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$29.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "e5f6bf2aa3a8b8e233edf28b",
+      "title": "30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath",
+      "retailer": "https://mavely.app.link/YHrPSbYH18b",
+      "price_cents": 2999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $97.00 (69% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/YHrPSbYH18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/YHrPSbYH18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
         {
           "gid": "0",
           "tab": "Master List",
@@ -89601,6 +90195,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$31.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$31.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "7961de0649b3dd6bf081c276",
+      "title": "Michael Kors Rosie Metallic Snake Embossed Leather Sandal - Silver",
+      "retailer": "https://mavely.app.link/He9rFHdL18b",
+      "price_cents": 3199,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $149.50 (79% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/He9rFHdL18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/He9rFHdL18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$31.99"
         },
         {
@@ -96350,6 +96983,45 @@
         {
           "gid": "1423386812",
           "tab": "Personal Care",
+          "price_text": "$36.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "3fac1721150bacbc1e9f5537",
+      "title": "Rowenta, Iron, Smart Temp Stainless Steel Soleplate Steam Iron for Clothes, 380 Microsteam Holes, 1725 Watts Ironing, Auto-Off, Fabric Steamer, Black Clothes Iron, DW3261, Black",
+      "retailer": "https://mavely.app.link/Xzg0UfuD18b",
+      "price_cents": 3699,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $59.99 (38% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/Xzg0UfuD18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/Xzg0UfuD18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$36.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
           "price_text": "$36.99"
         }
       ],
@@ -106372,6 +107044,45 @@
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
       "retailer_url": null,
       "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
+      "sources": [
+        {
+          "gid": "1760337101",
+          "tab": "Gift Cards",
+          "price_text": "$42.50"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$42.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "ba55f767547cf051738cc6c2",
+      "title": "One4all Let's Eat Physical Gift Card - $50",
+      "retailer": "https://mavely.app.link/UvuWSzrK18b",
+      "price_cents": 4250,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $50.00 (15% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/UvuWSzrK18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
+      "retailer_url": "https://mavely.app.link/UvuWSzrK18b",
+      "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
       "sources": [
         {
@@ -139661,6 +140372,45 @@
       }
     },
     {
+      "id": "653fdec84a453ee0bbfe6e80",
+      "title": "Nike LeBron XXIII 'Bubble Boy' Basketball Shoes",
+      "retailer": "https://mavely.app.link/ZROkyi4S18b",
+      "price_cents": 7897,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $209.99 (62% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/ZROkyi4S18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1154128692",
+      "retailer_url": "https://mavely.app.link/ZROkyi4S18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1154128692",
+      "sources": [
+        {
+          "gid": "1154128692",
+          "tab": "Sports & Outdoors",
+          "price_text": "$78.97"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$78.97"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "3bda440e72e284c189a97126",
       "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 — Cyber Monday Deal",
       "retailer": "https://mavely.app.link/M7r9AtLzx7b",
@@ -140450,6 +141200,45 @@
       "url": "https://mavely.app.link/jI4W6T2bQ8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/jI4W6T2bQ8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$79.20"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$79.20"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "c43b39cd5e01dc6879d17aad",
+      "title": "Michael Kors Jet Set Large Saffiano Leather Shoulder Bag - Luggage",
+      "retailer": "https://mavely.app.link/z2J4mFrM18b",
+      "price_cents": 7920,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $398.00 (80% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/z2J4mFrM18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/z2J4mFrM18b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
@@ -157622,6 +158411,84 @@
       }
     },
     {
+      "id": "f6b1436839b16d7d65250614",
+      "title": "MasterCard Physical Gift Card – $100 with No Fee",
+      "retailer": "https://mavely.app.link/tZk90s5P18b",
+      "price_cents": 10000,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $105.95 (6% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/tZk90s5P18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
+      "retailer_url": "https://mavely.app.link/tZk90s5P18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1760337101",
+      "sources": [
+        {
+          "gid": "1760337101",
+          "tab": "Gift Cards",
+          "price_text": "$100.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$100.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "589947fd7c7253ff3d62acfa",
+      "title": "Makita XAG04Z 18V LXT Brushless Cordless 4-1/2\" / 5\" Angle Grinder (Tool Only)",
+      "retailer": "https://mavely.app.link/GlYhOvmF18b",
+      "price_cents": 10042,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $110.00 (9% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/GlYhOvmF18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/GlYhOvmF18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
+          "price_text": "$100.42"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$100.42"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "fa713492748424d89ac94dd2",
       "title": "Logitech G PRO X Superlight 2 DEX Lightspeed Wireless Gaming Mouse - Magenta",
       "retailer": "https://mavely.app.link/4tB7eMl5F8b",
@@ -159418,6 +160285,45 @@
       "coupon": null,
       "notes": "Was $199.95 (45% off); Posted Dec 8; Price can change; check before posting",
       "url": "https://bestbuycreators.7tiv.net/WOVXgA",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$108.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$108.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "9f8ca41eb3891dbfef2723a9",
+      "title": "GTPlayer - Gaming Chair Breathable Fabric Ergonomic Computer Desk Chair - AGRAY",
+      "retailer": "https://bestbuycreators.7tiv.net/PzX06R",
+      "price_cents": 10899,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $189.99 (43% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/PzX06R",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "retailer_url": null,
       "link_type": "offer_link",
@@ -162991,6 +163897,45 @@
       }
     },
     {
+      "id": "09d70b1f3b2d82d04018ddfc",
+      "title": "LEGO Jurassic World: Jurassic Park Jeep Wrangler 77984",
+      "retailer": "https://mavely.app.link/ODSoqThL18b",
+      "price_cents": 11999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $199.99 (40% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/ODSoqThL18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "retailer_url": "https://mavely.app.link/ODSoqThL18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "sources": [
+        {
+          "gid": "666531270",
+          "tab": "Toys",
+          "price_text": "$119.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$119.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "0f1c42fe12bfc224a97d359b",
       "title": "Samsonite Freeform 2-Piece Luggage Set Sky Blue",
       "retailer": "https://mavely.app.link/YX42bANiO8b",
@@ -166005,6 +166950,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$129.01"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "9dfc125c4a6d6bf2bf790125",
+      "title": "PlayStation DualSense Edge Wireless Controller - Midnight Black",
+      "retailer": "https://mavely.app.link/PiGhUMcI18b",
+      "price_cents": 12935,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/PiGhUMcI18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/PiGhUMcI18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$129.35"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$129.35"
         }
       ],
       "price_conflict": false,
@@ -179415,6 +180399,45 @@
       }
     },
     {
+      "id": "48cdfe4f461003682afb688e",
+      "title": "Iceman by Chefman Slush-Ease MAX Slushy Maker",
+      "retailer": "https://mavely.app.link/eTpBU2uW18b",
+      "price_cents": 16999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $299.99 (43% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/eTpBU2uW18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/eTpBU2uW18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$169.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$169.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "53985904d651d9ecf430348a",
       "title": "Apple - AirPods Pro 3, Wireless Active Noise Cancelling Earbuds with Heart Rate Sensing Feature - White",
       "retailer": "https://bestbuycreators.7tiv.net/Gbd4aB",
@@ -181556,6 +182579,45 @@
         {
           "gid": "618994169",
           "tab": "Other",
+          "price_text": "$179.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$179.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "4bfd231fc26237639baab5b3",
+      "title": "Steve Madden Deluxe 3-Pc. Luggage Set",
+      "retailer": "https://mavely.app.link/w8xAKONK18b",
+      "price_cents": 17999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $449.99 (60% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/w8xAKONK18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/w8xAKONK18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$179.99"
         },
         {
@@ -191894,6 +192956,74 @@
       }
     },
     {
+      "id": "2213181bae329f93e9c7539e",
+      "title": "Tree Classics by Balsam Hill 7.5-ft Slim Grand Fir Pre-Lit Artificial Christmas Tree with Multicolor Twinkling LED Lights",
+      "retailer": "https://mavely.app.link/xhAuulYR18b",
+      "price_cents": 23450,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $469.00 (50% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/xhAuulYR18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/xhAuulYR18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$234.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "fca60a301be1ba4af0a6d577",
+      "title": "Tree Classics by Balsam Hill 7.5-ft Slim Grand Fir Pre-Lit Artificial Christmas Tree with Multicolor Twinkling LED Lights",
+      "retailer": null,
+      "price_cents": 23450,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/xhAuulYR18b",
+      "url": "https://mavely.app.link/xhAuulYR18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/xhAuulYR18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
+          "price_text": "$234.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "0c387b1778369656ba9637a6",
       "title": "Original Penguin Norton 3-Pc. Softside Spinner Luggage Set",
       "retailer": "https://mavely.app.link/lGplGvwhI8b",
@@ -193563,6 +194693,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$249.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "76cc5fb6724cdca820cd3366",
+      "title": "Rockland Polo Equipment 4-Piece Wheeled Luggage Set",
+      "retailer": "https://mavely.app.link/n4jDflHJ18b",
+      "price_cents": 24974,
+      "currency": "USD",
+      "coupon": "TAKE25OFF",
+      "notes": "Was $554.99 (55% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/n4jDflHJ18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/n4jDflHJ18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$249.74"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$249.74"
         }
       ],
       "price_conflict": false,
@@ -196373,6 +197542,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$269.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$269.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "2c2141037a46b0845e17d95f",
+      "title": "Bugatti Brussels Hard Side 3-Piece Luggage Set",
+      "retailer": "https://mavely.app.link/gPTAvfRP18b",
+      "price_cents": 26999,
+      "currency": "USD",
+      "coupon": "TAKE25OFF",
+      "notes": "Was $599.99 (55% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/gPTAvfRP18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/gPTAvfRP18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$269.99"
         },
         {
@@ -203115,6 +204323,84 @@
       }
     },
     {
+      "id": "f8ba2c78b5c5e9aba4d1856d",
+      "title": "Dyson - Hot+Cool AM09 Tower, Heater and Fan - Iron/blue",
+      "retailer": "https://bestbuycreators.7tiv.net/OYgR6N",
+      "price_cents": 32499,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $499.99 (35% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/OYgR6N",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$324.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$324.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "24e4b5e637019bf06b6bb4d2",
+      "title": "COACH Kisslock Medium Suede Frame Bag 27",
+      "retailer": "https://mavely.app.link/PKE7fkhR18b",
+      "price_cents": 32500,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $650.00 (50% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/PKE7fkhR18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/PKE7fkhR18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$325.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$325.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "6bbe886f6112bdfe98322019",
       "title": "MSI MAG X870E Tomahawk MAX WiFi V1 Motherboard, ATX - Supports AMD Ryzen 9000/8000 / 7000 Processors, AM5-80A SPS VRM, DDR5 Memory Boost 8400+ MT/s (OC), PCIe 5.0 x16, M.2 Gen5, Wi-Fi 7, 5G LAN",
       "retailer": "https://mavely.app.link/vSZbHF2Eo8b",
@@ -206646,6 +207932,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$394.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "acd188c1023217b546e56973",
+      "title": "Madison Park Signature Hollywood Glam Comforter Set with Throw Pillows (KING, 9-piece)",
+      "retailer": "https://mavely.app.link/xvbAD5kT18b",
+      "price_cents": 39524,
+      "currency": "USD",
+      "coupon": "TAKE25OFF",
+      "notes": "Was $849.99 (54% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/xvbAD5kT18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/xvbAD5kT18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$395.24"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$395.24"
         }
       ],
       "price_conflict": false,
@@ -218772,6 +220097,45 @@
       }
     },
     {
+      "id": "8536d81f6335afa0b087be59",
+      "title": "Samsung - 30 in. Wide 5 Elements 6.3 cu. ft. Freestanding Electric Range with Rapid Boil, WiFi & Self Clean - Stainless Steel",
+      "retailer": "https://bestbuycreators.7tiv.net/E0mb5X",
+      "price_cents": 63999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $899.99 (29% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/E0mb5X",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$639.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$639.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "fd75352167d2977808336b35",
       "title": "UGREEN NAS DXP4800 Pro 4-Bay for IT Professionals, Developers & Power Users — Cyber Monday Deal",
       "retailer": "https://mavely.app.link/bI2acsCIu8b",
@@ -221750,6 +223114,45 @@
       }
     },
     {
+      "id": "ad70277f19b2f9d61e1929a9",
+      "title": "HP - Victus 15.6\" Full HD Gaming Laptop - AMD Ryzen 5 7535HS (2023) - 8GB DDR5 Memory - GeForce RTX 3050 - 512GB Storage - Mica Silver",
+      "retailer": "https://bestbuycreators.7tiv.net/gRjPv5",
+      "price_cents": 69999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $1,249.99 (44% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/gRjPv5",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$699.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$699.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "af14c58b1370acb27fd7f5b2",
       "title": "HP OmniBook X Flip 2-in-1 16\" 2K OLED Touchscreen Laptop — Cyber Monday Deal",
       "retailer": "https://bestbuycreators.7tiv.net/AgvnMx",
@@ -222001,6 +223404,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$711.79"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "260c37f8161af4512196db52",
+      "title": "Samsung - 30 in. Wide 5 Burner 6.0 cu. ft. Freestanding Gas Range with 18K BTU Dual Power Burner & Self Clean - Stainless Steel",
+      "retailer": "https://bestbuycreators.7tiv.net/4ab5Z1",
+      "price_cents": 71999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $899.99 (20% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/4ab5Z1",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$719.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$719.99"
         }
       ],
       "price_conflict": false,
