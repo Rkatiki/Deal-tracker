@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T08:09:53+00:00",
+  "retrieved_at": "2026-12-20T14:32:28+00:00",
   "sheet_id": "18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4",
   "tabs": [
     {
@@ -13,7 +13,7 @@
       "gid": "0",
       "name": "Master List",
       "method": "gviz_csv",
-      "count": 5695
+      "count": 5704
     },
     {
       "gid": "447244790",
@@ -25,7 +25,7 @@
       "gid": "2126119671",
       "name": "Household",
       "method": "gviz_csv",
-      "count": 958
+      "count": 962
     },
     {
       "gid": "1760337101",
@@ -55,7 +55,7 @@
       "gid": "1423386812",
       "name": "Personal Care",
       "method": "gviz_csv",
-      "count": 437
+      "count": 438
     },
     {
       "gid": "1655275521",
@@ -67,19 +67,19 @@
       "gid": "666531270",
       "name": "Toys",
       "method": "gviz_csv",
-      "count": 266
+      "count": 267
     },
     {
       "gid": "1904736644",
       "name": "Hardware-Tools",
       "method": "gviz_csv",
-      "count": 237
+      "count": 238
     },
     {
       "gid": "47040948",
       "name": "Fashion",
       "method": "gviz_csv",
-      "count": 1058
+      "count": 1060
     },
     {
       "gid": "618994169",
@@ -9077,6 +9077,45 @@
         {
           "gid": "666531270",
           "tab": "Toys",
+          "price_text": "$3.98"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$3.98"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "f96fb69e7b57d29feb74d4c2",
+      "title": "Spyder Black Series Bi-metal 12-in 10/14 TPI Thick metal cutting Reciprocating Saw Blade Set 3-Pack",
+      "retailer": "https://mavely.app.link/7o1xN9N508b",
+      "price_cents": 398,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $20.98 (81% off); Posted Dec 19; Price can change; check before posting",
+      "url": "https://mavely.app.link/7o1xN9N508b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/7o1xN9N508b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
           "price_text": "$3.98"
         },
         {
@@ -19467,6 +19506,45 @@
       }
     },
     {
+      "id": "223439d710bac7bb7112eb0c",
+      "title": "Disney Marvel Spider-Man Toddler Clogs (4 Colors)",
+      "retailer": "https://mavely.app.link/2lATuh6B18b",
+      "price_cents": 699,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $30.00 (77% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/2lATuh6B18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/2lATuh6B18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$6.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$6.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "26a1bcbd706906ffd67e6a57",
       "title": "Electric Mixer - Capuccino, Milkshake, Egg Beater, Whisk Frother",
       "retailer": "Groupon",
@@ -20262,6 +20340,45 @@
         {
           "gid": "618994169",
           "tab": "Other",
+          "price_text": "$6.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$6.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "ce8d8d0c2265d67d258554c1",
+      "title": "Sanrio Hello Kitty and Friends Kids' Faux Leather Mini Shoulder Bag, Light Blue",
+      "retailer": "https://mavely.app.link/OXOeazJ708b",
+      "price_cents": 699,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $14.98 (53% off); Posted Dec 19; Price can change; check before posting",
+      "url": "https://mavely.app.link/OXOeazJ708b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/OXOeazJ708b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$6.99"
         },
         {
@@ -22683,6 +22800,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$7.79"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "26f8436dd3b2df9fa58237f2",
+      "title": "LEGO Botanicals Cosmos Flowers - Building Toys for Kids, Girls & Boys, Ages 9+ - Artificial Flower Decor for Desk, Bedroom or Dorm - Gift for Birthdays - 11514",
+      "retailer": "https://mavely.app.link/oGvd9NMB18b",
+      "price_cents": 782,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $14.99 (48% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/oGvd9NMB18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "retailer_url": "https://mavely.app.link/oGvd9NMB18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "sources": [
+        {
+          "gid": "666531270",
+          "tab": "Toys",
+          "price_text": "$7.82"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$7.82"
         }
       ],
       "price_conflict": false,
@@ -108406,6 +108562,45 @@
       }
     },
     {
+      "id": "ac8dd1f804c75237658ef919",
+      "title": "Costway Small Bathroom Storage Cabinet 4-Tier Narrow Toilet Side Storage Cabinet Black",
+      "retailer": "https://mavely.app.link/Q155SXCy18b",
+      "price_cents": 4449,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $74.99 (41% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/Q155SXCy18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/Q155SXCy18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$44.49"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$44.49"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "d35ad7ccf654a113e9da3cf5",
       "title": "UA Micro G® Valsetz Men's Tactical Boots",
       "retailer": "https://mavely.app.link/TVyP2Dkdy8b",
@@ -145936,6 +146131,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$88.18"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "eb7f9e610be547436c1f8824",
+      "title": "Bestier L-Shaped Gaming Desk with Power Outlets, LED Lights and Reversible Storage Shelves & Hooks 42\" Wide - Black Carbon Fiber",
+      "retailer": "https://bestbuycreators.7tiv.net/ZVObO1",
+      "price_cents": 8834,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $149.99 (41% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/ZVObO1",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$88.34"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$88.34"
         }
       ],
       "price_conflict": false,
@@ -197229,6 +197463,40 @@
       }
     },
     {
+      "id": "665db4c2fd48b450a2d45ae2",
+      "title": "Therabody TheraFace Mask LED Skincare Device - White",
+      "retailer": null,
+      "price_cents": 27999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://bestbuycreators.7tiv.net/dyQKmM",
+      "url": "https://bestbuycreators.7tiv.net/dyQKmM",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$279.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "7014b84d566212f4eb69baa8",
       "title": "Ted by Ted Baker Men's Genuine Suede Trucker Jacket",
       "retailer": "https://mavely.app.link/OFmn7ZIhD8b",
@@ -197588,6 +197856,40 @@
           "tab": "Electronics",
           "price_text": "$279.99"
         },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$279.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "ea4a46b87da3544faf6341d5",
+      "title": "Therabody TheraFace Mask LED Skincare Device - White",
+      "retailer": "https://bestbuycreators.7tiv.net/dyQKmM",
+      "price_cents": 27999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $379.99 (26% off); Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/dyQKmM",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
         {
           "gid": "0",
           "tab": "Master List",
@@ -198071,6 +198373,45 @@
         "max_usd": null,
         "preferred_usd": null,
         "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "7479f92aa4df2030ca855a67",
+      "title": "Typhur Dome 2 Self-Clean Air Fryer with Dual Heating, Fits 12\" Pizza, 15 Functions, PFAS-Free, App Control - Gunmetal Gray",
+      "retailer": "https://bestbuycreators.7tiv.net/X4byba",
+      "price_cents": 28495,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $399.99 (29% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/X4byba",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$284.95"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$284.95"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "air_fryer",
+        "variant": null,
+        "status": "over_budget",
+        "score": 0,
+        "max_usd": 75,
+        "preferred_usd": null,
+        "within_budget": false,
         "comparisons": {},
         "savings_vs_comparison_cents": null,
         "evidence": {}
@@ -208186,6 +208527,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$401.10"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "2f5965a7fc282b20f06699bf",
+      "title": "Madison Park Signature Chapman Chenille Lurex Jacquard Comforter Set (King, 9-Piece)",
+      "retailer": "https://mavely.app.link/6RAhNZNB18b",
+      "price_cents": 40454,
+      "currency": "USD",
+      "coupon": "TAKE25OFF",
+      "notes": "Was $869.99 (54% off); Posted Dec 20; Price can change; check before posting",
+      "url": "https://mavely.app.link/6RAhNZNB18b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/6RAhNZNB18b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$404.54"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$404.54"
         }
       ],
       "price_conflict": false,
