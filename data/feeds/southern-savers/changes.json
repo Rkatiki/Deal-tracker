@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T05:42:56.540715+00:00",
+  "retrieved_at": "2026-12-20T12:54:41.489022+00:00",
   "source": {
     "id": "southern-savers",
     "name": "Southern Savers",
@@ -9,5 +9,32 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "12bc1b7337342a45ff443d35",
+      "types": [
+        "new"
+      ],
+      "title": "Sunday Deals 12/20: Carter’s PJs $8.49, Sambas & More Best Deals!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.southernsavers.com/sunday-deals-12-13-bath-body-works-b2g4-sephora-80-off-more-best-deals/",
+      "source_url": "https://www.southernsavers.com/sunday-deals-12-13-bath-body-works-b2g4-sephora-80-off-more-best-deals/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

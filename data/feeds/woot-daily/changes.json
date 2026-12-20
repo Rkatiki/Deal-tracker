@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T05:42:56.540715+00:00",
+  "retrieved_at": "2026-12-20T12:54:41.489022+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,32 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "216f9612668bbc7b5de6dfb5",
-      "types": [
-        "removed"
-      ],
-      "title": "Billie Razor Refills Women, 4 ct",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/billie-razor-refills-women-4-ct",
-      "source_url": "https://forums.woot.com/t/billie-razor-refills-women-4-ct/2718157",
-      "retailer_url": "https://www.woot.com/offers/billie-razor-refills-women-4-ct",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
