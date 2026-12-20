@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T12:54:41.489022+00:00",
+  "retrieved_at": "2026-12-20T18:54:05.128931+00:00",
   "source": {
     "id": "wired",
     "name": "WIRED Deals",
@@ -8,58 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "4c3bbd79dca5a4755e89277b",
-      "types": [
-        "new"
-      ],
-      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
-      "source_url": "https://www.wired.com/story/best-aer-deals-december-2026/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9f8a02745c3e43fc28cc51f8",
-      "types": [
-        "new"
-      ],
-      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
-      "source_url": "https://www.wired.com/story/best-atandt-iphone-deal/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }

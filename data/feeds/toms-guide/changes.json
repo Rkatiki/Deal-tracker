@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T12:54:41.489022+00:00",
+  "retrieved_at": "2026-12-20T18:54:05.128931+00:00",
   "source": {
     "id": "toms-guide",
     "name": "Tom's Guide",
@@ -9,58 +9,5 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "69c0fa4b9afe0f34a1cb8fbf",
-      "types": [
-        "removed"
-      ],
-      "title": "I’ve just found 5 must-have kitchen essentials that will make holiday cooking a breeze — here are my top picks under $20",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.tomsguide.com/home/ive-just-found-5-must-have-kitchen-essentials-that-will-make-holiday-cooking-a-breeze-here-are-my-top-picks-under-usd20",
-      "source_url": "https://www.tomsguide.com/home/ive-just-found-5-must-have-kitchen-essentials-that-will-make-holiday-cooking-a-breeze-here-are-my-top-picks-under-usd20",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "953696b592f521d0e4757130",
-      "types": [
-        "new"
-      ],
-      "title": "21 best stocking stuffers under $50 — last-minute deals from Apple, YETI, Ninja and more",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.tomsguide.com/sales-events/21-best-stocking-stuffers-under-usd50-last-minute-deals-from-apple-yeti-ninja-and-more",
-      "source_url": "https://www.tomsguide.com/sales-events/21-best-stocking-stuffers-under-usd50-last-minute-deals-from-apple-yeti-ninja-and-more",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
