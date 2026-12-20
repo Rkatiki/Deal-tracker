@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T18:54:05.128931+00:00",
+  "retrieved_at": "2026-12-20T23:55:52.713767+00:00",
   "source": {
     "id": "toms-guide",
     "name": "Tom's Guide",
@@ -9,5 +9,32 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "4ef0e3253bf63942e31e2fd7",
+      "types": [
+        "removed"
+      ],
+      "title": "Need a last-minute Christmas stocking stuffer? Here are two viral TikTok keychain cameras I recommend under $40",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/cameras-photography/pocket-keychain-cameras-holidays-2026",
+      "source_url": "https://www.tomsguide.com/cameras-photography/pocket-keychain-cameras-holidays-2026",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
