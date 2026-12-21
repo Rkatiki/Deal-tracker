@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-20T23:55:52.713767+00:00",
+  "retrieved_at": "2026-12-21T06:27:05.507668+00:00",
   "source": {
     "id": "clark-deals",
     "name": "Clark Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "ce7c996356a3c041d4e51da1",
+      "types": [
+        "removed"
+      ],
+      "title": "Today only: Keurig K-Express coffee maker for $50",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/keurig-k-express-coffee-maker/",
+      "source_url": "https://clarkdeals.com/home-kitchen/keurig-k-express-coffee-maker/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d6c91901227242dca985ff13",
+      "types": [
+        "new"
+      ],
+      "title": "Oxo bristle-free coiled grill brush replacement head for $9",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://clarkdeals.com/home-kitchen/grills/oxo-bristle-free-coiled-grill-brush-replacement-head/",
+      "source_url": "https://clarkdeals.com/home-kitchen/grills/oxo-bristle-free-coiled-grill-brush-replacement-head/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
