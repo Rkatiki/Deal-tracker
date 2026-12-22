@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-21T23:16:32.087518+00:00",
+  "retrieved_at": "2026-12-22T07:05:50.259827+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,58 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "2e6773b71a0791d2226b18c9",
-      "types": [
-        "removed"
-      ],
-      "title": "NFL Fleece Blanket & Stainless Bottle Gift Pack",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/nfl-fleece-blanket-stainless-bottle-gift-pack",
-      "source_url": "https://forums.woot.com/t/nfl-fleece-blanket-stainless-bottle-gift-pack/2721177",
-      "retailer_url": "https://www.woot.com/offers/nfl-fleece-blanket-stainless-bottle-gift-pack",
-      "link_type": "retailer"
-    },
-    {
-      "id": "c41b64ab63dfaa7c8ef6626e",
-      "types": [
-        "new"
-      ],
-      "title": "Deluxe Portable Cassette Player Tape Recorder",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/deluxe-portable-cassette-player-tape-recorder-4",
-      "source_url": "https://forums.woot.com/t/deluxe-portable-cassette-player-tape-recorder/2758677",
-      "retailer_url": "https://www.woot.com/offers/deluxe-portable-cassette-player-tape-recorder-4",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
