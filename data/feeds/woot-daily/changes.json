@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-23T11:52:17.318655+00:00",
+  "retrieved_at": "2026-12-23T19:20:37.112139+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,32 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "a6ce0342df91dbbd5c02e389",
+      "types": [
+        "new"
+      ],
+      "title": "Squishmallows Original 12in Mipsy The Green Axolotl",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/squishmallows-original-12in-mipsy-the-green-axolotl-8",
+      "source_url": "https://forums.woot.com/t/squishmallows-original-12in-mipsy-the-green-axolotl/2761847",
+      "retailer_url": "https://www.woot.com/offers/squishmallows-original-12in-mipsy-the-green-axolotl-8",
+      "link_type": "retailer"
+    }
+  ]
 }
