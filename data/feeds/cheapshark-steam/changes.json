@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-22T21:42:42.215173+00:00",
+  "retrieved_at": "2026-12-23T02:57:38.453029+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,110 +9,5 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "4080254066725d78999d6291",
-      "types": [
-        "new"
-      ],
-      "title": "Rise of the Tomb Raider",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 299,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/391220/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D",
-      "retailer_url": "https://store.steampowered.com/app/391220/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "7e85a796aa56bf47c894808e",
-      "types": [
-        "removed"
-      ],
-      "title": "Hoodies Squad: Alcoholypse",
-      "retailer": "Steam",
-      "previous_price_cents": 1256,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/2845310/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=yBxLOJwsFYqBjKTd8RTl4Fkk43Hbe4%2FczotUNaRuSn8%3D",
-      "retailer_url": "https://store.steampowered.com/app/2845310/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "b1ff4da35ef18e4c794cb15d",
-      "types": [
-        "removed"
-      ],
-      "title": "The Serena Villa Files",
-      "retailer": "Steam",
-      "previous_price_cents": 1448,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/4893850/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=FSU%2FQCeRl9oHGssyhSon5TD8FnLNOvL86BLM6LpLN00%3D",
-      "retailer_url": "https://store.steampowered.com/app/4893850/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "ed12c32ae666cab87943eadf",
-      "types": [
-        "new"
-      ],
-      "title": "Company of Heroes",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 299,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/4560/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=jMk%2BhjGpIo9Go5VfAYi1PHYlp%2FFpcax2ABPgj4Gj%2FPo%3D",
-      "retailer_url": "https://store.steampowered.com/app/4560/",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
