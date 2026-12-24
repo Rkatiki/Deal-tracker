@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-24T09:28:37.713559+00:00",
+  "retrieved_at": "2026-12-24T17:28:14.515162+00:00",
   "source": {
     "id": "wired",
     "name": "WIRED Deals",
@@ -8,5 +8,32 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "176bc9a1324280f94b109e4e",
+      "types": [
+        "removed"
+      ],
+      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+      "source_url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }

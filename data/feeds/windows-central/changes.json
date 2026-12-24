@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-24T09:28:37.713559+00:00",
+  "retrieved_at": "2026-12-24T17:28:14.515162+00:00",
   "source": {
     "id": "windows-central",
     "name": "Windows Central",
@@ -9,5 +9,84 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "7e1263b0368fb6c5e81fa3a3",
+      "types": [
+        "removed"
+      ],
+      "title": "Dell's 1TB touchscreen laptop is $420 off",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/hardware/dell/this-dell-laptop-packs-16gb-ram-and-a-massive-1tb-ssd-and-best-buy-just-knocked-usd420-off-but-only-for-today",
+      "source_url": "https://www.windowscentral.com/hardware/dell/this-dell-laptop-packs-16gb-ram-and-a-massive-1tb-ssd-and-best-buy-just-knocked-usd420-off-but-only-for-today",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9efbe396dc86bc5f66ae9479",
+      "types": [
+        "new"
+      ],
+      "title": "Xbox Wireless Controller drops to $42 at Amazon, with discounts on multiple colors",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/accessories/still-need-another-xbox-controller-amazon-just-dropped-the-price",
+      "source_url": "https://www.windowscentral.com/accessories/still-need-another-xbox-controller-amazon-just-dropped-the-price",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b5a54c0fdcc596695a61572c",
+      "types": [
+        "removed"
+      ],
+      "title": "Best Buy discounts ASUS mesh Wi-Fi 7 and routers by up to $300",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.windowscentral.com/accessories/networking/asus-wi-fi-7-routers-an-option-for-every-home",
+      "source_url": "https://www.windowscentral.com/accessories/networking/asus-wi-fi-7-routers-an-option-for-every-home",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
