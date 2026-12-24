@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-24T00:55:45.949720+00:00",
+  "retrieved_at": "2026-12-24T09:28:37.713559+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -11,9 +11,35 @@
   "baseline": false,
   "events": [
     {
+      "id": "1bb223409d76e9530221acc3",
+      "types": [
+        "removed"
+      ],
+      "title": "Today’s best laptop deals: Save big on work, school, home use, and gaming",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "source_url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "2ee220fce2aeea1fb3bcf209",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Best VPN deals: Protect your privacy for the lowest prices",
       "retailer": null,
