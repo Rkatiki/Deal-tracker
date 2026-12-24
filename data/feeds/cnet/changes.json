@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-24T17:28:14.515162+00:00",
+  "retrieved_at": "2026-12-24T23:17:09.624146+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,58 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "13e313dcd05918a4546a9b17",
-      "types": [
-        "new"
-      ],
-      "title": "Still Have Gifts to Buy With One Day Until Christmas? These Digital Deals Are Your Backup",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/last-minute-digital-deals-christmas/",
-      "source_url": "https://www.cnet.com/deals/last-minute-digital-deals-christmas/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d019660cf61c5f7c5bb7eee6",
-      "types": [
-        "removed"
-      ],
-      "title": "Amazon Deals of the Day: Give a Safe Ride With 15% Off Uber Gift Cards",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-15/",
-      "source_url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-15/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
