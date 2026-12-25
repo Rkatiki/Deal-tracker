@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-25T05:59:33+00:00",
+  "retrieved_at": "2026-12-25T13:46:15+00:00",
   "sheet_id": "18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4",
   "tabs": [
     {
@@ -13,19 +13,19 @@
       "gid": "0",
       "name": "Master List",
       "method": "gviz_csv",
-      "count": 6407
+      "count": 6417
     },
     {
       "gid": "447244790",
       "name": "Electronics",
       "method": "gviz_csv",
-      "count": 2093
+      "count": 2096
     },
     {
       "gid": "2126119671",
       "name": "Household",
       "method": "gviz_csv",
-      "count": 1082
+      "count": 1084
     },
     {
       "gid": "1760337101",
@@ -49,13 +49,13 @@
       "gid": "1033372714",
       "name": "Jewelry",
       "method": "gviz_csv",
-      "count": 72
+      "count": 73
     },
     {
       "gid": "1423386812",
       "name": "Personal Care",
       "method": "gviz_csv",
-      "count": 492
+      "count": 494
     },
     {
       "gid": "1655275521",
@@ -79,7 +79,7 @@
       "gid": "47040948",
       "name": "Fashion",
       "method": "gviz_csv",
-      "count": 1220
+      "count": 1222
     },
     {
       "gid": "618994169",
@@ -91261,6 +91261,45 @@
       }
     },
     {
+      "id": "03002b1fc51efdff78ac5da5",
+      "title": "Cooler Master 240L Core AIO CPU Liquid Cooler – 240mm Radiator, 2X ARGB PWM Fans, Patented Gen S Dual-Chamber Pump, Quiet Cooling & Easy Installation, AMD AM5/AM4 & Intel LGA 1851/1700, White",
+      "retailer": "https://mavely.app.link/bTmcuZBn98b",
+      "price_cents": 2799,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $84.99 (67% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/bTmcuZBn98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/bTmcuZBn98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$27.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$27.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "142a4784207a30a2ea177589",
       "title": "498-Pc LEGO Festive Gingerbread House (40809)",
       "retailer": "https://mavely.app.link/DRfKn5Yxw8b",
@@ -96552,6 +96591,45 @@
         {
           "gid": "1423386812",
           "tab": "Personal Care",
+          "price_text": "$29.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "117069c1d1c3cf07f8ee365f",
+      "title": "TNELTUEB Heated Socks for Men and Women, Rechargeable Electric Socks with App Control | 2x5000mAh Battery Powered",
+      "retailer": "https://mavely.app.link/arieEP5n98b",
+      "price_cents": 2999,
+      "currency": "USD",
+      "coupon": "RUJB79GD",
+      "notes": "Was $49.99 (40% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/arieEP5n98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/arieEP5n98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$29.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
           "price_text": "$29.99"
         }
       ],
@@ -104898,6 +104976,45 @@
       "link_type": "offer_link",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
       "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$32.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "d54aeb64afd105bd160f9093",
+      "title": "GLORIOUS GHS Eternal RGB Gaming Headset",
+      "retailer": "https://mavely.app.link/ntvCJuXp98b",
+      "price_cents": 3299,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $89.99 (63% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/ntvCJuXp98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/ntvCJuXp98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$32.99"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -124043,6 +124160,45 @@
       "url": "https://mavely.app.link/BqaWatQbI8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/BqaWatQbI8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$44.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$44.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "1de1808459d35edf43e43956",
+      "title": "Satin Shine High-Rise Tight 25\" Stripe",
+      "retailer": "https://mavely.app.link/6M4BXXej98b",
+      "price_cents": 4400,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $128.00 (66% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/6M4BXXej98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/6M4BXXej98b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
@@ -144617,6 +144773,40 @@
       }
     },
     {
+      "id": "490dc4393238e552ddf47da3",
+      "title": "Dreame - High-Speed Hair Dryer, 110,000 RPM Motor, 300 Million Negative Ions, Fast-Dry in 2 Minutes, Lightweight - Rose Gold",
+      "retailer": null,
+      "price_cents": 5999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://bestbuycreators.7tiv.net/0GWamO",
+      "url": "https://bestbuycreators.7tiv.net/0GWamO",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$59.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "4da8701d1319d39b8f435167",
       "title": "GOOLOO GP4000 4000A 12V Portable Car Battery Jump Starter w/ EVA Storage Case (Yellow)",
       "retailer": "https://mavely.app.link/cCshPPtNR8b",
@@ -144635,6 +144825,40 @@
           "tab": "Electronics",
           "price_text": "$59.99"
         },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$59.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "56fa87a1f6afdf1bc9dd9647",
+      "title": "Dreame - High-Speed Hair Dryer, 110,000 RPM Motor, 300 Million Negative Ions, Fast-Dry in 2 Minutes, Lightweight - Rose Gold",
+      "retailer": "https://bestbuycreators.7tiv.net/0GWamO",
+      "price_cents": 5999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $159.99 (63% off); Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/0GWamO",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
         {
           "gid": "0",
           "tab": "Master List",
@@ -197509,6 +197733,45 @@
       }
     },
     {
+      "id": "3c07c3aa4b959b96ceb7b2bf",
+      "title": "Hotel Collection Tessera Solid 3-Pc. Comforter Set, King/California King",
+      "retailer": "https://mavely.app.link/ILxY8ZAm98b",
+      "price_cents": 14993,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $625.00 (76% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/ILxY8ZAm98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/ILxY8ZAm98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$149.93"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$149.93"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "60dbeb9e1dbcc6b740d99c2b",
       "title": "Hotel Collection Giverny Floral 3-Pc. Comforter Set, King/California King",
       "retailer": "https://mavely.app.link/dXUhZW6SV8b",
@@ -202752,6 +203015,45 @@
       "url": "https://mavely.app.link/wSZruUOAG8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
       "retailer_url": "https://mavely.app.link/wSZruUOAG8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$164.93"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$164.93"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "7c7fc6771ab4b6511a5c36fd",
+      "title": "Hotel Collection Horizon Geometric 3-Pc. Duvet Cover Set, King/California King, Macy's Exclusive",
+      "retailer": "https://mavely.app.link/DPRq2tEi98b",
+      "price_cents": 16493,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $550.00 (70% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/DPRq2tEi98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/DPRq2tEi98b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
       "sources": [
@@ -215186,6 +215488,74 @@
       }
     },
     {
+      "id": "7fae65d37ecf8ff9248dbd0e",
+      "title": "iS Clinical Pure Renewal Collection",
+      "retailer": "HOLIDAYVIP",
+      "price_cents": 20160,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/2NjmOqPj98b",
+      "url": "https://mavely.app.link/2NjmOqPj98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/2NjmOqPj98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$201.60"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "fbea506c59b5d5c81c4f6186",
+      "title": "iS Clinical Pure Renewal Collection",
+      "retailer": "https://mavely.app.link/2NjmOqPj98b",
+      "price_cents": 20160,
+      "currency": "USD",
+      "coupon": "HOLIDAYVIP",
+      "notes": "Was $288.00 (30% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/2NjmOqPj98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/2NjmOqPj98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$201.60"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "3e058b8383db6115f1c5feba",
       "title": "Nathan James Floating Wall Book Shelves, 3-Tier Display Shelf, Decorative Modular Shelf in Solid Wood for Bedroom, Nursery, Bathroom or Kitchen, Set of 6",
       "retailer": "https://mavely.app.link/lAQ1rX17s8b",
@@ -225162,6 +225532,74 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$281.24"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "29082a4665093fa402e72b2d",
+      "title": "Forever Grown Diamonds Lab-Created Diamond Bolo Bracelet (1/3 ct. t.w.) in Sterling Silver",
+      "retailer": null,
+      "price_cents": 28350,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/SNEsngdr98b",
+      "url": "https://mavely.app.link/SNEsngdr98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1033372714",
+      "retailer_url": "https://mavely.app.link/SNEsngdr98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1033372714",
+      "sources": [
+        {
+          "gid": "1033372714",
+          "tab": "Jewelry",
+          "price_text": "$283.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "2c1b793f26540e10d359c32b",
+      "title": "Forever Grown Diamonds Lab-Created Diamond Bolo Bracelet (1/3 ct. t.w.) in Sterling Silver",
+      "retailer": "https://mavely.app.link/SNEsngdr98b",
+      "price_cents": 28350,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $810.00 (65% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/SNEsngdr98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/SNEsngdr98b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$283.50"
         }
       ],
       "price_conflict": false,
@@ -236275,6 +236713,45 @@
       "url": "https://mavely.app.link/KmZQCs9BG8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "retailer_url": "https://mavely.app.link/KmZQCs9BG8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$399.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$399.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "ab9ea7cc26ac8bdbc48399c0",
+      "title": "ASUS ROG Crosshair X870E Hero AMD ATX Motherboard",
+      "retailer": "https://mavely.app.link/Kv8EjJzo98b",
+      "price_cents": 39999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $804.53 (50% off); Posted Dec 24; Price can change; check before posting",
+      "url": "https://mavely.app.link/Kv8EjJzo98b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/Kv8EjJzo98b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
       "sources": [
