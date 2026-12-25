@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T07:04:16.938007+00:00",
+  "checked_at": "2026-12-25T16:00:19.951347+00:00",
   "sources": [
     {
       "id": "dealnews",
@@ -8,9 +8,9 @@
       "url": "https://www.dealnews.com/?rss=1&sort=time",
       "snapshot": "dealnews/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 50,
-      "candidate_count": 0
+      "candidate_count": 1
     },
     {
       "id": "slickdeals",
@@ -18,7 +18,7 @@
       "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
       "snapshot": "slickdeals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 25,
       "candidate_count": 0
     },
@@ -27,7 +27,8 @@
       "name": "Ben's Bargains",
       "url": "https://bensbargains.com/rss/",
       "snapshot": "bens-bargains/latest.json",
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTP 301 (curl exit 47)",
       "last_success_at": "2026-12-25T07:04:16.938007+00:00",
       "offer_count": 20,
       "candidate_count": 0
@@ -38,7 +39,7 @@
       "url": "https://forums.woot.com/c/deal-chatter/daily-deal/10.rss",
       "snapshot": "woot-daily/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 24,
       "candidate_count": 0
     },
@@ -48,7 +49,7 @@
       "url": "https://9to5toys.com/feed/",
       "snapshot": "9to5toys/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 50,
       "candidate_count": 0
     },
@@ -58,8 +59,8 @@
       "url": "https://9to5mac.com/guides/deals/feed/",
       "snapshot": "9to5mac/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
-      "offer_count": 24,
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
+      "offer_count": 23,
       "candidate_count": 0
     },
     {
@@ -68,7 +69,7 @@
       "url": "https://www.androidauthority.com/deals/feed/",
       "snapshot": "android-authority/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 80,
       "candidate_count": 0
     },
@@ -78,7 +79,7 @@
       "url": "https://feeds.macrumors.com/MacRumors-Deals",
       "snapshot": "macrumors/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 20,
       "candidate_count": 0
     },
@@ -88,7 +89,7 @@
       "url": "https://www.cnet.com/rss/deals/",
       "snapshot": "cnet/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 25,
       "candidate_count": 0
     },
@@ -98,7 +99,7 @@
       "url": "https://www.wired.com/feed/tag/deals/latest/rss",
       "snapshot": "wired/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 15,
       "candidate_count": 0
     },
@@ -108,8 +109,8 @@
       "url": "https://www.tomsguide.com/feeds.xml",
       "snapshot": "toms-guide/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
-      "offer_count": 9,
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
+      "offer_count": 4,
       "candidate_count": 0
     },
     {
@@ -118,7 +119,7 @@
       "url": "https://www.techradar.com/feeds.xml",
       "snapshot": "techradar/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 4,
       "candidate_count": 0
     },
@@ -128,8 +129,8 @@
       "url": "https://www.tomshardware.com/feeds.xml",
       "snapshot": "toms-hardware/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
-      "offer_count": 11,
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
+      "offer_count": 10,
       "candidate_count": 0
     },
     {
@@ -138,7 +139,7 @@
       "url": "https://www.windowscentral.com/feeds.xml",
       "snapshot": "windows-central/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 8,
       "candidate_count": 0
     },
@@ -148,7 +149,7 @@
       "url": "https://www.pcworld.com/feed",
       "snapshot": "pcworld/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 4,
       "candidate_count": 0
     },
@@ -157,9 +158,8 @@
       "name": "Clark Deals",
       "url": "https://clarkdeals.com/feed/",
       "snapshot": "clark-deals/latest.json",
-      "status": "failed",
-      "error": "HTTP 202 (curl exit 0)",
-      "last_success_at": "2026-12-24T23:17:09.624146+00:00",
+      "status": "ok",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 40,
       "candidate_count": 0
     },
@@ -169,7 +169,7 @@
       "url": "https://hip2save.com/feed/",
       "snapshot": "hip2save/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 77,
       "candidate_count": 0
     },
@@ -179,8 +179,8 @@
       "url": "https://www.dansdeals.com/feed/",
       "snapshot": "dans-deals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
-      "offer_count": 67,
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
+      "offer_count": 68,
       "candidate_count": 0
     },
     {
@@ -189,7 +189,7 @@
       "url": "https://www.southernsavers.com/feed/",
       "snapshot": "southern-savers/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 16,
       "candidate_count": 0
     },
@@ -199,8 +199,8 @@
       "url": "https://passionatepennypincher.com/feed/",
       "snapshot": "passionate-penny-pincher/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
-      "offer_count": 41,
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
+      "offer_count": 39,
       "candidate_count": 0
     },
     {
@@ -209,7 +209,7 @@
       "url": "https://www.freestufffinder.com/feed/",
       "snapshot": "free-stuff-finder/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 100,
       "candidate_count": 0
     },
@@ -219,7 +219,7 @@
       "url": "https://thefreebieguy.com/feed/",
       "snapshot": "freebie-guy/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 40,
       "candidate_count": 0
     },
@@ -228,9 +228,8 @@
       "name": "Living Rich With Coupons",
       "url": "https://www.livingrichwithcoupons.com/feed",
       "snapshot": "living-rich-with-coupons/latest.json",
-      "status": "failed",
-      "error": "XML declarations with a document type are unsupported",
-      "last_success_at": "2026-12-24T23:17:09.624146+00:00",
+      "status": "ok",
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
       "offer_count": 33,
       "candidate_count": 0
     },
@@ -240,8 +239,8 @@
       "url": "https://isthereanydeal.com/feeds/US/USD/deals.rss",
       "snapshot": "isthereanydeal/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-25T07:04:16.938007+00:00",
-      "offer_count": 150,
+      "last_success_at": "2026-12-25T16:00:19.951347+00:00",
+      "offer_count": 136,
       "candidate_count": 0
     },
     {
@@ -249,7 +248,8 @@
       "name": "CheapShark Steam Deals",
       "url": "https://www.cheapshark.com/api/1.0/deals?storeID=1&upperPrice=15&pageSize=30",
       "snapshot": "cheapshark-steam/latest.json",
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTP 000 (curl exit 28)",
       "last_success_at": "2026-12-25T07:04:16.938007+00:00",
       "offer_count": 30,
       "candidate_count": 0
@@ -266,7 +266,38 @@
       "candidate_count": 8
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "id": "99ea8bd78d18b46036c2d6d9",
+      "title": "Shark Matrix Plus 2-in-1 Robot Vacuum & Mop with Sonic Mopping for $300 + free shipping",
+      "url": "https://www.dealnews.com/products/Shark/Shark-Matrix-Plus-2-in-1-Robot-Vacuum-Mop-with-Sonic-Mopping/483294.html?iref=rss",
+      "source_url": "https://www.dealnews.com/products/Shark/Shark-Matrix-Plus-2-in-1-Robot-Vacuum-Mop-with-Sonic-Mopping/483294.html?iref=rss",
+      "retailer_url": null,
+      "link_type": "source",
+      "retailer": "Amazon",
+      "price_cents": 30000,
+      "headline_price_cents": null,
+      "price_source": "publisher_structured_data",
+      "currency": "USD",
+      "source_id": "dealnews",
+      "publisher": "DealNews",
+      "published_at": "2026-12-25T15:40:31+00:00",
+      "expires_at": "2027-03-25T15:40:31+00:00",
+      "publication_category": "Robot Vacuums",
+      "rank": {
+        "category": "robot_vacuum_mop",
+        "variant": null,
+        "status": "candidate",
+        "score": 26.43,
+        "max_usd": 350,
+        "preferred_usd": 250,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    }
+  ],
   "headline_leads": [
     {
       "id": "d0d593d234149b262a5061ee",
@@ -311,64 +342,22 @@
       }
     },
     {
-      "id": "c17599e63aa083bbbb64d8b4",
-      "title": "65\" Samsung M70H Series 4K Mini LED Smart TV (2026 Model) $361 + Free S&H",
-      "url": "https://slickdeals.net/f/20583720-65-samsung-m70h-series-4k-mini-led-smart-tv-2026-model-360-99-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source_url": "https://slickdeals.net/f/20583720-65-samsung-m70h-series-4k-mini-led-smart-tv-2026-model-360-99-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "7eb130c0da0cd158febe06a7",
+      "title": "Today only: Bella Pro 4-quart touchscreen slim air fryer for $30",
+      "url": "https://clarkdeals.com/home-kitchen/bella-pro-series-4-qt-slim-digital-air-fryer/",
+      "source_url": "https://clarkdeals.com/home-kitchen/bella-pro-series-4-qt-slim-digital-air-fryer/",
       "retailer_url": null,
       "link_type": "source",
       "retailer": null,
       "price_cents": null,
-      "headline_price_cents": 36100,
+      "headline_price_cents": 3000,
       "price_source": null,
       "currency": null,
-      "source_id": "slickdeals",
-      "publisher": "Slickdeals Frontpage",
-      "published_at": "2026-12-25T06:34:51+00:00",
+      "source_id": "clark-deals",
+      "publisher": "Clark Deals",
+      "published_at": "2026-12-23T13:40:23+00:00",
       "expires_at": null,
-      "publication_category": "Frontpage Deals",
-      "rank": {
-        "category": "tv",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": 500,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "headline_rank": {
-        "category": "tv",
-        "variant": null,
-        "status": "candidate",
-        "score": 27.78,
-        "max_usd": 500,
-        "preferred_usd": null,
-        "within_budget": true,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      }
-    },
-    {
-      "id": "2afd431aa29ee0c61e6bf80a",
-      "title": "Bella Pro 4-Quart Air Fryer $29 Shipped at Best Buy",
-      "url": "https://www.freestufffinder.com/bella-pro-4-quart-air-fryer-44-shipped-at-best-buy/",
-      "source_url": "https://www.freestufffinder.com/bella-pro-4-quart-air-fryer-44-shipped-at-best-buy/",
-      "retailer_url": null,
-      "link_type": "source",
-      "retailer": null,
-      "price_cents": null,
-      "headline_price_cents": 2900,
-      "price_source": null,
-      "currency": null,
-      "source_id": "free-stuff-finder",
-      "publisher": "Free Stuff Finder",
-      "published_at": "2026-12-24T03:45:12+00:00",
-      "expires_at": null,
-      "publication_category": "Best Buy",
+      "publication_category": "Home & Kitchen",
       "rank": {
         "category": "air_fryer",
         "variant": null,
@@ -385,7 +374,7 @@
         "category": "air_fryer",
         "variant": null,
         "status": "watch",
-        "score": 26.13,
+        "score": 26.0,
         "max_usd": 75,
         "preferred_usd": null,
         "within_budget": true,
