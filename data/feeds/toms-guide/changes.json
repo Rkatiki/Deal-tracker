@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-24T23:17:09.624146+00:00",
+  "retrieved_at": "2026-12-25T07:04:16.938007+00:00",
   "source": {
     "id": "toms-guide",
     "name": "Tom's Guide",
@@ -9,5 +9,32 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "80e22f31c2f7453fac53e589",
+      "types": [
+        "removed"
+      ],
+      "title": "19 AI models were given $5,550 to run a business — OpenAI’s GPT 6.3 Astra turned it into $73K, beating Claude by 467%",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomsguide.com/ai/19-ai-models-were-given-usd5-550-to-run-a-business-openais-gpt-6-3-astra-turned-it-into-usd73k-beating-claude-by-467-percent",
+      "source_url": "https://www.tomsguide.com/ai/19-ai-models-were-given-usd5-550-to-run-a-business-openais-gpt-6-3-astra-turned-it-into-usd73k-beating-claude-by-467-percent",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
