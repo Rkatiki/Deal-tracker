@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-25T21:39:32.281677+00:00",
+  "retrieved_at": "2026-12-26T02:39:41.216635+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -11,11 +11,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "aee8ef10ac87712dfae171e4",
+      "id": "222d6fe86a7589653352c222",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "BIC Pens, 300 Pack",
+      "title": "Big Old Christmas",
       "retailer": "Woot",
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -31,9 +31,61 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.woot.com/offers/bic-pens-300-pack",
-      "source_url": "https://forums.woot.com/t/bic-pens-300-pack/2727526",
-      "retailer_url": "https://www.woot.com/offers/bic-pens-300-pack",
+      "url": "https://www.woot.com/offers/big-old-christmas",
+      "source_url": "https://forums.woot.com/t/big-old-christmas/2764946",
+      "retailer_url": "https://www.woot.com/offers/big-old-christmas",
+      "link_type": "retailer"
+    },
+    {
+      "id": "54c298abb0544cd6a634ffb5",
+      "types": [
+        "removed"
+      ],
+      "title": "Govee 150ft Permanent Outdoor Lights Elite",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/govee-150ft-permanent-outdoor-lights-elite",
+      "source_url": "https://forums.woot.com/t/govee-150ft-permanent-outdoor-lights-elite/2727621",
+      "retailer_url": "https://www.woot.com/offers/govee-150ft-permanent-outdoor-lights-elite",
+      "link_type": "retailer"
+    },
+    {
+      "id": "7e66008b5dec05f39c9bbcb8",
+      "types": [
+        "new"
+      ],
+      "title": "OtterBox Samsung Galaxy S26 Ultra Defender Series Pro XT Case",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/otterbox-samsung-galaxy-s26-ultra-defender-series-pro-xt-case-4",
+      "source_url": "https://forums.woot.com/t/otterbox-samsung-galaxy-s26-ultra-defender-series-pro-xt-case/2764949",
+      "retailer_url": "https://www.woot.com/offers/otterbox-samsung-galaxy-s26-ultra-defender-series-pro-xt-case-4",
       "link_type": "retailer"
     }
   ]
