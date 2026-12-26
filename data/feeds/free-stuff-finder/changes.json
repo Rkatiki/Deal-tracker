@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-26T02:39:41.216635+00:00",
+  "retrieved_at": "2026-12-26T09:08:01.278098+00:00",
   "source": {
     "id": "free-stuff-finder",
     "name": "Free Stuff Finder",
@@ -10,11 +10,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "008ef12384fcae46b319859c",
+      "id": "172c4c41fe10f6d20bad8ecd",
       "types": [
         "new"
       ],
-      "title": "Colgate Toothpaste 89¢ at Amazon",
+      "title": "Up to 50% Off Year End Sale at Finish Line – Nike, New Balance & More!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -30,17 +30,43 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/colgate-toothpaste-90-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/colgate-toothpaste-90-at-amazon/",
+      "url": "https://www.freestufffinder.com/finish-line-end-of-year-sale/",
+      "source_url": "https://www.freestufffinder.com/finish-line-end-of-year-sale/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "00f6a6279b61d0ee02c5da78",
+      "id": "1a501645a0a94d042105baf4",
+      "types": [
+        "removed"
+      ],
+      "title": "Vaseline Healing Jelly $1 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/vaseline-healing-jelly-2-94-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/vaseline-healing-jelly-2-94-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1be8d60665ef98e082afe204",
       "types": [
         "new"
       ],
-      "title": "Genetic Test Kit $29 at Amazon",
+      "title": "Lululemon Clear Belt Bag $24 Shipped",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -56,43 +82,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/personal-genetic-dna-test-49-shipped/",
-      "source_url": "https://www.freestufffinder.com/personal-genetic-dna-test-49-shipped/",
+      "url": "https://www.freestufffinder.com/lululemon-clear-belt-bag-24-shipped/",
+      "source_url": "https://www.freestufffinder.com/lululemon-clear-belt-bag-24-shipped/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "06aa1278577f8165bdf6b844",
-      "types": [
-        "removed"
-      ],
-      "title": "Novelty & White Elephant Gifts at JCPenney (MNT Dew Throw, TETRIS Lamp)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/novelty-white-elephant-gifts-at-jcpenney/",
-      "source_url": "https://www.freestufffinder.com/novelty-white-elephant-gifts-at-jcpenney/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "0cef93d1ac02a3a3491ed009",
+      "id": "1d3bedd75afee2ddd03840af",
       "types": [
         "new"
       ],
-      "title": "Glow Recipe 4-Piece Skincare Set $36 Shipped at Amazon",
+      "title": "Tarte 3-Piece Blush Set $15 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -108,17 +108,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/glow-recipe-4-piece-skincare-set-36-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/glow-recipe-4-piece-skincare-set-36-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/tarte-3-piece-blush-set-15-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/tarte-3-piece-blush-set-15-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "12014270a70e5bf96c501f99",
+      "id": "1f2b29782ddc23ed7ef1a02b",
       "types": [
         "new"
       ],
-      "title": "Funko Pop! Pokemon 12-Pack for $53 Shipped at Amazon (Pre-Order)",
+      "title": "Bath & Body Works Semi-Annual Sale Starts December 26th!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -134,17 +134,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/funko-pop-pokemon-12-pack-for-53-shipped-at-amazon-pre-order/",
-      "source_url": "https://www.freestufffinder.com/funko-pop-pokemon-12-pack-for-53-shipped-at-amazon-pre-order/",
+      "url": "https://www.freestufffinder.com/bath-body-works-semi-annual-sale/",
+      "source_url": "https://www.freestufffinder.com/bath-body-works-semi-annual-sale/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "145d1b7cf9f669890bd15474",
+      "id": "218499be56c307637ad4560b",
       "types": [
         "new"
       ],
-      "title": "Carter’s Teddy Fleece Jumpsuit $7 (Reg $40)",
+      "title": "Nespresso 20-Count Espresso Pods $11 at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -160,43 +160,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/carters-teddy-fleece-jumpsuit-7-reg-40/",
-      "source_url": "https://www.freestufffinder.com/carters-teddy-fleece-jumpsuit-7-reg-40/",
+      "url": "https://www.freestufffinder.com/nespresso-20-count-espresso-pods-11-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/nespresso-20-count-espresso-pods-11-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "18baa3cc4976616411e8bae7",
-      "types": [
-        "removed"
-      ],
-      "title": "FREE $20 Lowe’s eGift Card with $100 eGift Card Purchase!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/free-20-lowes-egift-card-with-100-egift-card-purchase/",
-      "source_url": "https://www.freestufffinder.com/free-20-lowes-egift-card-with-100-egift-card-purchase/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "19405d70413ce44240bc9973",
+      "id": "2abf74374079754e95ca81a8",
       "types": [
         "new"
       ],
-      "title": "Crocs x Disney Mickey Mouse Clogs $38 Shipped at Amazon",
+      "title": "Progresso Chicken Broth 95¢ Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -212,249 +186,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/crocs-x-disney-mickey-mouse-clogs-38-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/crocs-x-disney-mickey-mouse-clogs-38-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1a9e244646b63d5be1a10746",
-      "types": [
-        "removed"
-      ],
-      "title": "LED Party Pong & Table Tennis $149 at Sam’s Club (Reg $500)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/led-party-pong-table-tennis-149/",
-      "source_url": "https://www.freestufffinder.com/led-party-pong-table-tennis-149/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1ebe2b18a16e604b9222ac96",
-      "types": [
-        "new"
-      ],
-      "title": "Family Dollar Class Action Settlement (FREE $5 Gift Card – No Receipt Needed!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/family-dollar-class-action-settlement-free-5-gift-card-no-receipt-needed/",
-      "source_url": "https://www.freestufffinder.com/family-dollar-class-action-settlement-free-5-gift-card-no-receipt-needed/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "22e40593de171bf500baf716",
-      "types": [
-        "new"
-      ],
-      "title": "Stores Open on Christmas Day 2026 🎅",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/stores-open-on-christmas-day/",
-      "source_url": "https://www.freestufffinder.com/stores-open-on-christmas-day/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "248113b925579b9befda5e34",
-      "types": [
-        "removed"
-      ],
-      "title": "Emotional Support Pals Squishy $4.99 at Amazon (Pre-Order)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/emotional-support-pals-squishy-nugget-9-55-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/emotional-support-pals-squishy-nugget-9-55-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "25785cb994d29918fa6aef77",
-      "types": [
-        "removed"
-      ],
-      "title": "Pre-Lit Christmas Tree 4-Piece Decor Set $24 Shipped at Lowe’s",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/pre-lit-christmas-tree-4-piece-set-59-shipped/",
-      "source_url": "https://www.freestufffinder.com/pre-lit-christmas-tree-4-piece-set-59-shipped/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "2ba10f043836660c581225ad",
-      "types": [
-        "removed"
-      ],
-      "title": "Family Dollar Class Action Settlement (FREE $5 Gift Card – No Receipt Needed!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/family-dollar-class-action-settlement-free-5-gift-card-no-receipt-needed/",
-      "source_url": "https://www.freestufffinder.com/family-dollar-class-action-settlement-free-5-gift-card-no-receipt-needed/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "32434ba9546b831bdb760940",
-      "types": [
-        "removed"
-      ],
-      "title": "Up to 75% Off Lowe’s Christmas Decor (Inflatables, Trees & More)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/lowes-christmas/",
-      "source_url": "https://www.freestufffinder.com/lowes-christmas/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "32b23f7411a2f9c8562e2681",
-      "types": [
-        "removed"
-      ],
-      "title": "Up to 20% Off Gift Cards at Amazon (Bath & Body Works, Domino’s & More)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/gift-cards-amazon/",
-      "source_url": "https://www.freestufffinder.com/gift-cards-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "34783f4e22de4149be4c16b3",
-      "types": [
-        "removed"
-      ],
-      "title": "Flannel Shirts $8.99 at JCPenney",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/flannel-shirts-8-99-at-jcpenney/",
-      "source_url": "https://www.freestufffinder.com/flannel-shirts-8-99-at-jcpenney/",
+      "url": "https://www.freestufffinder.com/progresso-chicken-broth-95-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/progresso-chicken-broth-95-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "3527cbf60b31fbef223c6b40",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Curtis Stone 2.1-Quart Air Fryer $29 (Reg $62)",
       "retailer": null,
@@ -480,7 +220,7 @@
     {
       "id": "3ba01f8668f2900ce9368812",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Beauty Gift Sets from $3 at Walmart",
       "retailer": null,
@@ -504,11 +244,11 @@
       "link_type": "source"
     },
     {
-      "id": "3d6195a2682d07df760b62c6",
+      "id": "5219d52e7720738932ccea24",
       "types": [
         "removed"
       ],
-      "title": "Funko Pop! Pokemon 12-Pack for $53 Shipped at Amazon (Pre-Order)",
+      "title": "Old Navy Last Minute Gifts Up to 75% Off – From $1.47!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -524,612 +264,14 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/funko-pop-pokemon-12-pack-for-53-shipped-at-amazon-pre-order/",
-      "source_url": "https://www.freestufffinder.com/funko-pop-pokemon-12-pack-for-53-shipped-at-amazon-pre-order/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "543f171c88886bacc5307d0f",
-      "types": [
-        "new"
-      ],
-      "title": "Radiance by Absolute Hoop Earrings Set $23",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/radiance-by-absolute-hoop-earrings-set-23/",
-      "source_url": "https://www.freestufffinder.com/radiance-by-absolute-hoop-earrings-set-23/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "54d697831d6a1ce98c41dea2",
-      "types": [
-        "new"
-      ],
-      "title": "FREE Hanes Event at Target on 12/27!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/target-store-event/",
-      "source_url": "https://www.freestufffinder.com/target-store-event/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "566e951e74d034842c55fcb3",
-      "types": [
-        "removed"
-      ],
-      "title": "Sir Kensington’s Gochujang Everything Sauce $2.32 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/sir-kensingtons-gochujang-everything-sauce-2-32-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/sir-kensingtons-gochujang-everything-sauce-2-32-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5cb87a4dab22cf2e8070e77d",
-      "types": [
-        "removed"
-      ],
-      "title": "12-Piece Glitz & Gloss Set $11 at Macy’s",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/12-piece-glitz-gloss-set-11-at-macys/",
-      "source_url": "https://www.freestufffinder.com/12-piece-glitz-gloss-set-11-at-macys/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "62d13aa112515aa46431f72e",
-      "types": [
-        "removed"
-      ],
-      "title": "Radiance by Absolute Hoop Earrings Set $23",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/radiance-by-absolute-hoop-earrings-set-23/",
-      "source_url": "https://www.freestufffinder.com/radiance-by-absolute-hoop-earrings-set-23/",
+      "url": "https://www.freestufffinder.com/old-navy-last-minute-gifts-up-to-75-off-from-1-47/",
+      "source_url": "https://www.freestufffinder.com/old-navy-last-minute-gifts-up-to-75-off-from-1-47/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "671903ef5e4fb6cced7b9538",
       "types": [
-        "new"
-      ],
-      "title": "Nutrish 5-Pound Dry Dog Food $2.73 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/nutrish-5-pound-dry-dog-food-2-73-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/nutrish-5-pound-dry-dog-food-2-73-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "697d4a946cb9d012fd94d049",
-      "types": [
-        "removed"
-      ],
-      "title": "Sam’s Club Toys Sale (Disney, Barbie & More)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/sams-club-toys/",
-      "source_url": "https://www.freestufffinder.com/sams-club-toys/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "699b7deea166de563a14e883",
-      "types": [
-        "new"
-      ],
-      "title": "12-Piece Glitz & Gloss Set $11 at Macy’s",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/12-piece-glitz-gloss-set-11-at-macys/",
-      "source_url": "https://www.freestufffinder.com/12-piece-glitz-gloss-set-11-at-macys/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "74bc724ab0a3c79faa8ea4bf",
-      "types": [
-        "removed"
-      ],
-      "title": "Bluey Little Library 4-Book Box Set $7 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/bluey-little-library-4-book-box-set-7-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/bluey-little-library-4-book-box-set-7-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "75024f4e9e5e47a985fa84c2",
-      "types": [
-        "new"
-      ],
-      "title": "Barbie Holiday Light-Up Sweater Doll $14 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/barbie-holiday-light-up-sweater-doll-14-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/barbie-holiday-light-up-sweater-doll-14-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "75ba31b53691c4a8f6911b4d",
-      "types": [
-        "removed"
-      ],
-      "title": "CLIO Superproof Mascara $8.92 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/clio-superproof-mascara-8-92-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/clio-superproof-mascara-8-92-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7be65862abb434adcb0a9ef5",
-      "types": [
-        "new"
-      ],
-      "title": "LED Party Pong & Table Tennis $149 at Sam’s Club (Reg $500)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/led-party-pong-table-tennis-149/",
-      "source_url": "https://www.freestufffinder.com/led-party-pong-table-tennis-149/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7e1b7e6818d060c98d097699",
-      "types": [
-        "removed"
-      ],
-      "title": "Amazon Essentials Clothing from $4.99",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/amazon-essentials-clothing-from-4-99/",
-      "source_url": "https://www.freestufffinder.com/amazon-essentials-clothing-from-4-99/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7efab8d5110dcf153b442c1e",
-      "types": [
-        "removed"
-      ],
-      "title": "My Texas House Christmas Decor from $8.98 at Walmart",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/my-texas-house-christmas-decor-from-8-98-at-walmart/",
-      "source_url": "https://www.freestufffinder.com/my-texas-house-christmas-decor-from-8-98-at-walmart/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "8a5ca3550f85e247fbe8a0d5",
-      "types": [
-        "new"
-      ],
-      "title": "Powerade Sports Drink 8-Pack for $2.37 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/powerade-sports-drink-8-pack-for-2-59-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/powerade-sports-drink-8-pack-for-2-59-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9121503951bc862797497c8f",
-      "types": [
-        "removed"
-      ],
-      "title": "Barbie Holiday Light-Up Sweater Doll $14 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/barbie-holiday-light-up-sweater-doll-14-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/barbie-holiday-light-up-sweater-doll-14-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9175114cc041164122e82b92",
-      "types": [
-        "new"
-      ],
-      "title": "How to Call Santa for FREE Before Christmas 🎅",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/how-to-call-santa/",
-      "source_url": "https://www.freestufffinder.com/how-to-call-santa/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "95fceb41e928b3c4d18d90d0",
-      "types": [
-        "new"
-      ],
-      "title": "CLIO Superproof Mascara $8.92 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/clio-superproof-mascara-8-92-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/clio-superproof-mascara-8-92-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "98e4e367a7cc32cf9988b4a4",
-      "types": [
-        "new"
-      ],
-      "title": "Novelty & White Elephant Gifts at JCPenney (MNT Dew Throw, TETRIS Lamp)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/novelty-white-elephant-gifts-at-jcpenney/",
-      "source_url": "https://www.freestufffinder.com/novelty-white-elephant-gifts-at-jcpenney/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9a8f19af39e52e85e5a0c97d",
-      "types": [
-        "new"
-      ],
-      "title": "FREE 8×10 Photo Print at Walgreens (Ends Today)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/free-walgreens-photo-print/",
-      "source_url": "https://www.freestufffinder.com/free-walgreens-photo-print/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a3cb936ddfd0ddeb84e9f01b",
-      "types": [
-        "removed"
-      ],
-      "title": "60% Urea Foot Cream Stick $4.99 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/60-urea-foot-cream-stick-4-99-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/60-urea-foot-cream-stick-4-99-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a703c872945888e21225c52d",
-      "types": [
-        "new"
-      ],
-      "title": "Large Room HEPA Air Purifier $35 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/large-room-air-purifier-40-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/large-room-air-purifier-40-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a7b46a5715a02494a3d9ddb9",
-      "types": [
-        "removed"
-      ],
-      "title": "Carter’s Teddy Fleece Jumpsuit $7 (Reg $40)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/carters-teddy-fleece-jumpsuit-7-reg-40/",
-      "source_url": "https://www.freestufffinder.com/carters-teddy-fleece-jumpsuit-7-reg-40/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "b470ce8fa9072bb1ac6813b6",
-      "types": [
         "removed"
       ],
       "title": "Nutrish 5-Pound Dry Dog Food $2.73 Shipped at Amazon",
@@ -1154,11 +296,11 @@
       "link_type": "source"
     },
     {
-      "id": "b669c37ff3fddfbf5d6bf413",
+      "id": "692060d0f9119b919786cecc",
       "types": [
         "removed"
       ],
-      "title": "LEGO Pokemon Building Set $11.99 at Amazon",
+      "title": "Victoria’s Secret PINK Panties 10 for $40",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1174,43 +316,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/lego-pokemon-building-set-11-99-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/lego-pokemon-building-set-11-99-at-amazon/",
+      "url": "https://www.freestufffinder.com/victorias-secret-panties/",
+      "source_url": "https://www.freestufffinder.com/victorias-secret-panties/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "ba01b6618774c1ac47989e55",
-      "types": [
-        "removed"
-      ],
-      "title": "Aveeno Body Wash ONLY 81¢ Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/aveeno-body-wash-75-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/aveeno-body-wash-75-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "bb33672adae3f6ddc6c41da7",
+      "id": "8321e64b9630bb90ebd218e7",
       "types": [
         "new"
       ],
-      "title": "Too Faced 4-Piece Lip Oil Set $11 Shipped at Amazon",
+      "title": "iPhone Cases from 99¢",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1226,69 +342,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/too-faced-4-piece-lip-oil-set-11-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/too-faced-4-piece-lip-oil-set-11-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/iphone-cases-from-99/",
+      "source_url": "https://www.freestufffinder.com/iphone-cases-from-99/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "bfd7b455df8d665e5e230b3f",
-      "types": [
-        "new"
-      ],
-      "title": "Flannel Shirts $8.99 at JCPenney",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/flannel-shirts-8-99-at-jcpenney/",
-      "source_url": "https://www.freestufffinder.com/flannel-shirts-8-99-at-jcpenney/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c345acf4b8040cdb696789e2",
-      "types": [
-        "new"
-      ],
-      "title": "Emotional Support Pals Squishy $4.99 at Amazon (Pre-Order)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/emotional-support-pals-squishy-nugget-9-55-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/emotional-support-pals-squishy-nugget-9-55-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "c4dac82b9fd098df65ee551e",
+      "id": "876504a94c3d9fdac13700d3",
       "types": [
         "removed"
       ],
-      "title": "Glow Recipe 4-Piece Skincare Set $36 Shipped at Amazon",
+      "title": "Loungefly Disney Satchel Bags $31!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1304,69 +368,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/glow-recipe-4-piece-skincare-set-36-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/glow-recipe-4-piece-skincare-set-36-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/loungefly-disney-satchel-bags-31/",
+      "source_url": "https://www.freestufffinder.com/loungefly-disney-satchel-bags-31/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "d507e078926a6d0fb29eac38",
-      "types": [
-        "removed"
-      ],
-      "title": "Curtis Stone 2.1-Quart Air Fryer $29 (Reg $62)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "air_fryer",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": 75,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/curtis-stone-2-1-quart-air-fryer-29-reg-62/",
-      "source_url": "https://www.freestufffinder.com/curtis-stone-2-1-quart-air-fryer-29-reg-62/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d7090f3a9add5437b3da9e91",
-      "types": [
-        "removed"
-      ],
-      "title": "Dawn Dish Soap 4-Pack Bundle $11 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/dawn-dish-soap-bundle/",
-      "source_url": "https://www.freestufffinder.com/dawn-dish-soap-bundle/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "dfd941242ac27369ee6084e1",
+      "id": "909c6a123981185a6bb362f6",
       "types": [
         "new"
       ],
-      "title": "Walking Pad Treadmill $87",
+      "title": "Quaker 58-Count Granola Bars $8.99 at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1382,17 +394,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/walking-pad-treadmill-87/",
-      "source_url": "https://www.freestufffinder.com/walking-pad-treadmill-87/",
+      "url": "https://www.freestufffinder.com/quaker-58-count-granola-bars-8-99-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/quaker-58-count-granola-bars-8-99-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "e6605146437ac3eab3ad8c09",
+      "id": "a628334c7a485644c8a443f3",
       "types": [
         "new"
       ],
-      "title": "Dawn Dish Soap 4-Pack Bundle $11 Shipped at Amazon",
+      "title": "24 Days of Casey’s Rewards – Free Reese’s Tree Today!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1408,17 +420,43 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/dawn-dish-soap-bundle/",
-      "source_url": "https://www.freestufffinder.com/dawn-dish-soap-bundle/",
+      "url": "https://www.freestufffinder.com/caseys-deals/",
+      "source_url": "https://www.freestufffinder.com/caseys-deals/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "e95be741933c11fa541e94db",
+      "id": "a8ef0a9565603b7986c18b2b",
+      "types": [
+        "removed"
+      ],
+      "title": "Mini Brands Mini Book Advent Calendar $9.99 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/mini-brands-mini-book-advent-calendar-9-99-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/mini-brands-mini-book-advent-calendar-9-99-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b11675ffffeb01617845a391",
       "types": [
         "new"
       ],
-      "title": "Spylt Peanut Butter Protein Shake 12-Pack for $19.99 Shipped at Amazon",
+      "title": "Christmas Sale + Extra 30% Off at JCPenney (Bath Towel $3.49!) – Today Only!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1434,121 +472,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/spylt-peanut-butter-protein-shake-12-pack-for-19-99-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/spylt-peanut-butter-protein-shake-12-pack-for-19-99-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/jcpenney-sale/",
+      "source_url": "https://www.freestufffinder.com/jcpenney-sale/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "eb016feff7bf87cde30264eb",
-      "types": [
-        "removed"
-      ],
-      "title": "Large Room HEPA Air Purifier $35 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/large-room-air-purifier-40-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/large-room-air-purifier-40-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "ebe8069ae302130402a94aba",
-      "types": [
-        "removed"
-      ],
-      "title": "Beauty Gift Sets from $3 at Walmart",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/walmart-beauty-gift-sets/",
-      "source_url": "https://www.freestufffinder.com/walmart-beauty-gift-sets/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "efc994c19e06f4760ee5d945",
-      "types": [
-        "removed"
-      ],
-      "title": "Christmas Decor Up to 75% Off at Home Depot (Lights, Inflatables, & More)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/home-depot-christmas-decor/",
-      "source_url": "https://www.freestufffinder.com/home-depot-christmas-decor/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "f153f9cb83cbd60cb302454f",
-      "types": [
-        "removed"
-      ],
-      "title": "How to Call Santa for FREE Before Christmas 🎅",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/how-to-call-santa/",
-      "source_url": "https://www.freestufffinder.com/how-to-call-santa/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "f61f66c84b255cb8ab35f15d",
+      "id": "b26e8a84cc537ff71b360231",
       "types": [
         "new"
       ],
-      "title": "Prime Members Save 20¢ Per Gallon Each Friday!",
+      "title": "FREE Holiday Claw Machine Bank Workshop at Home Depot (January 2nd)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1564,17 +498,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/amazon-prime-gas-deals/",
-      "source_url": "https://www.freestufffinder.com/amazon-prime-gas-deals/",
+      "url": "https://www.freestufffinder.com/home-depot-kids-workshop/",
+      "source_url": "https://www.freestufffinder.com/home-depot-kids-workshop/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f9d8de8f681613e8b02f8db9",
+      "id": "b2ebc5097ba4bb186d0df596",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "60% Urea Foot Cream Stick $4.99 at Amazon",
+      "title": "Dr. Martens Mary Jane Shoes $74 Shipped (Reg $150)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1590,15 +524,171 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/60-urea-foot-cream-stick-4-99-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/60-urea-foot-cream-stick-4-99-at-amazon/",
+      "url": "https://www.freestufffinder.com/dr-martens-mary-jane-shoes-74-shipped-reg-150/",
+      "source_url": "https://www.freestufffinder.com/dr-martens-mary-jane-shoes-74-shipped-reg-150/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b2f3982e49c4ec8231e633ec",
+      "types": [
+        "removed"
+      ],
+      "title": "Disney VHS Boxed Throws $19.98 at Sam’s Club",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/disney-vhs-boxed-throws-19-98/",
+      "source_url": "https://www.freestufffinder.com/disney-vhs-boxed-throws-19-98/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b5743e597202033c4df02a63",
+      "types": [
+        "new"
+      ],
+      "title": "Up to 75% Off Christmas Clearance at Walmart (Inflatables from $8)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/walmart-christmas-clearance/",
+      "source_url": "https://www.freestufffinder.com/walmart-christmas-clearance/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b8644a26234d841002277350",
+      "types": [
+        "removed"
+      ],
+      "title": "Target Deal of the Day: Buy 1 Get 1 50% Off Hair Accessories – Last Day!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/target-deal-of-the-day/",
+      "source_url": "https://www.freestufffinder.com/target-deal-of-the-day/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "d0def0ee238cf13d34bc7ea8",
+      "types": [
+        "removed"
+      ],
+      "title": "Burger King 7 Days of Deals: Today, 5-Piece French Toast Sticks $2!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/burger-king-coupons/",
+      "source_url": "https://www.freestufffinder.com/burger-king-coupons/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f6bf8a939fef056beabb185f",
+      "types": [
+        "new"
+      ],
+      "title": "Shark Handheld Vacuum $49 Shipped at Macy’s",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/shark-handheld-vacuum-49-shipped-at-macys/",
+      "source_url": "https://www.freestufffinder.com/shark-handheld-vacuum-49-shipped-at-macys/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f94f7128ce795ae055f93b05",
+      "types": [
+        "new"
+      ],
+      "title": "Verizon Daily Freebies (BOGO AMC Theaters Tickets)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/verizon-shine-rewards/",
+      "source_url": "https://www.freestufffinder.com/verizon-shine-rewards/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "fb2b02f5fad5ababb922c83c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "LEGO Pokemon Building Set $11.99 at Amazon",
       "retailer": null,
@@ -1618,6 +708,32 @@
       },
       "url": "https://www.freestufffinder.com/lego-pokemon-building-set-11-99-at-amazon/",
       "source_url": "https://www.freestufffinder.com/lego-pokemon-building-set-11-99-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fc8ac5e5efdd47025c36a206",
+      "types": [
+        "removed"
+      ],
+      "title": "Deals from 50¢ at Amazon Haul🔥 Today Only!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/amazon-haul/",
+      "source_url": "https://www.freestufffinder.com/amazon-haul/",
       "retailer_url": null,
       "link_type": "source"
     }
