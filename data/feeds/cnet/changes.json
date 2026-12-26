@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-26T09:08:01.278098+00:00",
+  "retrieved_at": "2026-12-26T16:40:57.562678+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "2aa7752a5f76b4d939dbbce0",
+      "types": [
+        "new"
+      ],
+      "title": "The Best 45+ After-Christmas Deals for Spending Those Gift Cards",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.cnet.com/deals/best-after-christmas-sales/",
+      "source_url": "https://www.cnet.com/deals/best-after-christmas-sales/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bdc46b8ed15425ed91841de5",
+      "types": [
+        "removed"
+      ],
+      "title": "This Exclusive CNET Discount Will Help You Save Nearly $1,000 on a Space-Saving Tonal Home Gym",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.cnet.com/deals/tonal-2-exclusive-cnet-deal-2026/",
+      "source_url": "https://www.cnet.com/deals/tonal-2-exclusive-cnet-deal-2026/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
