@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-26T20:30:09.017805+00:00",
+  "retrieved_at": "2026-12-27T00:08:52.234454+00:00",
   "source": {
     "id": "dans-deals",
     "name": "DansDeals",
@@ -9,5 +9,32 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "de68b1e8b209dd09edccebe5",
+      "types": [
+        "removed"
+      ],
+      "title": "Lowest Price In 6 Years! Breville Barista Express Espresso Machine Now Just $469.99 Shipped From Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.dansdeals.com/shopping-deals/amazon/breville-barista-express-espresso-machine-for-494-95-shipped-from-amazon/",
+      "source_url": "https://www.dansdeals.com/shopping-deals/amazon/breville-barista-express-espresso-machine-for-494-95-shipped-from-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
