@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-27T00:08:52.234454+00:00",
+  "retrieved_at": "2026-12-27T06:39:01.673169+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,32 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "bd7396316a26c7f7424fc51e",
-      "types": [
-        "new"
-      ],
-      "title": "6PK Hakol BH-706 Solar Globe Lights Outdoor",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/6pk-hakol-bh-706-solar-globe-lights-outdoor-10",
-      "source_url": "https://forums.woot.com/t/6pk-hakol-bh-706-solar-globe-lights-outdoor/2766085",
-      "retailer_url": "https://www.woot.com/offers/6pk-hakol-bh-706-solar-globe-lights-outdoor-10",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
