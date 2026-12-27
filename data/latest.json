@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-27T05:44:50+00:00",
+  "retrieved_at": "2026-12-27T13:16:09+00:00",
   "sheet_id": "18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4",
   "tabs": [
     {
@@ -13,19 +13,19 @@
       "gid": "0",
       "name": "Master List",
       "method": "gviz_csv",
-      "count": 6684
+      "count": 6698
     },
     {
       "gid": "447244790",
       "name": "Electronics",
       "method": "gviz_csv",
-      "count": 2170
+      "count": 2172
     },
     {
       "gid": "2126119671",
       "name": "Household",
       "method": "gviz_csv",
-      "count": 1138
+      "count": 1142
     },
     {
       "gid": "1760337101",
@@ -55,37 +55,37 @@
       "gid": "1423386812",
       "name": "Personal Care",
       "method": "gviz_csv",
-      "count": 511
+      "count": 513
     },
     {
       "gid": "1655275521",
       "name": "Baby",
       "method": "gviz_csv",
-      "count": 57
+      "count": 58
     },
     {
       "gid": "666531270",
       "name": "Toys",
       "method": "gviz_csv",
-      "count": 315
+      "count": 316
     },
     {
       "gid": "1904736644",
       "name": "Hardware-Tools",
       "method": "gviz_csv",
-      "count": 302
+      "count": 303
     },
     {
       "gid": "47040948",
       "name": "Fashion",
       "method": "gviz_csv",
-      "count": 1272
+      "count": 1273
     },
     {
       "gid": "618994169",
       "name": "Other",
       "method": "gviz_csv",
-      "count": 411
+      "count": 413
     }
   ],
   "deals": [
@@ -1173,6 +1173,45 @@
         "variant": null,
         "status": "candidate",
         "score": 33.2,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "4c0d0ca142acdc859d4be58a",
+      "title": "Amazon - Fire TV Cube 3rd Gen with AI-powered Fire TV Search, Hands-free streaming device with Alexa, Wi-Fi 6E, 16GB, 4K Ultra HD - 2022 - Black",
+      "retailer": "https://bestbuycreators.7tiv.net/jRkEn6",
+      "price_cents": 9999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $199.99 (50% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/jRkEn6",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$99.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$99.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "candidate",
+        "score": 33.0,
         "max_usd": 500,
         "preferred_usd": null,
         "within_budget": true,
@@ -22486,6 +22525,45 @@
       }
     },
     {
+      "id": "ad124cea417d73850665acfc",
+      "title": "Hudson Baby Cotton Rompers, Tea Party, 0-3 Months",
+      "retailer": "https://mavely.app.link/0TWK3PqFc9b",
+      "price_cents": 642,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $24.00 (73% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/0TWK3PqFc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1655275521",
+      "retailer_url": "https://mavely.app.link/0TWK3PqFc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1655275521",
+      "sources": [
+        {
+          "gid": "1655275521",
+          "tab": "Baby",
+          "price_text": "$6.42"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$6.42"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "8cbc2cf008d5239e27e24bf6",
       "title": "Ozark Trail Men's Active Graphic Tee",
       "retailer": "https://mavely.app.link/lwK1oo99T8b",
@@ -32859,6 +32937,45 @@
       }
     },
     {
+      "id": "d585a7d327bab1cee6c6dfaa",
+      "title": "Utilitech Indoor 100-ft Integrated LED Multicolor Tape Light",
+      "retailer": "https://mavely.app.link/JoAs42AHc9b",
+      "price_cents": 898,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $19.98 (55% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/JoAs42AHc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/JoAs42AHc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$8.98"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$8.98"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "02e0e44c38df3e2d43eae18f",
       "title": "NuvoMed Propulse Vibrating Body Massager, 1.0 ea",
       "retailer": "https://mavely.app.link/E58xUE9Jo8b",
@@ -37002,6 +37119,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$9.97"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "0a9d22c55d8aa68d12790fe6",
+      "title": "CRAFTSMAN 8\" Long Nose Pliers",
+      "retailer": "https://mavely.app.link/Jwk917cDc9b",
+      "price_cents": 998,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $16.00 (38% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/Jwk917cDc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/Jwk917cDc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
+          "price_text": "$9.98"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$9.98"
         }
       ],
       "price_conflict": false,
@@ -53019,6 +53175,45 @@
       }
     },
     {
+      "id": "7017ace528cb6e60ccc10118",
+      "title": "Underworld (4K Ultra HD + Blu-ray)",
+      "retailer": "https://mavely.app.link/HnGr6X5Hc9b",
+      "price_cents": 1324,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $27.00 (51% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/HnGr6X5Hc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/HnGr6X5Hc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$13.24"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$13.24"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "153935f9086dfa9ba5ee4ce9",
       "title": "Minions Monsters x Heroes of Goo JIT Zu Squishy Goomi Figure",
       "retailer": "https://mavely.app.link/DJzEihjdB8b",
@@ -55934,6 +56129,45 @@
           "gid": "1423386812",
           "tab": "Personal Care",
           "price_text": "$14.40"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "caf959bceaab40344bbf4e23",
+      "title": "LeapFrog 2-in-1 LeapTop Touch Learning Laptop and Tablet, Ages 2-5",
+      "retailer": "https://mavely.app.link/ztoGFgxFc9b",
+      "price_cents": 1442,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $29.99 (52% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/ztoGFgxFc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "retailer_url": "https://mavely.app.link/ztoGFgxFc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "sources": [
+        {
+          "gid": "666531270",
+          "tab": "Toys",
+          "price_text": "$14.42"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$14.42"
         }
       ],
       "price_conflict": false,
@@ -64096,6 +64330,40 @@
       }
     },
     {
+      "id": "6c21efeba9dc8f3495c2fbb3",
+      "title": "OSEA Undaria Algae Body Wash 8.0 oz",
+      "retailer": null,
+      "price_cents": 1600,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/1lFFwQPJc9b",
+      "url": "https://mavely.app.link/1lFFwQPJc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/1lFFwQPJc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$16.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "8a659670cb1daa343d5df275",
       "title": "Lancôme Hypnôse Drama Extreme Volumizing Mascara (Ultra Black)",
       "retailer": "https://mavely.app.link/dBkuNRj7o8b",
@@ -64185,6 +64453,40 @@
         {
           "gid": "1423386812",
           "tab": "Personal Care",
+          "price_text": "$16.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "a9e4de33c71e851e5dca6168",
+      "title": "OSEA Undaria Algae Body Wash 8.0 oz",
+      "retailer": "https://mavely.app.link/1lFFwQPJc9b",
+      "price_cents": 1600,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $32.00 (50% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/1lFFwQPJc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/1lFFwQPJc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
           "price_text": "$16.00"
         }
       ],
@@ -83129,6 +83431,45 @@
       }
     },
     {
+      "id": "a0fc856fb5fe9270ca2c8e85",
+      "title": "Moleskine 2027 12-Month Weekly Planner, XL, Black, Softcover",
+      "retailer": "https://mavely.app.link/wTWJdv9Dc9b",
+      "price_cents": 2240,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $32.00 (30% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/wTWJdv9Dc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "retailer_url": "https://mavely.app.link/wTWJdv9Dc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
+          "price_text": "$22.40"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$22.40"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "a45c7f3304c3aff90956e21a",
       "title": "Glycolic Acid Toner (16 oz)",
       "retailer": "Mario Badescu",
@@ -88420,6 +88761,45 @@
         {
           "gid": "1904736644",
           "tab": "Hardware-Tools",
+          "price_text": "$24.98"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$24.98"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "bdc08a234f7a0e63b87ee001",
+      "title": "DEWALT Non-marring Knee Pads",
+      "retailer": "https://mavely.app.link/qJPY6rEEc9b",
+      "price_cents": 2498,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $54.98 (55% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/qJPY6rEEc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "retailer_url": "https://mavely.app.link/qJPY6rEEc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
           "price_text": "$24.98"
         },
         {
@@ -122631,6 +123011,45 @@
         {
           "gid": "47040948",
           "tab": "Fashion",
+          "price_text": "$39.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$39.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "619db61041d93fcbfe9eaa84",
+      "title": "OXO Good Grips Thermocouple Digital Food Thermometer",
+      "retailer": "https://mavely.app.link/Uj67SNxHc9b",
+      "price_cents": 3999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $120.99 (67% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/Uj67SNxHc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/Uj67SNxHc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
           "price_text": "$39.99"
         },
         {
@@ -164122,6 +164541,45 @@
       }
     },
     {
+      "id": "fc46db755f060bf61f00df53",
+      "title": "Charter Club Quilted Cotton 3-Pc. Coverlet Set, King, Exclusively at Macy's",
+      "retailer": "https://mavely.app.link/lKdZsfQKc9b",
+      "price_cents": 7493,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $300.00 (75% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/lKdZsfQKc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/lKdZsfQKc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$74.93"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$74.93"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "159748b149ec61cb0f03fd00",
       "title": "Sunham Macy's Jenna Floral 14-Pc. Comforter Set, King",
       "retailer": "https://mavely.app.link/4L9Zcf6fG8b",
@@ -171221,6 +171679,45 @@
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
       "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$80.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "be7b038cc361b1735300cd5b",
+      "title": "HEAD Women Element Insulated Ski Jacket",
+      "retailer": "https://mavely.app.link/WJk4qQeEc9b",
+      "price_cents": 8099,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $400.00 (80% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/WJk4qQeEc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/WJk4qQeEc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$80.99"
+        },
         {
           "gid": "0",
           "tab": "Master List",
@@ -212209,6 +212706,74 @@
       }
     },
     {
+      "id": "cb3972701030699983722436",
+      "title": "Ulike Swift 5 Ice Cooling IPL Hair Removal Device",
+      "retailer": "https://mavely.app.link/N2E5FRCKc9b",
+      "price_cents": 16450,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $329.00 (50% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/N2E5FRCKc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/N2E5FRCKc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$164.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "e54273930544465c659d980e",
+      "title": "Ulike Swift 5 Ice Cooling IPL Hair Removal Device",
+      "retailer": null,
+      "price_cents": 16450,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/N2E5FRCKc9b",
+      "url": "https://mavely.app.link/N2E5FRCKc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/N2E5FRCKc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$164.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "fe148a1842607c97ee0012a9",
       "title": "Rocking Chair, Upholstered Glider Armchair for Nursery, Modern Rocker with USB Ports and Side Pocket",
       "retailer": "https://mavely.app.link/tOTloOVLA6b",
@@ -247844,6 +248409,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$400.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "ddf940f7aa736bc5a31341d4",
+      "title": "Tramontina Signature 12-Piece Tri-Ply Clad Stainless Steel Cookware Set with Lids",
+      "retailer": "https://mavely.app.link/KkZu1IkDc9b",
+      "price_cents": 40080,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $668.00 (40% off); Posted Dec 26; Price can change; check before posting",
+      "url": "https://mavely.app.link/KkZu1IkDc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/KkZu1IkDc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$400.80"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$400.80"
         }
       ],
       "price_conflict": false,
