@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-27T06:39:01.673169+00:00",
+  "retrieved_at": "2026-12-27T14:01:48.650541+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,58 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "4bc60f721aa8155faeff85c8",
+      "types": [
+        "new"
+      ],
+      "title": "Far Away",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 584,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1250760/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=fg%2BKsvFGwegJkbrd6o7k67FLdzFUDZpnexNKkUoLpE0%3D",
+      "retailer_url": "https://store.steampowered.com/app/1250760/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "d19fffe99fd0529324367c9a",
+      "types": [
+        "removed"
+      ],
+      "title": "Overpass",
+      "retailer": "Steam",
+      "previous_price_cents": 99,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/773740/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=JoVleT02fU3pk8m6ekMmBTt8L4GMI2NP8Sj9ujTI6po%3D",
+      "retailer_url": "https://store.steampowered.com/app/773740/",
+      "link_type": "retailer"
+    }
+  ]
 }

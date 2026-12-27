@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-27T06:39:01.673169+00:00",
+  "retrieved_at": "2026-12-27T14:01:48.650541+00:00",
   "source": {
     "id": "macrumors",
     "name": "MacRumors Deals",
@@ -8,5 +8,58 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "17a0953f6aff36a42c4adff0",
+      "types": [
+        "removed"
+      ],
+      "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/",
+      "source_url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "4b275c0fc0f1dbecd4f2822c",
+      "types": [
+        "new"
+      ],
+      "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+      "source_url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
