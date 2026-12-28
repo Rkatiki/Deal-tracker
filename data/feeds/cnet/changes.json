@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-27T19:12:29.846791+00:00",
+  "retrieved_at": "2026-12-28T00:19:31.618839+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,58 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "1189e6868c0cfcff56d2b9fb",
-      "types": [
-        "new"
-      ],
-      "title": "Grab the Cult Classic Dyson Airwrap at a $150 Discount Right Now",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/dyson-airwrap-multistyler-deal/",
-      "source_url": "https://www.cnet.com/deals/dyson-airwrap-multistyler-deal/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "1d5f982660ffd244c2c5a37a",
-      "types": [
-        "removed"
-      ],
-      "title": "Say Yello to TextNow’s Kids Phone, Down to Just $60 Ahead of the Holidays",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/textnow-yello-kids-phone-deal/",
-      "source_url": "https://www.cnet.com/deals/textnow-yello-kids-phone-deal/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
