@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-28T00:19:31.618839+00:00",
+  "retrieved_at": "2026-12-28T07:28:55.303166+00:00",
   "source": {
     "id": "free-stuff-finder",
     "name": "Free Stuff Finder",
@@ -10,11 +10,11 @@
   "baseline": false,
   "events": [
     {
-      "id": "1dc709b2d6a5a4ee286c2e96",
+      "id": "0313cfac9683775eefe5d26d",
       "types": [
         "new"
       ],
-      "title": "Hellmann’s 30-Ounce Mayonnaise $3 Shipped at Amazon",
+      "title": "Paper Towels 6 Double Rolls $10 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -30,17 +30,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/amazon-hellmanns-mayonnaise/",
-      "source_url": "https://www.freestufffinder.com/amazon-hellmanns-mayonnaise/",
+      "url": "https://www.freestufffinder.com/paper-towels-6-double-rolls-10-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/paper-towels-6-double-rolls-10-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "2d499f06ca53562491181341",
+      "id": "072a58e863967c5377996f40",
       "types": [
         "removed"
       ],
-      "title": "High-Waisted Leggings $4 at Amazon",
+      "title": "Vacplus Moisture Absorber 6-Pack for $10 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -56,17 +56,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/high-waisted-leggings-4-54-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/high-waisted-leggings-4-54-at-amazon/",
+      "url": "https://www.freestufffinder.com/vacplus-moisture-absorber-6-pack-for-9-89-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/vacplus-moisture-absorber-6-pack-for-9-89-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "32434ba9546b831bdb760940",
+      "id": "0ab2872a330a410192b48d49",
       "types": [
-        "removed"
+        "new"
       ],
-      "title": "Up to 75% Off Lowe’s Christmas Decor (Inflatables, Trees & More)",
+      "title": "LEGO Snowman Ornaments $8 at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -82,15 +82,353 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/lowes-christmas/",
-      "source_url": "https://www.freestufffinder.com/lowes-christmas/",
+      "url": "https://www.freestufffinder.com/lego-snowman-ornaments-9-88-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/lego-snowman-ornaments-9-88-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "0da99cc9e421506fd4618d5c",
+      "types": [
+        "removed"
+      ],
+      "title": "Levi Strauss Women’s Trucker Jacket $18 at Walmart",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/levi-strauss-womens-trucker-jacket-18-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/levi-strauss-womens-trucker-jacket-18-at-walmart/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "0fc4324efa7a09daa0876ddf",
+      "types": [
+        "new"
+      ],
+      "title": "ROSS 49¢ Sale Returns in January!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/ross-clearance/",
+      "source_url": "https://www.freestufffinder.com/ross-clearance/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "172c4c41fe10f6d20bad8ecd",
+      "types": [
+        "new"
+      ],
+      "title": "Up to 50% Off Year End Sale at Finish Line – Nike, New Balance & More!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/finish-line-end-of-year-sale/",
+      "source_url": "https://www.freestufffinder.com/finish-line-end-of-year-sale/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1744a54861ecf0b5b8ba0a41",
+      "types": [
+        "removed"
+      ],
+      "title": "Maybelline Baby Lip Balms $1.79 Each at CVS!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/maybelline-baby-lips-1-79-each-at-cvs/",
+      "source_url": "https://www.freestufffinder.com/maybelline-baby-lips-1-79-each-at-cvs/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1f2b29782ddc23ed7ef1a02b",
+      "types": [
+        "new"
+      ],
+      "title": "Bath & Body Works Semi-Annual is Live NOW (3-Wick Candles $7.99!)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/bath-body-works-semi-annual-sale/",
+      "source_url": "https://www.freestufffinder.com/bath-body-works-semi-annual-sale/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "232d0718dd3afdeecdc86ed6",
+      "types": [
+        "new"
+      ],
+      "title": "Aveeno Body Wash ONLY 81¢ Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/aveeno-body-wash-75-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/aveeno-body-wash-75-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "246de71096481401a47a2201",
+      "types": [
+        "new"
+      ],
+      "title": "Wireless Jelly Bra $7 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/wireless-jelly-bra-7-at-amazon-4/",
+      "source_url": "https://www.freestufffinder.com/wireless-jelly-bra-7-at-amazon-4/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "290df22b6cedf4dc4198644a",
+      "types": [
+        "removed"
+      ],
+      "title": "Energizer Max D Batteries 8-Pack for $14 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/energizer-max-d-batteries-8-pack-for-4-99/",
+      "source_url": "https://www.freestufffinder.com/energizer-max-d-batteries-8-pack-for-4-99/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "30f427c01aa39ffd5096c68b",
+      "types": [
+        "removed"
+      ],
+      "title": "Wireless Jelly Bra $7 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/wireless-jelly-bra-7-at-amazon-4/",
+      "source_url": "https://www.freestufffinder.com/wireless-jelly-bra-7-at-amazon-4/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "32398c913f210910be50b151",
+      "types": [
+        "removed"
+      ],
+      "title": "FREE Video Games – New Game Available!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/free-epic-games-everyday/",
+      "source_url": "https://www.freestufffinder.com/free-epic-games-everyday/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "32b23f7411a2f9c8562e2681",
+      "types": [
+        "removed"
+      ],
+      "title": "Up to 20% Off Gift Cards at Amazon (Bath & Body Works, Domino’s & More)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/gift-cards-amazon/",
+      "source_url": "https://www.freestufffinder.com/gift-cards-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "373f05b09f6108aff33b0284",
+      "types": [
+        "removed"
+      ],
+      "title": "Holiday Large Pet Bed $10 at Walmart",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/holiday-large-pet-bed-10-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/holiday-large-pet-bed-10-at-walmart/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "41b7c93f24587b5c28351188",
+      "types": [
+        "new"
+      ],
+      "title": "Wireless Jelly Bra $8.49 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/wireless-jelly-bra-7-at-amazon-3/",
+      "source_url": "https://www.freestufffinder.com/wireless-jelly-bra-7-at-amazon-3/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "428354771450891639802bf6",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Clinique 4-Piece Lipstick Gift Set $24 at Macy’s",
       "retailer": null,
@@ -114,11 +452,11 @@
       "link_type": "source"
     },
     {
-      "id": "4b475edcdb22a8b91f50a1c0",
+      "id": "4615a78b6129efea985e71fb",
       "types": [
         "new"
       ],
-      "title": "Infrared Forehead Thermometer $51 Shipped at Amazon",
+      "title": "Dawn Dish Spray $2.69 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -134,17 +472,95 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/infrared-forehead-thermometer-51-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/infrared-forehead-thermometer-51-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/dawn-powerwash-spray/",
+      "source_url": "https://www.freestufffinder.com/dawn-powerwash-spray/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "4c915973df4da63866a3ffe7",
+      "id": "4beead3bd8b86f4e5741e966",
+      "types": [
+        "new"
+      ],
+      "title": "Energizer Max D Batteries 8-Pack for $14 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/energizer-max-d-batteries-8-pack-for-4-99/",
+      "source_url": "https://www.freestufffinder.com/energizer-max-d-batteries-8-pack-for-4-99/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "4e5efae16d1719b68232b357",
+      "types": [
+        "new"
+      ],
+      "title": "FREE Deluxe Sample Box from PinchMe!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/free-deluxe-sample-box-from-pinchme/",
+      "source_url": "https://www.freestufffinder.com/free-deluxe-sample-box-from-pinchme/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "54318cc3256b28fa5e0cbba3",
+      "types": [
+        "new"
+      ],
+      "title": "Sterling Silver Stud Earrings $14 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/sterling-silver-stud-earrings-14-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/sterling-silver-stud-earrings-14-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "55ea653cb641a4a7f7a04190",
       "types": [
         "removed"
       ],
-      "title": "Infrared Forehead Thermometer $51 Shipped at Amazon",
+      "title": "Apple AirPods 5 $89 Shipped at Walmart",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -160,17 +576,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/infrared-forehead-thermometer-51-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/infrared-forehead-thermometer-51-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/new-apple-airpods-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/new-apple-airpods-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "54d697831d6a1ce98c41dea2",
+      "id": "57086a1321fb0bee74d718f1",
       "types": [
-        "new"
+        "removed"
       ],
-      "title": "FREE Hanes Event at Target (Score a FREE Laundry Bag Today!)",
+      "title": "Chenille Knit Throw Blanket $9.83 at Walmart",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -186,15 +602,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/target-store-event/",
-      "source_url": "https://www.freestufffinder.com/target-store-event/",
+      "url": "https://www.freestufffinder.com/chenille-knit-throw-blanket-9-83-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/chenille-knit-throw-blanket-9-83-at-walmart/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "5c5b07dc341e8a9785747b99",
+      "types": [
+        "removed"
+      ],
+      "title": "Ozark Trail Stadium Seat $9.97 at Walmart",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/ozark-trail-stadium-seat-17-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/ozark-trail-stadium-seat-17-at-walmart/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "5c5e355bb7bd19a0b59cc43c",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "Nutella Hazelnut Spread $3.80 Shipped at Amazon",
       "retailer": null,
@@ -218,63 +660,11 @@
       "link_type": "source"
     },
     {
-      "id": "661792380eab1b5b024aa386",
-      "types": [
-        "removed"
-      ],
-      "title": "Soma Panties 7 for $23 – Just $3.30 Each!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/soma-sale/",
-      "source_url": "https://www.freestufffinder.com/soma-sale/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "699946abc55a6399711aaad0",
-      "types": [
-        "removed"
-      ],
-      "title": "NFL Women’s Hooded Sweatshirt $34!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/nfl-womens-hooded-sweatshirt-34/",
-      "source_url": "https://www.freestufffinder.com/nfl-womens-hooded-sweatshirt-34/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "6a13020fe2177c3b964c482e",
+      "id": "5d6d9398b164dd65b2893d2a",
       "types": [
         "new"
       ],
-      "title": "Soma Panties 7 for $23 – Just $3.30 Each!",
+      "title": "2 FREE Crest Toothpastes + $1 Moneymaker at Walmart!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -290,15 +680,119 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/soma-sale/",
-      "source_url": "https://www.freestufffinder.com/soma-sale/",
+      "url": "https://www.freestufffinder.com/2-free-crest-toothpaste-1-moneymaker-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/2-free-crest-toothpaste-1-moneymaker-at-walmart/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "5e36a4e64c548bf09e11d1f7",
+      "types": [
+        "new"
+      ],
+      "title": "Swiffer PowerMop Kit $16 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/swiffer-powermop-kit-19-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/swiffer-powermop-kit-19-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "60debab7b6654d41c0fa2269",
+      "types": [
+        "removed"
+      ],
+      "title": "Dyson Ball Animal Vacuum $189 Shipped at Walmart",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/dyson-ball-animal-vacuum-189-shipped-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/dyson-ball-animal-vacuum-189-shipped-at-walmart/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "6522acbbecf853d680a07401",
+      "types": [
+        "new"
+      ],
+      "title": "FREE Boneless Wings Every Week with Purchase at Applebee’s!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/applebees-coupons/",
+      "source_url": "https://www.freestufffinder.com/applebees-coupons/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "6821305103bb539b5a7cb6f2",
+      "types": [
+        "removed"
+      ],
+      "title": "AirScent Hotel Diffuser Oils $3.99 Each Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/airscent-hotel-diffuser-oils-3-99-each-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/airscent-hotel-diffuser-oils-3-99-each-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "6b2b38577accfdde29852b0e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "NFL Women’s Hooded Sweatshirt $34!",
       "retailer": null,
@@ -322,11 +816,11 @@
       "link_type": "source"
     },
     {
-      "id": "9f493253f87c71083ad594f7",
+      "id": "7eb8334f58193b20f139303b",
       "types": [
         "removed"
       ],
-      "title": "Clinique 4-Piece Lipstick Gift Set $24 at Macy’s",
+      "title": "Zicam Cold Zinc Rapidmelts 18-Count for $4.33 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -342,17 +836,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/clinique-4-piece-lipstick-gift-set-20-at-macys/",
-      "source_url": "https://www.freestufffinder.com/clinique-4-piece-lipstick-gift-set-20-at-macys/",
+      "url": "https://www.freestufffinder.com/zicam-cold-zinc-rapidmelts-18-count-4-33-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/zicam-cold-zinc-rapidmelts-18-count-4-33-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "ae7aee336b24a8641c3f1024",
+      "id": "7f5b1a7b17ba64be5507f9cd",
       "types": [
         "new"
       ],
-      "title": "FREE Shake Shack Chicken Sandwich with Purchase",
+      "title": "Cascade 47-Count Dishwasher Pods $8 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -368,17 +862,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/shake-shack-coupons/",
-      "source_url": "https://www.freestufffinder.com/shake-shack-coupons/",
+      "url": "https://www.freestufffinder.com/cascade-amazon/",
+      "source_url": "https://www.freestufffinder.com/cascade-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "af6b4f2127c7837e448fae5e",
+      "id": "8700b9eba5cb1b5384ea1bf9",
       "types": [
         "new"
       ],
-      "title": "High-Waisted Leggings $4 at Amazon",
+      "title": "FREE Duracell Batteries at Office Depot",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -394,17 +888,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/high-waisted-leggings-4-54-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/high-waisted-leggings-4-54-at-amazon/",
+      "url": "https://www.freestufffinder.com/duracell-batteries-office-depot/",
+      "source_url": "https://www.freestufffinder.com/duracell-batteries-office-depot/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "b513094b63f22adb0ca19447",
+      "id": "8d36b2e4fabe1f7646aa301a",
       "types": [
         "new"
       ],
-      "title": "OGX Body Scrub $4 Shipped at Amazon",
+      "title": "FREE Godiva Chocolate Bars This Weekend at Macy’s",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -420,15 +914,457 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/free-godiva-chocolate-bars-this-weekend-at-macys/",
+      "source_url": "https://www.freestufffinder.com/free-godiva-chocolate-bars-this-weekend-at-macys/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "97fdfff6b64cf5253fa4fa2d",
+      "types": [
+        "new"
+      ],
+      "title": "Buy One Get One FREE Entrées at Sonic – Ends Today!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/sonic-drive-in-coupons/",
+      "source_url": "https://www.freestufffinder.com/sonic-drive-in-coupons/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9c39c6a8eeac41c8ea763bb5",
+      "types": [
+        "removed"
+      ],
+      "title": "Up to 40% Off Hair Care Jumbos at ULTA (From $21!)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/ulta-jumbo-love-event/",
+      "source_url": "https://www.freestufffinder.com/ulta-jumbo-love-event/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9cbcf479e27ddb0e64a4febb",
+      "types": [
+        "new"
+      ],
+      "title": "Seventh Generation Dishwasher Packs 6-Pack for $25 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/seventh-generation-dishwasher-packs-6-pack-for-25-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/seventh-generation-dishwasher-packs-6-pack-for-25-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9d4edca1d7aba2ec6d9be4ef",
+      "types": [
+        "removed"
+      ],
+      "title": "My Texas House Christmas Decor Clearance at Walmart (from $2.93)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/my-texas-house-christmas-decor-from-8-98-at-walmart/",
+      "source_url": "https://www.freestufffinder.com/my-texas-house-christmas-decor-from-8-98-at-walmart/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "9dd9efa2c001d048591eb437",
+      "types": [
+        "new"
+      ],
+      "title": "TOP Lululemon Deals + FREE Shipping (Belt Bag $24, Leggings $49)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/best-lululemon-sale/",
+      "source_url": "https://www.freestufffinder.com/best-lululemon-sale/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "a56f8a824e1ff3f4702ea6ad",
+      "types": [
+        "removed"
+      ],
+      "title": "Laffy Taffy Mini Bars $3.37 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/laffy-taffy-mini-bars-3-32-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/laffy-taffy-mini-bars-3-32-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "a5fad21b308dad69b4d3535d",
+      "types": [
+        "new"
+      ],
+      "title": "Crocs Up to 70% Off + Extra 25% Off (from $11 Shipped!)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/crocs-up-to-70-off-extra-25-off-from-11-shipped/",
+      "source_url": "https://www.freestufffinder.com/crocs-up-to-70-off-extra-25-off-from-11-shipped/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "a836f37d0358b459ba422405",
+      "types": [
+        "new"
+      ],
+      "title": "Trace Your Family Tree FREE for 14 Days!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/trace-your-family-tree-free-for-14-days/",
+      "source_url": "https://www.freestufffinder.com/trace-your-family-tree-free-for-14-days/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ae5cdfbf7882c02c7a28f992",
+      "types": [
+        "new"
+      ],
+      "title": "Buy One Get One FREE Sandwiches at Arby’s – Last Day!",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/arbys-coupons/",
+      "source_url": "https://www.freestufffinder.com/arbys-coupons/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "af60331a2b4b16881edad1a0",
+      "types": [
+        "removed"
+      ],
+      "title": "OLLY Renew Body Lotion Serum $2.56 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/olly-calm-body-lotion-serum-2-39-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/olly-calm-body-lotion-serum-2-39-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "b5743e597202033c4df02a63",
+      "types": [
+        "new"
+      ],
+      "title": "Up to 75% Off Christmas Clearance at Walmart (Inflatables from $8)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/walmart-christmas-clearance/",
+      "source_url": "https://www.freestufffinder.com/walmart-christmas-clearance/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bb15c9134959f9d6b8c6c89d",
+      "types": [
+        "removed"
+      ],
+      "title": "Chuck E. Cheese Family Play & Pizza Package $54",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/chuck-e-cheese-family-play-pizza-package-54/",
+      "source_url": "https://www.freestufffinder.com/chuck-e-cheese-family-play-pizza-package-54/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bd29abced058e83a14b726c2",
+      "types": [
+        "removed"
+      ],
+      "title": "Jif 48-Count Peanut Butter To Go Cups $9 at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/jif-peanut-butter-to-go-cups-48-count-for-14-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/jif-peanut-butter-to-go-cups-48-count-for-14-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "befc3b5c4d3a63be0d87814b",
+      "types": [
+        "removed"
+      ],
+      "title": "Neutrogena Hand Cream $3 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/neutrogena-hand-cream-3-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/neutrogena-hand-cream-3-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bf1b8f142fb5291ef6159a14",
+      "types": [
+        "removed"
+      ],
+      "title": "Timberland Waterproof Boots $169 Shipped",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/timberland-waterproof-boots-169-shipped/",
+      "source_url": "https://www.freestufffinder.com/timberland-waterproof-boots-169-shipped/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "bf2d5f37bba95642c0de76fb",
+      "types": [
+        "new"
+      ],
+      "title": "Onion Soup & Dip Seasoning Mix 51¢ Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/onion-soup-dip-seasoning-mix-48-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/onion-soup-dip-seasoning-mix-48-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "c0717107fde9f62c38bfa737",
+      "types": [
+        "new"
+      ],
+      "title": "Timberland Waterproof Boots $169 Shipped",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/timberland-waterproof-boots-169-shipped/",
+      "source_url": "https://www.freestufffinder.com/timberland-waterproof-boots-169-shipped/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "c1fd721999bf49af976f87c5",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Nutella Hazelnut Spread $3.80 Shipped at Amazon",
       "retailer": null,
@@ -452,89 +1388,11 @@
       "link_type": "source"
     },
     {
-      "id": "d5156ea17824b001725b35c5",
-      "types": [
-        "removed"
-      ],
-      "title": "OGX Body Scrub $4 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d8a86d9d33fdfc9c14882a7f",
-      "types": [
-        "removed"
-      ],
-      "title": "Duracell 28-Count AAA Batteries $12 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/duracell-28-count-aaa-batteries-12-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/duracell-28-count-aaa-batteries-12-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "dc827bcb0883a3f9e64937da",
-      "types": [
-        "removed"
-      ],
-      "title": "Hellmann’s 30-Ounce Mayonnaise $3 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/amazon-hellmanns-mayonnaise/",
-      "source_url": "https://www.freestufffinder.com/amazon-hellmanns-mayonnaise/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "de886c4cedad5bc271011191",
+      "id": "c4bcd0f160bf79d8ff83c745",
       "types": [
         "new"
       ],
-      "title": "Dr Teals Sleep Spray 3-Pack for $12 Shipped at Amazon!",
+      "title": "Score Starbucks for a Year (Play Daily to Win!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -550,17 +1408,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/dr-teals-sleep-spray-3-pack-12-just-4-each-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/dr-teals-sleep-spray-3-pack-12-just-4-each-at-amazon/",
+      "url": "https://www.freestufffinder.com/starbucks-games/",
+      "source_url": "https://www.freestufffinder.com/starbucks-games/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f3c9d2fa5e7dee0278d551d3",
+      "id": "e28718e9c00f1583be503c21",
       "types": [
         "removed"
       ],
-      "title": "Dr Teals Sleep Spray 3-Pack for $12 Shipped at Amazon!",
+      "title": "Chatbooks Photo Books JUST $5 Each Shipped!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -576,17 +1434,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/dr-teals-sleep-spray-3-pack-12-just-4-each-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/dr-teals-sleep-spray-3-pack-12-just-4-each-at-amazon/",
+      "url": "https://www.freestufffinder.com/chatbooks-monthly-minis-just-5-each-shipped/",
+      "source_url": "https://www.freestufffinder.com/chatbooks-monthly-minis-just-5-each-shipped/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f7c3dedb3f9e1e646ce6214e",
+      "id": "e910fff3ea7f65f2fd3a2dd1",
       "types": [
         "removed"
       ],
-      "title": "Kohl’s End Of Year Clearance – Up to 70% Off Holiday Finds & More!",
+      "title": "Salonpas Pain Relieving Patch 6-Count for $2.76 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -602,17 +1460,95 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/kohls-end-of-year-clearance-sale/",
-      "source_url": "https://www.freestufffinder.com/kohls-end-of-year-clearance-sale/",
+      "url": "https://www.freestufffinder.com/salonpas-pain-relieving-patch-3-92-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/salonpas-pain-relieving-patch-3-92-shipped-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "feb39acfa5c7a8b8c68c3ab7",
+      "id": "eb9a89650e21d838f9e8be92",
+      "types": [
+        "removed"
+      ],
+      "title": "KFC Buy One Get One FREE Bowl Combos",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/coupons-for-kfc/",
+      "source_url": "https://www.freestufffinder.com/coupons-for-kfc/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ed072760bf23dde92f4f51f6",
+      "types": [
+        "removed"
+      ],
+      "title": "FREE $20 Best Buy Gift Card with $100 ChatGPT Gift Card Purchase",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/free-20-best-buy-gift-card-with-100-chatgpt-gift-card-purchase/",
+      "source_url": "https://www.freestufffinder.com/free-20-best-buy-gift-card-with-100-chatgpt-gift-card-purchase/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f4649534b29aeb3c20171a5b",
+      "types": [
+        "removed"
+      ],
+      "title": "Amazon Outlet Up to 50% Off (Personal Care, Clothing, Toys)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/amazon-outlet-sale/",
+      "source_url": "https://www.freestufffinder.com/amazon-outlet-sale/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f727a0ff2fc783a1cba8d149",
       "types": [
         "new"
       ],
-      "title": "New Stanley Valentine’s Day Collection at Target",
+      "title": "Christmas Clearance at Target – Prices from 37¢!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -628,8 +1564,60 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/new-stanley-tumblers-coming-at-target/",
-      "source_url": "https://www.freestufffinder.com/new-stanley-tumblers-coming-at-target/",
+      "url": "https://www.freestufffinder.com/target-christmas-clearance/",
+      "source_url": "https://www.freestufffinder.com/target-christmas-clearance/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fc955bc69766ea11d1ef9431",
+      "types": [
+        "new"
+      ],
+      "title": "Amazon Weekend Steals You Need to See🔥(Bras, Batteries & More)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/amazon-weekend-deals/",
+      "source_url": "https://www.freestufffinder.com/amazon-weekend-deals/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fd2ebc07b2e28b2277c7e867",
+      "types": [
+        "removed"
+      ],
+      "title": "Stuff Your Kindle 200 FREE Kindle eBook Downloads! How to Get Free E-Books 📖",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/stuff-your-kindle-day/",
+      "source_url": "https://www.freestufffinder.com/stuff-your-kindle-day/",
       "retailer_url": null,
       "link_type": "source"
     }

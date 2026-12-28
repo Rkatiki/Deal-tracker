@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-28T00:19:31.618839+00:00",
+  "retrieved_at": "2026-12-28T07:28:55.303166+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,58 +9,5 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "13131aaee7041b92b92b441e",
-      "types": [
-        "new"
-      ],
-      "title": "Mens Hooded Plaid Flannel Shirt Jacket",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/mens-hooded-plaid-flannel-shirt-jacket-2",
-      "source_url": "https://forums.woot.com/t/mens-hooded-plaid-flannel-shirt-jacket/2766695",
-      "retailer_url": "https://www.woot.com/offers/mens-hooded-plaid-flannel-shirt-jacket-2",
-      "link_type": "retailer"
-    },
-    {
-      "id": "d82d4d40b1d1974a93a6df7d",
-      "types": [
-        "removed"
-      ],
-      "title": "NFL Team Cozy Fleece Blanket 50x60",
-      "retailer": "Woot",
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.woot.com/offers/nfl-team-cozy-fleece-blanket-50x60-1",
-      "source_url": "https://forums.woot.com/t/nfl-team-cozy-fleece-blanket-50x60/2730364",
-      "retailer_url": "https://www.woot.com/offers/nfl-team-cozy-fleece-blanket-50x60-1",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
