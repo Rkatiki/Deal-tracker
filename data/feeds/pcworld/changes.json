@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-28T07:28:55.303166+00:00",
+  "retrieved_at": "2026-12-28T19:28:20.047709+00:00",
   "source": {
     "id": "pcworld",
     "name": "PCWorld",
@@ -9,5 +9,58 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "1bb223409d76e9530221acc3",
+      "types": [
+        "removed"
+      ],
+      "title": "Today’s best laptop deals: Save big on work, school, home use, and gaming",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "source_url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "1f96289ba3ad0eba827d4300",
+      "types": [
+        "new"
+      ],
+      "title": "Game and work on one PC with Windows 11 Pro and Office 2024 for $44.97",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.pcworld.com/article/3316742/game-and-work-on-one-pc-with-windows-11-pro-and-office-2024-for-44-97.html",
+      "source_url": "https://www.pcworld.com/article/3316742/game-and-work-on-one-pc-with-windows-11-pro-and-office-2024-for-44-97.html",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
