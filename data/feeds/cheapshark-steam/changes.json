@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-29T13:08:42.822223+00:00",
+  "retrieved_at": "2026-12-29T21:37:10.904625+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,110 +9,5 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "4080254066725d78999d6291",
-      "types": [
-        "removed"
-      ],
-      "title": "Rise of the Tomb Raider",
-      "retailer": "Steam",
-      "previous_price_cents": 299,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/391220/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=JLFqGNvtew3enSlgxRtAZBJ3GeU4Rd0XYhGePiQcaI8%3D",
-      "retailer_url": "https://store.steampowered.com/app/391220/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "4bc60f721aa8155faeff85c8",
-      "types": [
-        "removed"
-      ],
-      "title": "Far Away",
-      "retailer": "Steam",
-      "previous_price_cents": 584,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1250760/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=fg%2BKsvFGwegJkbrd6o7k67FLdzFUDZpnexNKkUoLpE0%3D",
-      "retailer_url": "https://store.steampowered.com/app/1250760/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "6ff0d63676673da50080375a",
-      "types": [
-        "new"
-      ],
-      "title": "The Gap",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 399,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1458300/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
-      "retailer_url": "https://store.steampowered.com/app/1458300/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "75bdbb3c4d5ea45b5c39dfff",
-      "types": [
-        "new"
-      ],
-      "title": "Wayfinder",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 224,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1171690/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=Q8zxILWkIYqIiMuGjN9rkN9rfBjldR1fLDsZHwLTFVA%3D",
-      "retailer_url": "https://store.steampowered.com/app/1171690/",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }
