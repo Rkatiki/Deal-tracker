@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-28T19:28:20.047709+00:00",
+  "retrieved_at": "2026-12-29T03:16:21.177867+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,58 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "0c83e8f5f2ab64bee822d9c9",
-      "types": [
-        "removed"
-      ],
-      "title": "Walmart Deals of the Day: Upgrade to a 75-Inch TCL Roku TV While It’s Discounted to $478",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "tv",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": 500,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/walmart-deals-of-the-day-2026-12-17/",
-      "source_url": "https://www.cnet.com/deals/walmart-deals-of-the-day-2026-12-17/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "99f0cdc26bb9615acc45190c",
-      "types": [
-        "new"
-      ],
-      "title": "We’ve Found Deals on Winter Emergency Essentials That Every Home Should Have",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/disaster-readiness-deals/",
-      "source_url": "https://www.cnet.com/deals/disaster-readiness-deals/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
