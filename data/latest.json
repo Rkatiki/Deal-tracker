@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-29T21:12:43+00:00",
+  "retrieved_at": "2026-12-30T02:42:02+00:00",
   "sheet_id": "18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4",
   "tabs": [
     {
@@ -13,19 +13,19 @@
       "gid": "0",
       "name": "Master List",
       "method": "gviz_csv",
-      "count": 7072
+      "count": 7121
     },
     {
       "gid": "447244790",
       "name": "Electronics",
       "method": "gviz_csv",
-      "count": 2253
+      "count": 2260
     },
     {
       "gid": "2126119671",
       "name": "Household",
       "method": "gviz_csv",
-      "count": 1213
+      "count": 1219
     },
     {
       "gid": "1760337101",
@@ -43,7 +43,7 @@
       "gid": "1131968003",
       "name": "Holiday",
       "method": "gviz_csv",
-      "count": 214
+      "count": 217
     },
     {
       "gid": "1033372714",
@@ -55,7 +55,7 @@
       "gid": "1423386812",
       "name": "Personal Care",
       "method": "gviz_csv",
-      "count": 544
+      "count": 546
     },
     {
       "gid": "1655275521",
@@ -67,25 +67,25 @@
       "gid": "666531270",
       "name": "Toys",
       "method": "gviz_csv",
-      "count": 327
+      "count": 329
     },
     {
       "gid": "1904736644",
       "name": "Hardware-Tools",
       "method": "gviz_csv",
-      "count": 320
+      "count": 323
     },
     {
       "gid": "47040948",
       "name": "Fashion",
       "method": "gviz_csv",
-      "count": 1377
+      "count": 1402
     },
     {
       "gid": "618994169",
       "name": "Other",
       "method": "gviz_csv",
-      "count": 422
+      "count": 423
     }
   ],
   "deals": [
@@ -3748,6 +3748,45 @@
         "status": "candidate",
         "score": 27.1,
         "max_usd": 100,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "2e3fe44edd2196826cfbcb95",
+      "title": "TCL 75\" Class S4-Series 4K UHD HDR Smart Roku TV - 75S41R (New)",
+      "retailer": "https://mavely.app.link/JylMZrngh9b",
+      "price_cents": 39800,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $498.00 (20% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/JylMZrngh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/JylMZrngh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$398.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$398.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "candidate",
+        "score": 27.04,
+        "max_usd": 500,
         "preferred_usd": null,
         "within_budget": true,
         "comparisons": {},
@@ -8388,6 +8427,74 @@
       }
     },
     {
+      "id": "2ed70b227179bfa6d5a1095b",
+      "title": "Rimmel Provocalips 16 HR Kiss Proof Lip Color, Make Your Move",
+      "retailer": null,
+      "price_cents": 229,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/jEkZ2fQjh9b",
+      "url": "https://mavely.app.link/jEkZ2fQjh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/jEkZ2fQjh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
+          "price_text": "$2.29"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "9f420f0e6b78adee8c0130d0",
+      "title": "Rimmel Provocalips 16 HR Kiss Proof Lip Color, Make Your Move",
+      "retailer": "https://mavely.app.link/jEkZ2fQjh9b",
+      "price_cents": 229,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $8.79 (74% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/jEkZ2fQjh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/jEkZ2fQjh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$2.29"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "2c9e56069fa6c394c28df616",
       "title": "Kohl's Early Access Black Friday — up to 50% off deals + extra 20% off with code SAVINGS",
       "retailer": "Kohl's",
@@ -9123,6 +9230,40 @@
       }
     },
     {
+      "id": "0bdb40f40de4f5e15186541c",
+      "title": "KONG Holiday Cozie Fox Plush Dog Toy, Red, Medium",
+      "retailer": "https://mavely.app.link/gSpbiiahh9b",
+      "price_cents": 299,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $11.97 (75% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/gSpbiiahh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/gSpbiiahh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$2.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "240936fb1596016d9b30c93c",
       "title": "PINK Plush Touch Velour Hiphugger Panty",
       "retailer": "https://mavely.app.link/44WcoH4yg9b",
@@ -9412,6 +9553,40 @@
         {
           "gid": "0",
           "tab": "Master List",
+          "price_text": "$2.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "802e8eb2d5761c855433e94e",
+      "title": "KONG Holiday Cozie Fox Plush Dog Toy, Red, Medium",
+      "retailer": null,
+      "price_cents": 299,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/gSpbiiahh9b",
+      "url": "https://mavely.app.link/gSpbiiahh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/gSpbiiahh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
           "price_text": "$2.99"
         }
       ],
@@ -25308,6 +25483,45 @@
       }
     },
     {
+      "id": "31e8eea0cc627cf43d267fd0",
+      "title": "CELOX Dish Brush w/ Built-In Soap Dispenser & 2 Brush Refills (3 Colors)",
+      "retailer": "https://mavely.app.link/KDFqHNP4g9b",
+      "price_cents": 679,
+      "currency": "USD",
+      "coupon": "CELOX679",
+      "notes": "Was $17.00 (60% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/KDFqHNP4g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/KDFqHNP4g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$6.79"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$6.79"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "32ff4d522fcd87d06d36135a",
       "title": "WEGA Custom Canvas Prints with Your Photos (11X14 Framed) Upload Your Image/Photo Customized Personalized Photo Gifts to Canvas, Wall Art Canvas Print Christmas for Pets Family Baby Wedding Canvas Prints",
       "retailer": "UC4UTERP",
@@ -36866,6 +37080,45 @@
       }
     },
     {
+      "id": "9212f3fdd0d2f7b8ba9817ff",
+      "title": "Hyper Tough Mini Bucket with 33-Piece Impact Bit Set, Holiday Gift Set",
+      "retailer": "https://mavely.app.link/Ym9AxkUch9b",
+      "price_cents": 900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $12.00 (25% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/Ym9AxkUch9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/Ym9AxkUch9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
+          "price_text": "$9.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$9.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "cbbde6f517bff9ab7eae5308",
       "title": "Indiana Jones and the Last Crusade (Blu-ray)",
       "retailer": "https://mavely.app.link/ROby7YX248b",
@@ -41211,6 +41464,40 @@
       }
     },
     {
+      "id": "44a70580bc18246a572fe7bd",
+      "title": "R.H Macy & Co. Holiday Deluxe Assortment Cherries, Berries, Nuts & Chocolate, 14 oz.",
+      "retailer": "https://mavely.app.link/WssNGYLkh9b",
+      "price_cents": 999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $39.95 (75% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/WssNGYLkh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/WssNGYLkh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$9.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "4779995ce55ea003ae5ee0fc",
       "title": "6-Inch x 20-Ft LAVEVE Corrugated Metal Garden Edging (Cream)",
       "retailer": "https://mavely.app.link/TObN8OS4V8b",
@@ -43059,6 +43346,40 @@
         {
           "gid": "0",
           "tab": "Master List",
+          "price_text": "$9.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "c99af3923acb89a0399f6802",
+      "title": "R.H Macy & Co. Holiday Deluxe Assortment Cherries, Berries, Nuts & Chocolate, 14 oz.",
+      "retailer": null,
+      "price_cents": 999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/WssNGYLkh9b",
+      "url": "https://mavely.app.link/WssNGYLkh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/WssNGYLkh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
           "price_text": "$9.99"
         }
       ],
@@ -45497,6 +45818,84 @@
       }
     },
     {
+      "id": "1f4394d3f27d321c96dec2a1",
+      "title": "GRACE KARIN V Neck Sheer Lace Long Sleeve Ruffle Blouses, Dusty Pink",
+      "retailer": "https://mavely.app.link/0EKTPUjkh9b",
+      "price_cents": 1019,
+      "currency": "USD",
+      "coupon": "VMAM07N8",
+      "notes": "Was $25.00 (59% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/0EKTPUjkh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/0EKTPUjkh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$10.19"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$10.19"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "29e119a7f670ea2e1962491a",
+      "title": "MIXXIDEA Wooden Squirrel Picnic Table Feeder w/ Umbrella & Corn Cob Holder",
+      "retailer": "https://mavely.app.link/w8UabmNhh9b",
+      "price_cents": 1019,
+      "currency": "USD",
+      "coupon": "7XMIJZAN",
+      "notes": "Was $17.00 (40% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/w8UabmNhh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/w8UabmNhh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$10.19"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$10.19"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "5cfa9efa8c8f524a141bb271",
       "title": "Hanes Women's Cotton Underwear, 10-Pack, White, Brief, 8",
       "retailer": "https://mavely.app.link/7SjAzH3ZY8b",
@@ -45855,6 +46254,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$10.40"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "dce528d3a4ed122b3849e917",
+      "title": "Russell Athletic Men's Runner Tech Long-Sleeve Tee 3-Pack, Size S, Black/Black Map Camo/Coronet Blue",
+      "retailer": "https://mavely.app.link/2I0EmG2gh9b",
+      "price_cents": 1041,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $34.99 (70% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/2I0EmG2gh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/2I0EmG2gh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$10.41"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$10.41"
         }
       ],
       "price_conflict": false,
@@ -48174,6 +48612,74 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$11.15"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "1e74b05393ac24cb31f18bfa",
+      "title": "North Pole Trading Co. 22\" Nutcracker Red Bow Christmas Wreath",
+      "retailer": "https://mavely.app.link/mLuDS468g9b",
+      "price_cents": 1116,
+      "currency": "USD",
+      "coupon": "NEWYOU27",
+      "notes": "Was $62.00 (82% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/mLuDS468g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/mLuDS468g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$11.16"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "fa59ff4eff8a1dbecbc74469",
+      "title": "North Pole Trading Co. 22\" Nutcracker Red Bow Christmas Wreath",
+      "retailer": "NEWYOU27",
+      "price_cents": 1116,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/mLuDS468g9b",
+      "url": "https://mavely.app.link/mLuDS468g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "retailer_url": "https://mavely.app.link/mLuDS468g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1131968003",
+      "sources": [
+        {
+          "gid": "1131968003",
+          "tab": "Holiday",
+          "price_text": "$11.16"
         }
       ],
       "price_conflict": false,
@@ -53785,6 +54291,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$12.52"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "65ec0e706aceaabf9ac14510",
+      "title": "6-pc YeewayVeh Car Wheel & Tire Detailing Brush Kit (Vibrant Purple)",
+      "retailer": "https://mavely.app.link/hqXtBrf3g9b",
+      "price_cents": 1259,
+      "currency": "USD",
+      "coupon": "L0RLS7ZX",
+      "notes": "Was $20.99 (40% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/hqXtBrf3g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "retailer_url": "https://mavely.app.link/hqXtBrf3g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=618994169",
+      "sources": [
+        {
+          "gid": "618994169",
+          "tab": "Other",
+          "price_text": "$12.59"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$12.59"
         }
       ],
       "price_conflict": false,
@@ -65276,6 +65821,45 @@
       }
     },
     {
+      "id": "510c959b047231cc6f4f78b6",
+      "title": "Muk Luks Luxurious and Soft Extra Large Red Family Throw Blanket, 70 x 100 Inches",
+      "retailer": "https://mavely.app.link/GI7NnkL5g9b",
+      "price_cents": 1500,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $39.97 (62% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/GI7NnkL5g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/GI7NnkL5g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$15.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$15.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "52f25c33a2ec6d51592b991c",
       "title": "Jessica Simpson Women's Freesia Wide Leg Jeans, 30\", 32\", and 34\" Inseams, Sizes 2-24W",
       "retailer": "https://mavely.app.link/F1nqzkrE27b",
@@ -74806,6 +75390,45 @@
       }
     },
     {
+      "id": "2dace8a71b9e910575fc984e",
+      "title": "Stanley The IceFlow Flip Straw Tumbler 20 OZ (Blue Dream & Champagne colors)",
+      "retailer": "https://mavely.app.link/p5pUZlX4g9b",
+      "price_cents": 1800,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $30.00 (40% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/p5pUZlX4g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/p5pUZlX4g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$18.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$18.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "339d4c9a9751649ea2bf96c1",
       "title": "adidas Hyperglam Bodysuit",
       "retailer": "https://mavely.app.link/y4V2U57rt8b",
@@ -82070,6 +82693,45 @@
       }
     },
     {
+      "id": "7ebb5471878b453f129a4ca7",
+      "title": "Quataly 3PCS Queen Lightweight Comforter Bed Set with 2 Pillowcases",
+      "retailer": "https://mavely.app.link/5p0C2Rejh9b",
+      "price_cents": 1999,
+      "currency": "USD",
+      "coupon": "CLIWD8Q1",
+      "notes": "Was $50.00 (60% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/5p0C2Rejh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/5p0C2Rejh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$19.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$19.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "7f0298b71bd37d0346a8e81a",
       "title": "Cordless Mini Juicer – Compact Rechargeable Juicer with One-Touch Operation",
       "retailer": "https://mavely.app.link/wL7KnugSy8b",
@@ -83036,6 +83698,45 @@
         {
           "gid": "47040948",
           "tab": "Fashion",
+          "price_text": "$19.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$19.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "a676a71b0856966d92f5f0f4",
+      "title": "Harry Potter Invisibility Cloak Costume Apparel Toys - Target",
+      "retailer": "https://mavely.app.link/UQjBzaKZg9b",
+      "price_cents": 1999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/UQjBzaKZg9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "retailer_url": "https://mavely.app.link/UQjBzaKZg9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "sources": [
+        {
+          "gid": "666531270",
+          "tab": "Toys",
           "price_text": "$19.99"
         },
         {
@@ -93134,6 +93835,45 @@
         {
           "gid": "47040948",
           "tab": "Fashion",
+          "price_text": "$24.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$24.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "c48d1a2adfa5ab4f26bf1736",
+      "title": "8-Ct 250g SUNLU Galaxy PLA 3D Printer Filament (2kg Total, Assorted Colors)",
+      "retailer": "https://mavely.app.link/a5IxW6E5g9b",
+      "price_cents": 2400,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $47.98 (50% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/a5IxW6E5g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/a5IxW6E5g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
           "price_text": "$24.00"
         },
         {
@@ -111544,6 +112284,45 @@
       }
     },
     {
+      "id": "d05949d6e924d2e4767a650b",
+      "title": "AstroAI L4S 6600mAh 150PSI Dual Power 12V & Cordless Portable Tire Inflator",
+      "retailer": "https://mavely.app.link/og671643g9b",
+      "price_cents": 2999,
+      "currency": "USD",
+      "coupon": "KCSBAWTW",
+      "notes": "Was $70.00 (57% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/og671643g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/og671643g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
+          "price_text": "$29.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$29.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "d0a2318303521679231025fa",
       "title": "JitteryGit - Crayola Color & Race Track Set – Color-Your-Own Snap-Together Race Track with Vehicle for Kids",
       "retailer": "https://bestbuycreators.7tiv.net/enmkyO",
@@ -117981,6 +118760,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$33.74"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "38d2efb1e37600b69e550866",
+      "title": "Nike Men's Calm Mules (Black/Black)",
+      "retailer": "https://mavely.app.link/zuNOOeJgh9b",
+      "price_cents": 3380,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $75.00 (55% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/zuNOOeJgh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/zuNOOeJgh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$33.80"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$33.80"
         }
       ],
       "price_conflict": false,
@@ -124737,6 +125555,45 @@
       }
     },
     {
+      "id": "3f34973a19cfa54b44c32663",
+      "title": "(Open Box) iHome SV2 Cordless Stick Vacuum Cleaner — 24 kPa Suction, LED Headlights, 60-Min Runtime, HEPA Filter for Carpet, Hard Floors & Pet Hair",
+      "retailer": "https://mavely.app.link/Bm4XTMJ3g9b",
+      "price_cents": 3800,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $199.00 (81% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/Bm4XTMJ3g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": "https://mavely.app.link/Bm4XTMJ3g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$38.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$38.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "612d3101c622dafe6027fc0d",
       "title": "Clinique Happy Eau de Parfum (multiple Sizes) for women - 3.4 Fl. Oz.",
       "retailer": "https://mavely.app.link/mXUUBqZ5E7b",
@@ -126120,6 +126977,45 @@
       }
     },
     {
+      "id": "6f502104d9ac5378a6f2b1db",
+      "title": "Comfrt Signature Hoodie",
+      "retailer": "https://mavely.app.link/5w6TrAvih9b",
+      "price_cents": 3900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $150.00 (74% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/5w6TrAvih9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/5w6TrAvih9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$39.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$39.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "7aa26b0d664a78dc7e28dd88",
       "title": "64-Oz Yeti Silo Half Gallon Insulated Water Jug w/ MagDock Chug Cap (Pace Purple)",
       "retailer": "https://mavely.app.link/dNMY3ifYT8b",
@@ -126551,6 +127447,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$39.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "b087378b8276485f42b01347",
+      "title": "Sofia Jeans Women's Removable Faux Fur Collar Bomber Jacket, Sizes XS-XXL",
+      "retailer": "https://mavely.app.link/peNPDv6bh9b",
+      "price_cents": 3912,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $59.00 (34% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/peNPDv6bh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/peNPDv6bh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$39.12"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$39.12"
         }
       ],
       "price_conflict": false,
@@ -133979,6 +134914,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$40.76"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "3483b9f07dc154ff38a44546",
+      "title": "Asmodee Ticket to Ride Northern Lights Board Game",
+      "retailer": "https://mavely.app.link/sdtvOAQ5g9b",
+      "price_cents": 4079,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $55.00 (26% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/sdtvOAQ5g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "retailer_url": "https://mavely.app.link/sdtvOAQ5g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=666531270",
+      "sources": [
+        {
+          "gid": "666531270",
+          "tab": "Toys",
+          "price_text": "$40.79"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$40.79"
         }
       ],
       "price_conflict": false,
@@ -142445,6 +143419,45 @@
       "url": "https://mavely.app.link/wZB9Cauuc9b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/wZB9Cauuc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$46.97"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$46.97"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "bce3f9362bdc38647df40dbe",
+      "title": "Nike T90 SP Men's Shoes",
+      "retailer": "https://mavely.app.link/cjPEdMb3g9b",
+      "price_cents": 4697,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $115.00 (59% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/cjPEdMb3g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/cjPEdMb3g9b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
@@ -157788,6 +158801,45 @@
       }
     },
     {
+      "id": "984653c9c1d14cf0f4ab3f66",
+      "title": "lululemon Everywhere Backpack 22L *Metal Hardware — Winter Sale",
+      "retailer": "https://mavely.app.link/1A3DmDh5g9b",
+      "price_cents": 5900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $98.00 (40% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/1A3DmDh5g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/1A3DmDh5g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$59.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$59.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "c6bae8bd56b78dda3e812908",
       "title": "Versace Bright Crystal Eau De Toilette Spray, Perfume for Women, 3 Fluid Ounces",
       "retailer": "https://mavely.app.link/AbxCMyl4H0b",
@@ -159552,6 +160604,45 @@
       "url": "https://mavely.app.link/tW2ObRaEo8b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/tW2ObRaEo8b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$59.98"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$59.98"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "98501e50a39bfb2107c2340f",
+      "title": "New Balance 530 Athletic Shoe - Dark Mushroom / Incense / Linen",
+      "retailer": "https://mavely.app.link/9fGqnNWfh9b",
+      "price_cents": 5998,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $109.99 (45% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/9fGqnNWfh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/9fGqnNWfh9b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
@@ -163267,6 +164358,45 @@
       }
     },
     {
+      "id": "51a85b9d957ae11cbc8ff819",
+      "title": "Michael Kors Elyse Zebra Print Calf Hair Pump - Black Combo",
+      "retailer": "https://mavely.app.link/GG3HwEt9g9b",
+      "price_cents": 6216,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $129.50 (52% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/GG3HwEt9g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/GG3HwEt9g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$62.16"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$62.16"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "88f0bd4f1cb89f5e843c1c6d",
       "title": "Nautica Men's Wool Blend Peacoat – Double-Breasted Winter Coat, Regular, Big & Tall Sizes, Black, Medium",
       "retailer": "https://mavely.app.link/EvW6n4Opv8b",
@@ -163832,6 +164962,45 @@
       }
     },
     {
+      "id": "d2e8e85010ee3ea449315e17",
+      "title": "JCPenney Buy 1, Get 2 Free Boots, Coats & Outerwear (3 Pairs St. John's Bay Womens Stratford Winter Boots)",
+      "retailer": "https://mavely.app.link/1Et6VMDhh9b",
+      "price_cents": 6300,
+      "currency": "USD",
+      "coupon": "NEWYOU27",
+      "notes": "Was $210.00 (70% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/1Et6VMDhh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/1Et6VMDhh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$63.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$63.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "f362ebb7b38cf1222e02719a",
       "title": "10-Piece Joseph Joseph Knife & Utensil Set",
       "retailer": "https://mavely.app.link/gli67T0id9b",
@@ -164076,6 +165245,45 @@
       "url": "https://mavely.app.link/7XDHpycNd9b",
       "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "retailer_url": "https://mavely.app.link/7XDHpycNd9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$63.20"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$63.20"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "8a38dbd932c94d5e8256d0ef",
+      "title": "Michael Kors Kacey Extra-Small Pebbled Leather Crossbody Bag - Black",
+      "retailer": "https://mavely.app.link/HkM8ygJkh9b",
+      "price_cents": 6320,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $328.00 (81% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/HkM8ygJkh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/HkM8ygJkh9b",
       "link_type": "retailer_redirect",
       "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
       "sources": [
@@ -166034,6 +167242,45 @@
       }
     },
     {
+      "id": "813295d66ed0e54e6a8f909b",
+      "title": "Nine West Zeran Women's Pointed Toe Block Heel Dress Boots",
+      "retailer": "https://mavely.app.link/eQ8LOxWmh9b",
+      "price_cents": 6499,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $129.99 (50% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/eQ8LOxWmh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/eQ8LOxWmh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$64.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$64.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "856c3855e6f43e0230b3bfb0",
       "title": "2-Person Cotton Rope Hammock w/ 500-lb Steel Stand, Pad & Pillow",
       "retailer": "https://mavely.app.link/NbbfUP9SC8b",
@@ -166980,6 +168227,74 @@
         {
           "gid": "0",
           "tab": "Master List",
+          "price_text": "$66.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "40f88675958df3de78d40243",
+      "title": "Time Of The Month Bundle",
+      "retailer": "https://mavely.app.link/kOaAdxgah9b",
+      "price_cents": 6699,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $70.99 (6% off); Price can change; check before posting",
+      "url": "https://mavely.app.link/kOaAdxgah9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "retailer_url": "https://mavely.app.link/kOaAdxgah9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=0",
+      "sources": [
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$66.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "a33cfb9b8a30b3bc5494d66b",
+      "title": "Time Of The Month Bundle",
+      "retailer": null,
+      "price_cents": 6699,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "https://mavely.app.link/kOaAdxgah9b",
+      "url": "https://mavely.app.link/kOaAdxgah9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "retailer_url": "https://mavely.app.link/kOaAdxgah9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1423386812",
+      "sources": [
+        {
+          "gid": "1423386812",
+          "tab": "Personal Care",
           "price_text": "$66.99"
         }
       ],
@@ -170330,6 +171645,45 @@
       }
     },
     {
+      "id": "30ae490697d8f6d0897caf16",
+      "title": "Turtle Beach - Burst II Pro High-Performance Ultra-Lightweight Wireless Optical Esports Gaming Mouse - Wireless - Black",
+      "retailer": "https://bestbuycreators.7tiv.net/7XjOdQ",
+      "price_cents": 6999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $139.99 (50% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/7XjOdQ",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$69.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$69.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "3a9a5c5ff568c839f91f7241",
       "title": "DAYBETTER 200ft Permanent Outdoor Lights, RGB Eaves String Lights with 100LED, Remote/APP Control, IP65 Waterproof, for Garden Halloween Christmas Party Decorations",
       "retailer": "https://mavely.app.link/3cuvqCvNx8b",
@@ -170492,6 +171846,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$69.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$69.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "5e0568577d782c97164943af",
+      "title": "Nike Dunk Low - Men's (Black/Silver/Red)",
+      "retailer": "https://mavely.app.link/2SD9CpMih9b",
+      "price_cents": 6999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $130.00 (46% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/2SD9CpMih9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/2SD9CpMih9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$69.99"
         },
         {
@@ -171145,6 +172538,45 @@
         {
           "gid": "1423386812",
           "tab": "Personal Care",
+          "price_text": "$69.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "93d7f36dc2f96689bcd6ae1c",
+      "title": "Turtle Beach - Burst II Pro - Wireless - White",
+      "retailer": "https://bestbuycreators.7tiv.net/X4DnK5",
+      "price_cents": 6999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $139.99 (50% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/X4DnK5",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$69.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
           "price_text": "$69.99"
         }
       ],
@@ -187235,6 +188667,45 @@
       }
     },
     {
+      "id": "19639447ff3f5ef738f54bea",
+      "title": "Kate Spade Outlet Frankie Metallic Croc Embossed Small East West Shoulder Bag - Silver",
+      "retailer": "https://mavely.app.link/jhhNSDzih9b",
+      "price_cents": 8925,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $409.00 (78% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/jhhNSDzih9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/jhhNSDzih9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$89.25"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$89.25"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "2f978674f4329ff5e61dbae9",
       "title": "Coach Narrow Oval Sunglasses",
       "retailer": "Coach",
@@ -191152,6 +192623,45 @@
       }
     },
     {
+      "id": "35b44ddcd0be110406ca71d3",
+      "title": "Michael Kors Sammy Medium Pebbled Leather Convertible Shoulder Bag - Black",
+      "retailer": "https://mavely.app.link/OJnTXLGlh9b",
+      "price_cents": 9520,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $358.00 (73% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/OJnTXLGlh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/OJnTXLGlh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$95.20"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$95.20"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "619b14fac303300afbc49350",
       "title": "Michael Kors Mina Small Signature Logo Chain Crossbody Bag - Lt Crm Multi",
       "retailer": "https://mavely.app.link/ZKXYBdCdc9b",
@@ -191944,6 +193454,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$95.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "17ca1960e63e37656911ac0b",
+      "title": "Women's Nine West Zip Front Faux Wool Coat",
+      "retailer": "https://mavely.app.link/akvbjtxah9b",
+      "price_cents": 9600,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $160.00 (40% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/akvbjtxah9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/akvbjtxah9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$96.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$96.00"
         }
       ],
       "price_conflict": false,
@@ -213690,6 +215239,45 @@
       }
     },
     {
+      "id": "69b1e97786e78b6a0857c8ba",
+      "title": "Tory Burch Small Ella Printed Tote - Gradual Stripe",
+      "retailer": "https://mavely.app.link/SmETIZU3g9b",
+      "price_cents": 13425,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $260.00 (48% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/SmETIZU3g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/SmETIZU3g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$134.25"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$134.25"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "a5adfe9ea8c41d17df96e2d2",
       "title": "Jet Set Travel Large Signature Logo 3-in-1 Tote Bag",
       "retailer": "https://mavely.app.link/DpFJCVFTo8b",
@@ -219936,6 +221524,45 @@
       }
     },
     {
+      "id": "c60498a47d45591ad46e5343",
+      "title": "Marc Jacobs The Utility Snapshot Bag - Apple",
+      "retailer": "https://mavely.app.link/pB88aYmch9b",
+      "price_cents": 14925,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $398.00 (62% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/pB88aYmch9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/pB88aYmch9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$149.25"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$149.25"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "12977faaecc2c75dd5346d22",
       "title": "Diamond Baguette Cluster Pendant Necklace (1/2 ct. t.w.)",
       "retailer": "Macy's",
@@ -224858,6 +226485,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$159.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$159.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "25025911f13e116edf10f378",
+      "title": "Jeep Expandable 2-Wheel Hardside Trunk - JHOO3B (28 INCH, Elm Green)",
+      "retailer": "https://mavely.app.link/djeumfsDc9b",
+      "price_cents": 15999,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $399.99 (60% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/djeumfsDc9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/djeumfsDc9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$159.99"
         },
         {
@@ -229890,6 +231556,45 @@
       }
     },
     {
+      "id": "fdaeb40ac17d15ffc2913399",
+      "title": "DeWALT 20V MAX XR 3/8\" & 1/2\" Cordless Brushless Ratchet (Bare Tool)",
+      "retailer": "https://mavely.app.link/Q098NJb5g9b",
+      "price_cents": 17599,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $249.00 (29% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/Q098NJb5g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "retailer_url": "https://mavely.app.link/Q098NJb5g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=1904736644",
+      "sources": [
+        {
+          "gid": "1904736644",
+          "tab": "Hardware-Tools",
+          "price_text": "$175.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$175.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "5a455a47c7c9c0787a0b7ca0",
       "title": "Michael Kors Astor Large Ring Tote Handbag",
       "retailer": "https://mavely.app.link/cV6wI3DJG8b",
@@ -230530,6 +232235,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$179.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$179.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "abaa5828155a835947f14dce",
+      "title": "Dooney & Bourke Florentine Allison Crossbody - Chestnut",
+      "retailer": "https://mavely.app.link/rFAkNlGdh9b",
+      "price_cents": 17900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $318.00 (44% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/rFAkNlGdh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/rFAkNlGdh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$179.00"
         },
         {
@@ -234430,6 +236174,45 @@
       }
     },
     {
+      "id": "1ab0d9f92ba54848c06e7091",
+      "title": "Coach Kisslock Barrel Bag 28 - Suede/Brass/Dark Chocolate",
+      "retailer": "https://mavely.app.link/1iu2NKuYg9b",
+      "price_cents": 19750,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $395.00 (50% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/1iu2NKuYg9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/1iu2NKuYg9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$197.50"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$197.50"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "2f0266095ca6a4b609b87d48",
       "title": "COACH Originals Kisslock Small Suede Barrel Bag 28",
       "retailer": "https://mavely.app.link/cq9pPPiiv8b",
@@ -235986,6 +237769,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$199.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$199.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "7afcd1e5c753c7936c9a652d",
+      "title": "Dooney & Bourke Florentine Medium Toggle Crossbody - Natural",
+      "retailer": "https://mavely.app.link/XXLvJbH3g9b",
+      "price_cents": 19900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $378.00 (47% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/XXLvJbH3g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/XXLvJbH3g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$199.00"
         },
         {
@@ -240033,6 +241855,45 @@
       }
     },
     {
+      "id": "40e7f6330a9825532659fb11",
+      "title": "Delsey Paris 28\" Cadence Check-In Spinner",
+      "retailer": "https://mavely.app.link/4F0ANq7fh9b",
+      "price_cents": 20124,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $574.99 (65% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/4F0ANq7fh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/4F0ANq7fh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$201.24"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$201.24"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "7fae65d37ecf8ff9248dbd0e",
       "title": "iS Clinical Pure Renewal Collection",
       "retailer": "HOLIDAYVIP",
@@ -244028,6 +245889,45 @@
       }
     },
     {
+      "id": "58470c9f247af824c0e449ae",
+      "title": "Polo Ralph Lauren Men's Clarkfield Bi-Swing Cotton-Blend Regular-Fit Jacket",
+      "retailer": "https://mavely.app.link/4wkVr5O2g9b",
+      "price_cents": 23880,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $398.00 (40% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/4wkVr5O2g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/4wkVr5O2g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
+          "price_text": "$238.80"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$238.80"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "219d5928d532c44bc7f703e1",
       "title": "Apple - Refurbished Excellent - iPad with Wi-Fi + Cellular - 128GB (Unlocked) - Space Gray",
       "retailer": "https://bestbuycreators.7tiv.net/R07Rny",
@@ -245730,6 +247630,45 @@
         {
           "gid": "447244790",
           "tab": "Electronics",
+          "price_text": "$249.00"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$249.00"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "eb3a09ac2aae55d6c3629c9a",
+      "title": "lululemon Women's Wunder Puff Bomber Hoodie Jacket — Winter Sale",
+      "retailer": "https://mavely.app.link/jvnjFqg5g9b",
+      "price_cents": 24900,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $348.00 (28% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/jvnjFqg5g9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "retailer_url": "https://mavely.app.link/jvnjFqg5g9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=47040948",
+      "sources": [
+        {
+          "gid": "47040948",
+          "tab": "Fashion",
           "price_text": "$249.00"
         },
         {
@@ -249860,6 +251799,45 @@
       }
     },
     {
+      "id": "912aa008ded0c32c33b5bad5",
+      "title": "Turtle Beach - Stealth Pro II Multiplatform Wireless Over-Ear Gaming Headset for XBOX Series X|S, XBOX One, PS5, PS4, Windows, & Mobile - Black",
+      "retailer": "https://bestbuycreators.7tiv.net/Pz3VVY",
+      "price_cents": 27499,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $349.99 (21% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/Pz3VVY",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$274.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$274.99"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
       "id": "08d29d200b48bdf0f4bf0602",
       "title": "David Yurman Micro Cable Flex Bracelet in Silver, 2.6mm",
       "retailer": "Neiman Marcus",
@@ -252835,6 +254813,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$298.90"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "9501373da4bc93e77296ac93",
+      "title": "GOUUN 5-Piece Patio Dining Set with 42.5 in Round Metal Table and 4 Chairs",
+      "retailer": "https://mavely.app.link/bHnyLoXjh9b",
+      "price_cents": 29899,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $854.26 (65% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://mavely.app.link/bHnyLoXjh9b",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "retailer_url": "https://mavely.app.link/bHnyLoXjh9b",
+      "link_type": "retailer_redirect",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=2126119671",
+      "sources": [
+        {
+          "gid": "2126119671",
+          "tab": "Household",
+          "price_text": "$298.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$298.99"
         }
       ],
       "price_conflict": false,
@@ -256996,6 +259013,45 @@
           "gid": "0",
           "tab": "Master List",
           "price_text": "$328.11"
+        }
+      ],
+      "price_conflict": false,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    },
+    {
+      "id": "65218fd9a07932a55c04a79b",
+      "title": "Garmin - Venu 3 Health and Fitness GPS Smartwatch (45mm) + Charging Dock + Dust Cover - Slate Steel Bezel, Black Case & Band - (2023)",
+      "retailer": "https://bestbuycreators.7tiv.net/rE6Xo5",
+      "price_cents": 32899,
+      "currency": "USD",
+      "coupon": null,
+      "notes": "Was $449.99 (27% off); Posted Dec 29; Price can change; check before posting",
+      "url": "https://bestbuycreators.7tiv.net/rE6Xo5",
+      "source_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "retailer_url": null,
+      "link_type": "offer_link",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/18zHldCWqzRWQu0c6vmNsXhQXtl9dJgaYHMNDiZEzLh4/htmlview#gid=447244790",
+      "sources": [
+        {
+          "gid": "447244790",
+          "tab": "Electronics",
+          "price_text": "$328.99"
+        },
+        {
+          "gid": "0",
+          "tab": "Master List",
+          "price_text": "$328.99"
         }
       ],
       "price_conflict": false,
