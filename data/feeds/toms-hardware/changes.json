@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-30T03:02:57.452387+00:00",
+  "retrieved_at": "2026-12-30T12:20:52.527283+00:00",
   "source": {
     "id": "toms-hardware",
     "name": "Tom's Hardware",
@@ -9,5 +9,32 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "6dd278250dfa02e156aa1b85",
+      "types": [
+        "removed"
+      ],
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "source_url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
