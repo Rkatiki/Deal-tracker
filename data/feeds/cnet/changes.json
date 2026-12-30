@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-29T21:37:10.904625+00:00",
+  "retrieved_at": "2026-12-30T03:02:57.452387+00:00",
   "source": {
     "id": "cnet",
     "name": "CNET Deals",
@@ -8,58 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "688d0047d45791a37411ac54",
-      "types": [
-        "removed"
-      ],
-      "title": "Amazon Deals of the Day: Get the Latest Kindle for a Record-Low Price",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-17/",
-      "source_url": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-17/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "f79a7fa80daabbffef156607",
-      "types": [
-        "new"
-      ],
-      "title": "New PS5 This Christmas? Get New Games and Play Online While Saving Up to 39% on a PlayStation Plus Subscription",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.cnet.com/deals/best-playstation-plus-deals/",
-      "source_url": "https://www.cnet.com/deals/best-playstation-plus-deals/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }

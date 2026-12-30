@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-29T21:37:10.904625+00:00",
+  "retrieved_at": "2026-12-30T03:02:57.452387+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,58 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "3f39a45f0aebf79a6d0a7bd1",
+      "types": [
+        "removed"
+      ],
+      "title": "Shadow Tactics: Blades of the Shogun",
+      "retailer": "Steam",
+      "previous_price_cents": 399,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/418240/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=j2lexFQ%2Fx%2FOeqECYZgxWgBxj7YX3hcQs0N3Y8mn8kHk%3D",
+      "retailer_url": "https://store.steampowered.com/app/418240/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "c663d5d79acd87990c4efb7a",
+      "types": [
+        "new"
+      ],
+      "title": "Inversion",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 149,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/212410/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=iBeQV4O0NaOIgrU9bYxkJz9VGCFNBef9yyhyPpbvVjk%3D",
+      "retailer_url": "https://store.steampowered.com/app/212410/",
+      "link_type": "retailer"
+    }
+  ]
 }
