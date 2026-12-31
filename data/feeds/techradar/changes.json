@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-31T01:21:52.832129+00:00",
+  "retrieved_at": "2026-12-31T09:53:17.577162+00:00",
   "source": {
     "id": "techradar",
     "name": "TechRadar",
@@ -9,5 +9,32 @@
     "deal_headlines_only": true
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "203504f88c0b2ea224e5619d",
+      "types": [
+        "new"
+      ],
+      "title": "Save big on Fitbits right now, including a lowest-ever price on this year’s trending Google Fitbit Air",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.techradar.com/health-fitness/fitness-trackers/starting-a-new-years-fitness-regimen-save-big-on-fitbits-right-now-including-the-lowest-ever-price-on-this-years-trending-google-fitbit-air",
+      "source_url": "https://www.techradar.com/health-fitness/fitness-trackers/starting-a-new-years-fitness-regimen-save-big-on-fitbits-right-now-including-the-lowest-ever-price-on-this-years-trending-google-fitbit-air",
+      "retailer_url": null,
+      "link_type": "source"
+    }
+  ]
 }
