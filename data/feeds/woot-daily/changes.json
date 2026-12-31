@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-31T18:15:33.864170+00:00",
+  "retrieved_at": "2026-12-31T23:55:04.242118+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,58 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "03a56363f851007cf04c1f80",
+      "types": [
+        "new"
+      ],
+      "title": "StorBin 2-Tier Makeup Organizer",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/storbin-2-tier-makeup-organizer",
+      "source_url": "https://forums.woot.com/t/storbin-2-tier-makeup-organizer/2772427",
+      "retailer_url": "https://www.woot.com/offers/storbin-2-tier-makeup-organizer",
+      "link_type": "retailer"
+    },
+    {
+      "id": "71d09890fd43d13f40df05b5",
+      "types": [
+        "removed"
+      ],
+      "title": "QUICKHORSE Find My Wallet Tracker Card",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/quickhorse-find-my-wallet-tracker-card-1",
+      "source_url": "https://forums.woot.com/t/quickhorse-find-my-wallet-tracker-card/2737792",
+      "retailer_url": "https://www.woot.com/offers/quickhorse-find-my-wallet-tracker-card-1",
+      "link_type": "retailer"
+    }
+  ]
 }
