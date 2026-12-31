@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-30T19:55:50.813818+00:00",
+  "retrieved_at": "2026-12-31T01:21:52.832129+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,58 +9,5 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "3f39a45f0aebf79a6d0a7bd1",
-      "types": [
-        "removed"
-      ],
-      "title": "Shadow Tactics: Blades of the Shogun",
-      "retailer": "Steam",
-      "previous_price_cents": 399,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/418240/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=j2lexFQ%2Fx%2FOeqECYZgxWgBxj7YX3hcQs0N3Y8mn8kHk%3D",
-      "retailer_url": "https://store.steampowered.com/app/418240/",
-      "link_type": "retailer"
-    },
-    {
-      "id": "6ff0d63676673da50080375a",
-      "types": [
-        "new"
-      ],
-      "title": "The Gap",
-      "retailer": "Steam",
-      "previous_price_cents": null,
-      "current_price_cents": 399,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "watch",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://store.steampowered.com/app/1458300/",
-      "source_url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
-      "retailer_url": "https://store.steampowered.com/app/1458300/",
-      "link_type": "retailer"
-    }
-  ]
+  "events": []
 }

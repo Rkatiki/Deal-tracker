@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T19:55:50.813818+00:00",
+  "checked_at": "2026-12-31T01:21:52.832129+00:00",
   "sources": [
     {
       "id": "dealnews",
@@ -8,7 +8,7 @@
       "url": "https://www.dealnews.com/?rss=1&sort=time",
       "snapshot": "dealnews/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 50,
       "candidate_count": 0
     },
@@ -18,7 +18,7 @@
       "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
       "snapshot": "slickdeals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 25,
       "candidate_count": 0
     },
@@ -27,7 +27,8 @@
       "name": "Ben's Bargains",
       "url": "https://bensbargains.com/rss/",
       "snapshot": "bens-bargains/latest.json",
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTP 301 (curl exit 47)",
       "last_success_at": "2026-12-30T19:55:50.813818+00:00",
       "offer_count": 20,
       "candidate_count": 0
@@ -38,7 +39,7 @@
       "url": "https://forums.woot.com/c/deal-chatter/daily-deal/10.rss",
       "snapshot": "woot-daily/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 24,
       "candidate_count": 0
     },
@@ -48,7 +49,7 @@
       "url": "https://9to5toys.com/feed/",
       "snapshot": "9to5toys/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 50,
       "candidate_count": 0
     },
@@ -58,7 +59,7 @@
       "url": "https://9to5mac.com/guides/deals/feed/",
       "snapshot": "9to5mac/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 16,
       "candidate_count": 0
     },
@@ -68,7 +69,7 @@
       "url": "https://www.androidauthority.com/deals/feed/",
       "snapshot": "android-authority/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 80,
       "candidate_count": 0
     },
@@ -78,7 +79,7 @@
       "url": "https://feeds.macrumors.com/MacRumors-Deals",
       "snapshot": "macrumors/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 20,
       "candidate_count": 0
     },
@@ -88,7 +89,7 @@
       "url": "https://www.cnet.com/rss/deals/",
       "snapshot": "cnet/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 25,
       "candidate_count": 0
     },
@@ -98,7 +99,7 @@
       "url": "https://www.wired.com/feed/tag/deals/latest/rss",
       "snapshot": "wired/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 14,
       "candidate_count": 0
     },
@@ -108,7 +109,7 @@
       "url": "https://www.tomsguide.com/feeds.xml",
       "snapshot": "toms-guide/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 7,
       "candidate_count": 0
     },
@@ -118,7 +119,7 @@
       "url": "https://www.techradar.com/feeds.xml",
       "snapshot": "techradar/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 1,
       "candidate_count": 0
     },
@@ -128,7 +129,7 @@
       "url": "https://www.tomshardware.com/feeds.xml",
       "snapshot": "toms-hardware/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 9,
       "candidate_count": 0
     },
@@ -138,7 +139,7 @@
       "url": "https://www.windowscentral.com/feeds.xml",
       "snapshot": "windows-central/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 3,
       "candidate_count": 0
     },
@@ -148,7 +149,7 @@
       "url": "https://www.pcworld.com/feed",
       "snapshot": "pcworld/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 5,
       "candidate_count": 0
     },
@@ -158,7 +159,7 @@
       "url": "https://clarkdeals.com/feed/",
       "snapshot": "clark-deals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 40,
       "candidate_count": 0
     },
@@ -168,7 +169,7 @@
       "url": "https://hip2save.com/feed/",
       "snapshot": "hip2save/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 82,
       "candidate_count": 0
     },
@@ -178,7 +179,7 @@
       "url": "https://www.dansdeals.com/feed/",
       "snapshot": "dans-deals/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 52,
       "candidate_count": 0
     },
@@ -188,8 +189,8 @@
       "url": "https://www.southernsavers.com/feed/",
       "snapshot": "southern-savers/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
-      "offer_count": 13,
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
+      "offer_count": 11,
       "candidate_count": 0
     },
     {
@@ -198,8 +199,8 @@
       "url": "https://passionatepennypincher.com/feed/",
       "snapshot": "passionate-penny-pincher/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
-      "offer_count": 44,
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
+      "offer_count": 38,
       "candidate_count": 0
     },
     {
@@ -208,7 +209,7 @@
       "url": "https://www.freestufffinder.com/feed/",
       "snapshot": "free-stuff-finder/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 100,
       "candidate_count": 0
     },
@@ -218,7 +219,7 @@
       "url": "https://thefreebieguy.com/feed/",
       "snapshot": "freebie-guy/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 40,
       "candidate_count": 0
     },
@@ -228,7 +229,7 @@
       "url": "https://www.livingrichwithcoupons.com/feed",
       "snapshot": "living-rich-with-coupons/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 37,
       "candidate_count": 0
     },
@@ -238,8 +239,8 @@
       "url": "https://isthereanydeal.com/feeds/US/USD/deals.rss",
       "snapshot": "isthereanydeal/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
-      "offer_count": 148,
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
+      "offer_count": 149,
       "candidate_count": 0
     },
     {
@@ -248,7 +249,7 @@
       "url": "https://www.cheapshark.com/api/1.0/deals?storeID=1&upperPrice=15&pageSize=30",
       "snapshot": "cheapshark-steam/latest.json",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:55:50.813818+00:00",
+      "last_success_at": "2026-12-31T01:21:52.832129+00:00",
       "offer_count": 30,
       "candidate_count": 0
     },
@@ -265,5 +266,48 @@
     }
   ],
   "candidates": [],
-  "headline_leads": []
+  "headline_leads": [
+    {
+      "id": "33158c8505a13c101fa8b8a0",
+      "title": "Open Box: 55\" Onn 4K 60Hz LCD Smart TV (55S4V1) $113.15 + Free S&H",
+      "url": "https://slickdeals.net/f/20605206-open-box-55-onn-4k-60hz-lcd-smart-tv-55s4v1-113-15-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source_url": "https://slickdeals.net/f/20605206-open-box-55-onn-4k-60hz-lcd-smart-tv-55s4v1-113-15-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "retailer_url": null,
+      "link_type": "source",
+      "retailer": null,
+      "price_cents": null,
+      "headline_price_cents": 11315,
+      "price_source": null,
+      "currency": null,
+      "source_id": "slickdeals",
+      "publisher": "Slickdeals Frontpage",
+      "published_at": "2026-12-30T23:43:27+00:00",
+      "expires_at": null,
+      "publication_category": "Frontpage Deals",
+      "rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "headline_rank": {
+        "category": "tv",
+        "variant": null,
+        "status": "candidate",
+        "score": 32.74,
+        "max_usd": 500,
+        "preferred_usd": null,
+        "within_budget": true,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      }
+    }
+  ]
 }

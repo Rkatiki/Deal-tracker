@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-30T19:55:50.813818+00:00",
+  "retrieved_at": "2026-12-31T01:21:52.832129+00:00",
   "source": {
     "id": "free-stuff-finder",
     "name": "Free Stuff Finder",
@@ -10,9 +10,35 @@
   "baseline": false,
   "events": [
     {
+      "id": "036f165312a0a634683ca5de",
+      "types": [
+        "new"
+      ],
+      "title": "JBL Tune Earbuds $44 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/jbl-tune-earbuds-44-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/jbl-tune-earbuds-44-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
       "id": "13bf49cba7973873a2d12c75",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "Dog Toys from $1 at Walmart",
       "retailer": null,
@@ -38,7 +64,7 @@
     {
       "id": "1426f80798e64161a8ee3602",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "Kids Clothing Clearance at Target (From $2.50!)",
       "retailer": null,
@@ -62,11 +88,11 @@
       "link_type": "source"
     },
     {
-      "id": "17e1a5c2689639ef8a1c0855",
+      "id": "1e06b04e548ca31a6e48d0b9",
       "types": [
         "removed"
       ],
-      "title": "Michael Kors Crossbody Bag $55 Shipped",
+      "title": "Kate Somerville 3-Piece Skin Set $27 Shipped at Macy’s",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -82,43 +108,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/michael-kors-crossbody-bag-89-shipped-reg-328/",
-      "source_url": "https://www.freestufffinder.com/michael-kors-crossbody-bag-89-shipped-reg-328/",
+      "url": "https://www.freestufffinder.com/kate-somerville-3-piece-skin-set-27-shipped-at-macys/",
+      "source_url": "https://www.freestufffinder.com/kate-somerville-3-piece-skin-set-27-shipped-at-macys/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "2076631223f8d10ecb9ab561",
-      "types": [
-        "removed"
-      ],
-      "title": "MAC 2-Piece Lip Set $17 at Macy’s ($32 Value)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/mac-2-piece-teddy-love-lip-combo-25/",
-      "source_url": "https://www.freestufffinder.com/mac-2-piece-teddy-love-lip-combo-25/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "32398c913f210910be50b151",
+      "id": "2a456b9731e64baa9b2fdce2",
       "types": [
         "new"
       ],
-      "title": "FREE Video Games – New Game Available!",
+      "title": "Clorox Dryer Sheets 80-Count for $2 Shipped at Amazon",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -134,13 +134,39 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/free-epic-games-everyday/",
-      "source_url": "https://www.freestufffinder.com/free-epic-games-everyday/",
+      "url": "https://www.freestufffinder.com/clorox-dryer-sheets-80-count-for-2-33-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/clorox-dryer-sheets-80-count-for-2-33-at-amazon/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "325be8249984b02eb2a6f9ef",
+      "types": [
+        "removed"
+      ],
+      "title": "31 Days of Circle K Instant Win Game & Sweepstakes",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/circle-k-instant-win-game-sweepstakes/",
+      "source_url": "https://www.freestufffinder.com/circle-k-instant-win-game-sweepstakes/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "46453af66de9fb57a9800803",
       "types": [
         "new"
       ],
@@ -166,11 +192,11 @@
       "link_type": "source"
     },
     {
-      "id": "3aca8ec8bfd20d5accc79f53",
+      "id": "4ffabe9fdef2cc09ce560a0e",
       "types": [
         "removed"
       ],
-      "title": "Smashbox 3-Piece Primer Set $13 at Macy’s",
+      "title": "FREE Oreo Shake With Purchase at Dave’s Hot Chicken",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -186,171 +212,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/smashbox-3-piece-primer-set-15-at-macys/",
-      "source_url": "https://www.freestufffinder.com/smashbox-3-piece-primer-set-15-at-macys/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "4110b761355f600814eff470",
-      "types": [
-        "new"
-      ],
-      "title": "Fruit of the Loom Women’s Robe $12 at Walmart",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/fruit-of-the-loom-womens-robe-12-at-walmart/",
-      "source_url": "https://www.freestufffinder.com/fruit-of-the-loom-womens-robe-12-at-walmart/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "46060c3dfe69211a4cb3b798",
-      "types": [
-        "new"
-      ],
-      "title": "Emotional Support Plush Flowers $11 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/emotional-support-flowers-valentines-day-plush-15-99-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/emotional-support-flowers-valentines-day-plush-15-99-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "4e0cd48944d3750bf8e51698",
-      "types": [
-        "new"
-      ],
-      "title": "Buy One Get One FREE Toys at Macy’s – From $2.58 Each!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/macys-toy-sale/",
-      "source_url": "https://www.freestufffinder.com/macys-toy-sale/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5031af560fc52aab3ae620cd",
-      "types": [
-        "removed"
-      ],
-      "title": "Velveeta Shells & Cheese $1.74 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/velveeta-shells-amp-cheese-1-74-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/velveeta-shells-amp-cheese-1-74-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5288661027e9675fef928326",
-      "types": [
-        "new"
-      ],
-      "title": "Stanley Tumblers from $17 at Target",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/target-stanley-sale/",
-      "source_url": "https://www.freestufffinder.com/target-stanley-sale/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "53e46bdbecdbff48a01d08ca",
-      "types": [
-        "removed"
-      ],
-      "title": "$25 Krispy Kreme eGift Card for $20!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/25-krispy-kreme-egift-card-for-20-2/",
-      "source_url": "https://www.freestufffinder.com/25-krispy-kreme-egift-card-for-20-2/",
+      "url": "https://www.freestufffinder.com/free-oreo-shake-with-purchase-at-daves-hot-chicken/",
+      "source_url": "https://www.freestufffinder.com/free-oreo-shake-with-purchase-at-daves-hot-chicken/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "542049e60a20be284128d53e",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Rubbermaid 40-Piece Food Storage Set $13 at Walmart",
       "retailer": null,
@@ -374,37 +244,11 @@
       "link_type": "source"
     },
     {
-      "id": "5603d2bf03b63d0aa139c7e9",
-      "types": [
-        "removed"
-      ],
-      "title": "The 5 Most Popular Amazon Deals from Yesterday You Can Still Get (4 Tide Products $3 Each!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/amazon-daily-best-sellers/",
-      "source_url": "https://www.freestufffinder.com/amazon-daily-best-sellers/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "5641b2889fecab512caced92",
+      "id": "54d697831d6a1ce98c41dea2",
       "types": [
         "new"
       ],
-      "title": "Columbia Women’s Fleece Hoodie $35 Shipped (Reg $70)",
+      "title": "FREE Wellness Discovery 2027 Event at Target (Score a FREE Wellness & Essential Kit on 1/2!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -420,15 +264,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/columbia-fleece-jackets-27-shipped-reg-55/",
-      "source_url": "https://www.freestufffinder.com/columbia-fleece-jackets-27-shipped-reg-55/",
+      "url": "https://www.freestufffinder.com/target-store-event/",
+      "source_url": "https://www.freestufffinder.com/target-store-event/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "57b3f2d3102d4af57733405c",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Kids Clothing Clearance at Target (From $2.50!)",
       "retailer": null,
@@ -454,7 +298,7 @@
     {
       "id": "59214ca0639430bbb63cb910",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "FREE Snowfall Measuring Stick Event at Fleet Farm (on January 16th)",
       "retailer": null,
@@ -478,35 +322,9 @@
       "link_type": "source"
     },
     {
-      "id": "5a1724b39c80360011259e1a",
-      "types": [
-        "removed"
-      ],
-      "title": "Levi’s Sherpa Trucker Jacket $33 (Reg $110)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/levis-90s-sherpa-trucker-jacket-38-shipped-reg-108/",
-      "source_url": "https://www.freestufffinder.com/levis-90s-sherpa-trucker-jacket-38-shipped-reg-108/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "67ab781f8e9bed5f75cb9157",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Ogee 20% Off Dewy Skin Essentials (Serum Foundation $39)",
       "retailer": null,
@@ -530,11 +348,11 @@
       "link_type": "source"
     },
     {
-      "id": "67c20fe0db9154b7c64dbf17",
+      "id": "68223fbc2c6b294e77653f09",
       "types": [
         "new"
       ],
-      "title": "Laura Geller Eyes & Face Palette $29 (Reg $69) at Amazon",
+      "title": "Junior Bacon Cheeseburger 1¢ with Purchase at Wendy’s",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -550,69 +368,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/laura-geller-best-of-the-best-baked-palette-29-reg-69-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/laura-geller-best-of-the-best-baked-palette-29-reg-69-at-amazon/",
+      "url": "https://www.freestufffinder.com/free-wendys-nuggets/",
+      "source_url": "https://www.freestufffinder.com/free-wendys-nuggets/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "6fee03d857de23cc0887f6e6",
-      "types": [
-        "removed"
-      ],
-      "title": "New Balance 530 Shoes $33 Shipped (Reg $110)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/new-balance-530-shoes-33-shipped-reg-110/",
-      "source_url": "https://www.freestufffinder.com/new-balance-530-shoes-33-shipped-reg-110/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "735c2471718d747e0a12d428",
-      "types": [
-        "removed"
-      ],
-      "title": "Taco Bell Tuesday Drop: $1 Crunchwrap!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/taco-bell-coupons/",
-      "source_url": "https://www.freestufffinder.com/taco-bell-coupons/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "7c18d042f1b040f0c2053b2a",
+      "id": "7cbeff3b5e36b43c40974721",
       "types": [
         "new"
       ],
-      "title": "StriVectin 4-Piece Minis Gift Set $24 at Macy’s",
+      "title": "FREE Oreo Shake With Purchase at Dave’s Hot Chicken",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -628,15 +394,41 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/strivectin-4-piece-minis-gift-set-24-at-macys/",
-      "source_url": "https://www.freestufffinder.com/strivectin-4-piece-minis-gift-set-24-at-macys/",
+      "url": "https://www.freestufffinder.com/free-oreo-shake-with-purchase-at-daves-hot-chicken/",
+      "source_url": "https://www.freestufffinder.com/free-oreo-shake-with-purchase-at-daves-hot-chicken/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "865a30b653bec59d55f44c05",
+      "types": [
+        "new"
+      ],
+      "title": "Dunkin’ Donuts Winter Menu Available",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/dunkin-donuts-winter-menu/",
+      "source_url": "https://www.freestufffinder.com/dunkin-donuts-winter-menu/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "8a64ca6d39f595ea6f015d04",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "FREE Snowfall Measuring Stick Event at Fleet Farm (on January 16th)",
       "retailer": null,
@@ -660,37 +452,11 @@
       "link_type": "source"
     },
     {
-      "id": "924403c3320cabc854734f18",
-      "types": [
-        "new"
-      ],
-      "title": "2-Drawer Metal Tool Box $16.99 at Walmart",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/mini-metal-tool-box-19-99-at-walmart/",
-      "source_url": "https://www.freestufffinder.com/mini-metal-tool-box-19-99-at-walmart/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9e4f6df23bd0647c41aa5c1d",
+      "id": "9da7971e31a6014484354276",
       "types": [
         "removed"
       ],
-      "title": "Mystery Getaway Trips $189 (Europe, Asia, Caribbean, Miami & More)",
+      "title": "FREE Circle K Hot Coffee Every Monday in January (Any Size!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -706,41 +472,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/mystery-getaway-trips-199-europe-hawaii-amp-more/",
-      "source_url": "https://www.freestufffinder.com/mystery-getaway-trips-199-europe-hawaii-amp-more/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "9e6e9f2a0df63784dbbd2927",
-      "types": [
-        "removed"
-      ],
-      "title": "Starbucks Double Star Day is Today!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/starbucks-double-star-day/",
-      "source_url": "https://www.freestufffinder.com/starbucks-double-star-day/",
+      "url": "https://www.freestufffinder.com/circle-k-freebies/",
+      "source_url": "https://www.freestufffinder.com/circle-k-freebies/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "a084221bb137aa67527eb0b3",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Buy One, Get Two FREE at JCPenney (Boots, Jackets & Accessories)",
       "retailer": null,
@@ -764,37 +504,11 @@
       "link_type": "source"
     },
     {
-      "id": "a1123c71eaefbf836cf15ced",
-      "types": [
-        "removed"
-      ],
-      "title": "L’Oreal Elvive Shampoo $5 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/loreal-elvive-shampoo-5-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/loreal-elvive-shampoo-5-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a340a29ccf230f6af24aa312",
+      "id": "b3a102dfbf67a3ebefc8b956",
       "types": [
         "new"
       ],
-      "title": "Cascade 21-Count Dishwasher Pacs $3.68 at Amazon",
+      "title": "Chipotle $100 Gift Card for $85 at Best Buy",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -810,119 +524,15 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/cascade-21-count-dishwasher-pacs-3-68-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/cascade-21-count-dishwasher-pacs-3-68-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "a72a7988096d322b1e72e2f2",
-      "types": [
-        "removed"
-      ],
-      "title": "Best New Year’s Food Freebies & Deals",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/new-years-restaurant-deals/",
-      "source_url": "https://www.freestufffinder.com/new-years-restaurant-deals/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "b03525c6723139190ce622e2",
-      "types": [
-        "removed"
-      ],
-      "title": "FREE Subway Footlong with $50 Gift Card Purchase!",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/subway-coupons/",
-      "source_url": "https://www.freestufffinder.com/subway-coupons/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "b2b3e4075456c5fd614e1067",
-      "types": [
-        "new"
-      ],
-      "title": "Neutrogena Face Wash $3.83 Shipped at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/neutrogena-face-wash-3-83-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/neutrogena-face-wash-3-83-shipped-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "b3e591ae6c974ebbbfa88d7d",
-      "types": [
-        "removed"
-      ],
-      "title": "Acrylic Paint 58¢ Shipped at Amazon (Many Colors!)",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/acrylic-paint-55-shipped-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/acrylic-paint-55-shipped-at-amazon/",
+      "url": "https://www.freestufffinder.com/50-chipotle-gift-card-only-45/",
+      "source_url": "https://www.freestufffinder.com/50-chipotle-gift-card-only-45/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
       "id": "b441b14f96259967ab45bddd",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "Rubbermaid 40-Piece Food Storage Set $13 at Walmart",
       "retailer": null,
@@ -946,87 +556,9 @@
       "link_type": "source"
     },
     {
-      "id": "b5009d6cb751168daf745953",
-      "types": [
-        "new"
-      ],
-      "title": "Little Mermaid Little Golden Book $3.97 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/little-mermaid-little-golden-book-3-97-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/little-mermaid-little-golden-book-3-97-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "bc1843f1136b096c93655ae5",
-      "types": [
-        "removed"
-      ],
-      "title": "UGG Classic Micro Boots $88 Shipped",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/ugg-classic-micro-boots-97-shipped/",
-      "source_url": "https://www.freestufffinder.com/ugg-classic-micro-boots-97-shipped/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "cb123f74b5df73752bdfc8db",
-      "types": [
-        "new"
-      ],
-      "title": "Hanes Men’s Fleece Hoodie $9.95 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/hanes-mens-fleece-hoodie-9-95-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/hanes-mens-fleece-hoodie-9-95-at-amazon/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
       "id": "cdd5b00977c81ed331d11aaf",
       "types": [
-        "new"
+        "removed"
       ],
       "title": "Dog Toys from $1 at Walmart",
       "retailer": null,
@@ -1050,11 +582,11 @@
       "link_type": "source"
     },
     {
-      "id": "d45ef83bcd44eee8f7751cb6",
+      "id": "d9758c991a2af464d2ee2472",
       "types": [
         "new"
       ],
-      "title": "UGG Raegan 3-Piece Gift Set $49 Shipped at Macy’s",
+      "title": "FREE Circle K Hot Coffee Every Monday in January (Any Size!)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1070,95 +602,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/ugg-raegan-3-piece-gift-set-49-shipped-at-macys/",
-      "source_url": "https://www.freestufffinder.com/ugg-raegan-3-piece-gift-set-49-shipped-at-macys/",
+      "url": "https://www.freestufffinder.com/circle-k-freebies/",
+      "source_url": "https://www.freestufffinder.com/circle-k-freebies/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "d4ea3dea728bf85621122448",
-      "types": [
-        "new"
-      ],
-      "title": "Ozark Trail Camping Chair $6.97 at Walmart",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/ozark-trail-camping-chair-8-98-at-walmart/",
-      "source_url": "https://www.freestufffinder.com/ozark-trail-camping-chair-8-98-at-walmart/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "d7c541a7c68482329d999b82",
-      "types": [
-        "new"
-      ],
-      "title": "Fire TV Stick HD (Newest Model) for $17.99 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/fire-tv-stick/",
-      "source_url": "https://www.freestufffinder.com/fire-tv-stick/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e2a761eedcaa882ee6f78ca3",
-      "types": [
-        "new"
-      ],
-      "title": "Stanley 30-Ounce Tumbler $20 at Amazon",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.freestufffinder.com/amazon-stanley-sale/",
-      "source_url": "https://www.freestufffinder.com/amazon-stanley-sale/",
-      "retailer_url": null,
-      "link_type": "source"
-    },
-    {
-      "id": "e4af52cec0692aa9472d3f1b",
+      "id": "da6dcbabfd8669d0db6f51b2",
       "types": [
         "removed"
       ],
-      "title": "NeeDoh Nice Cube $9.99 at Amazon!",
+      "title": "3 FREE Munchkins at Dunkin’ on January 8th!",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1174,17 +628,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/needoh-nice-cube-in-stock-at-amazon/",
-      "source_url": "https://www.freestufffinder.com/needoh-nice-cube-in-stock-at-amazon/",
+      "url": "https://www.freestufffinder.com/dunkin-donuts-coupons/",
+      "source_url": "https://www.freestufffinder.com/dunkin-donuts-coupons/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f38c4e73c75078d98ee8e07e",
+      "id": "e081a69916ee6fd937ebab04",
       "types": [
         "removed"
       ],
-      "title": "ULTA Love Your Skin Event: 50% Off Cosrx, Kiehl’s, Benefit & More (Today Only!)",
+      "title": "Birkenstock Women’s Sandals $89 Shipped",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1200,17 +654,17 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/ulta-love-your-skin-event/",
-      "source_url": "https://www.freestufffinder.com/ulta-love-your-skin-event/",
+      "url": "https://www.freestufffinder.com/papillio-by-birkenstock-womens-sandals-99-shipped-free-tote/",
+      "source_url": "https://www.freestufffinder.com/papillio-by-birkenstock-womens-sandals-99-shipped-free-tote/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "f94f7128ce795ae055f93b05",
+      "id": "e7055d470a0cc2c3b0af4126",
       "types": [
         "removed"
       ],
-      "title": "Verizon Daily Freebies ($100 Off Fitbit Charge 6 Today!)",
+      "title": "My Top 5 Deals Worth Grabbing Today 12/29 (Swiffer, Levi’s)",
       "retailer": null,
       "previous_price_cents": null,
       "current_price_cents": null,
@@ -1226,13 +680,13 @@
         "savings_vs_comparison_cents": null,
         "evidence": {}
       },
-      "url": "https://www.freestufffinder.com/verizon-shine-rewards/",
-      "source_url": "https://www.freestufffinder.com/verizon-shine-rewards/",
+      "url": "https://www.freestufffinder.com/top-deals-roundup/",
+      "source_url": "https://www.freestufffinder.com/top-deals-roundup/",
       "retailer_url": null,
       "link_type": "source"
     },
     {
-      "id": "fac97d5ebb7d46d18cb9d0ef",
+      "id": "ecf93324bb9f2bb040dfc544",
       "types": [
         "new"
       ],
@@ -1258,9 +712,87 @@
       "link_type": "source"
     },
     {
-      "id": "ff23373f4c2ceda0339e7aea",
+      "id": "f7f637dbcb181a25119b35dc",
       "types": [
         "removed"
+      ],
+      "title": "Kool-Aid Jammers 30-Count for $5.93 Shipped at Amazon",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/kool-aid-jammers-30-count-for-5-82-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/kool-aid-jammers-30-count-for-5-82-shipped-at-amazon/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "f998d38ae5c3c442c8889098",
+      "types": [
+        "removed"
+      ],
+      "title": "Stanley The Vitalize Tote $66 Shipped",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/stanley-the-vitalize-tote-66-shipped/",
+      "source_url": "https://www.freestufffinder.com/stanley-the-vitalize-tote-66-shipped/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "fac97d5ebb7d46d18cb9d0ef",
+      "types": [
+        "removed"
+      ],
+      "title": "Coca‑Cola 2026 Holiday Instant Win Game & Sweepstakes (80,000+ Prizes!)",
+      "retailer": null,
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.freestufffinder.com/coca-cola-instant-win-game/",
+      "source_url": "https://www.freestufffinder.com/coca-cola-instant-win-game/",
+      "retailer_url": null,
+      "link_type": "source"
+    },
+    {
+      "id": "ff23373f4c2ceda0339e7aea",
+      "types": [
+        "new"
       ],
       "title": "Ogee 20% Off Dewy Skin Essentials (Serum Foundation $39)",
       "retailer": null,
@@ -1286,7 +818,7 @@
     {
       "id": "ff9baf4d55d836c33fff5bc7",
       "types": [
-        "removed"
+        "new"
       ],
       "title": "Buy One, Get Two FREE at JCPenney (Boots, Jackets & Accessories)",
       "retailer": null,
