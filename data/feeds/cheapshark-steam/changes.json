@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-31T23:55:04.242118+00:00",
+  "retrieved_at": "2027-01-01T07:41:57.716892+00:00",
   "source": {
     "id": "cheapshark-steam",
     "name": "CheapShark Steam Deals",
@@ -9,5 +9,58 @@
     "retailer": "Steam"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "3f39a45f0aebf79a6d0a7bd1",
+      "types": [
+        "removed"
+      ],
+      "title": "Shadow Tactics: Blades of the Shogun",
+      "retailer": "Steam",
+      "previous_price_cents": 399,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/418240/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=j2lexFQ%2Fx%2FOeqECYZgxWgBxj7YX3hcQs0N3Y8mn8kHk%3D",
+      "retailer_url": "https://store.steampowered.com/app/418240/",
+      "link_type": "retailer"
+    },
+    {
+      "id": "4bc60f721aa8155faeff85c8",
+      "types": [
+        "new"
+      ],
+      "title": "Far Away",
+      "retailer": "Steam",
+      "previous_price_cents": null,
+      "current_price_cents": 584,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "watch",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://store.steampowered.com/app/1250760/",
+      "source_url": "https://www.cheapshark.com/redirect?dealID=fg%2BKsvFGwegJkbrd6o7k67FLdzFUDZpnexNKkUoLpE0%3D",
+      "retailer_url": "https://store.steampowered.com/app/1250760/",
+      "link_type": "retailer"
+    }
+  ]
 }
