@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2027-01-01T16:56:46.375774+00:00",
+  "retrieved_at": "2027-01-02T00:15:39.151621+00:00",
   "source": {
     "id": "woot-daily",
     "name": "Woot Daily Deals",
@@ -9,5 +9,58 @@
     "retailer": "Woot"
   },
   "baseline": false,
-  "events": []
+  "events": [
+    {
+      "id": "08ac4ec95109495806cf6fc3",
+      "types": [
+        "new"
+      ],
+      "title": "(5 Pk) VerRon Motion Sensor Under Cabinet Lighting",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/5-pk-verron-motion-sensor-under-cabinet-lighting-29",
+      "source_url": "https://forums.woot.com/t/5-pk-verron-motion-sensor-under-cabinet-lighting/2774093",
+      "retailer_url": "https://www.woot.com/offers/5-pk-verron-motion-sensor-under-cabinet-lighting-29",
+      "link_type": "retailer"
+    },
+    {
+      "id": "be1debd8d26064945955441e",
+      "types": [
+        "removed"
+      ],
+      "title": "Mens Flannel Sherpa Lined Shacket (S-2XL)",
+      "retailer": "Woot",
+      "previous_price_cents": null,
+      "current_price_cents": null,
+      "rank": {
+        "category": "other",
+        "variant": null,
+        "status": "price_unavailable",
+        "score": 0,
+        "max_usd": null,
+        "preferred_usd": null,
+        "within_budget": null,
+        "comparisons": {},
+        "savings_vs_comparison_cents": null,
+        "evidence": {}
+      },
+      "url": "https://www.woot.com/offers/mens-flannel-sherpa-lined-shacket-s-2xl-2",
+      "source_url": "https://forums.woot.com/t/mens-flannel-sherpa-lined-shacket-s-2xl/2739431",
+      "retailer_url": "https://www.woot.com/offers/mens-flannel-sherpa-lined-shacket-s-2xl-2",
+      "link_type": "retailer"
+    }
+  ]
 }

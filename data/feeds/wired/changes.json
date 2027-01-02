@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2027-01-01T16:56:46.375774+00:00",
+  "retrieved_at": "2027-01-02T00:15:39.151621+00:00",
   "source": {
     "id": "wired",
     "name": "WIRED Deals",
@@ -8,32 +8,5 @@
     "kind": "rss"
   },
   "baseline": false,
-  "events": [
-    {
-      "id": "d21d9d083f408fa96d81aa20",
-      "types": [
-        "removed"
-      ],
-      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
-      "retailer": null,
-      "previous_price_cents": null,
-      "current_price_cents": null,
-      "rank": {
-        "category": "other",
-        "variant": null,
-        "status": "price_unavailable",
-        "score": 0,
-        "max_usd": null,
-        "preferred_usd": null,
-        "within_budget": null,
-        "comparisons": {},
-        "savings_vs_comparison_cents": null,
-        "evidence": {}
-      },
-      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
-      "source_url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
-      "retailer_url": null,
-      "link_type": "source"
-    }
-  ]
+  "events": []
 }
